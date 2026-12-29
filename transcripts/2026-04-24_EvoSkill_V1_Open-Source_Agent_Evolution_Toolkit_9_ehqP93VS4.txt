@@ -1,0 +1,19 @@
+====================================================================================================
+VIDEO 70 of 212
+====================================================================================================
+Title:       EvoSkill V1: Open-Source Agent Evolution Toolkit
+URL:         https://www.youtube.com/watch?v=9_ehqP93VS4
+Published:   2026-04-24
+Duration:    00:00:36
+Views:       305
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Introducing EvoSkill V1, an open-source toolkit that takes a benchmark and a coding agent, and
+evolves it into a state-of-the-art specialist in minutes.
+
+Watch and star the repo: https://tinyurl.com/33n6tcmp
+
+--- Transcript -------------------------------------------------------------------------------------

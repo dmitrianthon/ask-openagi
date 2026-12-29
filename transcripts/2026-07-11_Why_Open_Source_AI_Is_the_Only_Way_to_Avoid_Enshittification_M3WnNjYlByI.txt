@@ -1,0 +1,36 @@
+====================================================================================================
+VIDEO 47 of 212
+====================================================================================================
+Title:       Why Open Source AI Is the Only Way to Avoid Enshittification
+URL:         https://www.youtube.com/watch?v=M3WnNjYlByI
+Published:   2026-07-11
+Duration:    00:01:05
+Views:       1,224
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+If closed AI wins, companies will eventually trap users with ads, paywalls, and rising subscription
+costs.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    We're going to go ahead and we accelerate AI development in the centralized direction that
+    quickly, I would bet that in two or three years, we're going to have AI that is so capable and
+    so powerful that every single person in the world would not be able to live without it.
+
+[00:00:15] »
+    [music]
+
+[00:00:16] »
+    And once it becomes fully integrated into their daily process and you start depending on it, the
+    enshittification starts. You will see the ads. You will see that the answers are looking mad
+    funny and there's random things being sprinkled in in the middle of the answer. Like, you know,
+    have you heard about the new Bose headphones, right? And suddenly something stopped working.
+    [music] Suddenly the prices start climbing. Oh, if you want to use this premium AI service that
+    you've been using for a long time that has very much simplified your life, how about you pay a
+    $100 a month subscription? And so this kind of message of enshittification, right? Locking down
+    features or [music] putting down ads or making sure that you're as distracted as possible from
+    the original purpose of AI, that's going to start happening no matter what.
+

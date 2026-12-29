@@ -1,0 +1,116 @@
+====================================================================================================
+VIDEO 44 of 212
+====================================================================================================
+Title:       He Won $3K by Building an Anti-Hallucination Gate for His AI Agent | OfficeQA Public Challenge
+URL:         https://www.youtube.com/watch?v=5kIwiLphldU
+Published:   2026-07-28
+Duration:    00:04:43
+Views:       20
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Mayank Mahaur took 1st place in the OfficeQA Public Challenge not by making the model smarter, but
+by building a system that made it harder for the model to fail.
+
+The result: 72.3% of tasks solved at just $0.35 per task, the leanest run of any top finisher.
+
+
+Work with builders like Mayank through our $42M Open AGI Grant Program:
+https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    [clears throat]
+
+[00:00:01] »
+    Hi everyone, I'm Mayank. Today I'll walk you through our submission to the Office QA Challenge.
+    So first, let's talk about the benchmark itself. So what makes this benchmark interesting isn't
+    how intelligent your model is, it's whether you can build a system that consistently stays
+    accurate, grounded, and honest even under difficult conditions. Our team finished in the top
+    three of Sentient Challenge. In this presentation, I'll explain the engineering decisions that
+    led to that result. About how we reduced hallucinations, deterministic reasoning, and
+    continuously improve the system without introducing regressions. Firstly, it's important to
+    understand the problem. The benchmark contains more than 89,000 pages spanning 50 years of
+    financial data. Every question required the agent to locate the correct document, extract the
+    right values and tables without hallucinating in middle.
+
+[00:00:50]
+    As you all know, everything ran completely offline inside a sandbox with no internet access. And
+    answers had to exactly match the provided ground truth, so there was no chance of switching
+    answers. For me, this benchmark is pretty one of the hardest because it's a very diverse
+    benchmark. The top six teams averaged only around 70% accuracy with the open-source Minimax
+    model. And the biggest failure wasn't retrieving the wrong document. It was retrieving the
+    correct document, but selecting the wrong cell inside a table. We built around the Goose
+    harness. It's lightweight, cost-effective, and better works with hybrid setup. On top of Goose,
+    we designed a hybrid execution framework that combined LLM reasoning with deterministic tools.
+    Whenever precision mattered, searching, filtering, or solving tasks, we relied on tools instead
+    of allowing the model to improvise.
+
+[00:01:41]
+    We also kept our prompts intentionally concise. Dense, high-signal instructions reduced
+    evaluation cost while producing more consistent behavior and less hallucination. The design
+    behind the system was simple. Instead of limiting what the model could do, we gave it every tool
+    it might need, but we also enforced discipline through structure, budgets, verification gates,
+    and provenance checks. So, now let's talk about the hardest challenge. I think my take would be
+    different than many people, but the hardest problem wasn't improving accuracy. It was avoiding
+    regressions. At peak performance, fixing a single failure could easily break 10 or more tasks
+    that had already been passing. Because of that, once we entered top three, adopted a very
+    conservative strategy.
+
+[00:02:27]
+    Every change had to prove that it improved the system without damaging existing performance.
+    Rather than writing increasingly clever logic, we simplified execution paths wherever possible,
+    and revalidated every modification against previously solved cases. One lesson we got, clever
+    code is often the enemy of stability. So, now, how did we reduce the hallucinations? When the
+    model retrieves computes so much data with numbers, it's very likely to be hallucinated. Our
+    first defense against hallucinations was what we called the prompt hinting loop. After every
+    tool call, we injected a short reminder back into the model's context. Simple instructions like,
+    stop searching once the answer is found, recheck operands before calculating, verify row and
+    column coordinates. These hints sound small, but over long reasoning chains, models naturally
+    drift.
+
+[00:03:20]
+    This continuous feedback loop kept the agent focused on completing the task instead of wandering
+    through unnecessary searches or repeated parsing. Our second, and probably my favorite mechanism
+    was seen numbers. They maintained a ledger containing every numerical value extracted or
+    generated by our tools. Before producing a final answer, we verified that every number appeared
+    in that ledger. If the model introduced a value that had never actually been observed, the
+    answer was rejected immediately. This eliminated hallucinated decimals, invented table values,
+    and unsupported calculations. We also completely removed mental arithmetic from the language
+    model. Every calculation passed through deterministic tools. The model never computed numbers on
+    its own.
+
+[00:04:06]
+    And for writing answer, we didn't even let the model write the answer itself. It had to call a
+    tool named finalize answer with values. This is a very short breakdown of my large code base.
+    It's a short demo video, so all is not possible to explain. I kept main points here and at the
+    last. One interesting observation was that benchmarks are not always perfect representations of
+    truth. There are some things I wrote that you can read. The biggest takeaway from this project
+    is simple. We didn't succeed by making the language model smarter. We made the model harder to
+    fail. Thank you.
+

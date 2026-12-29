@@ -1,0 +1,27 @@
+====================================================================================================
+VIDEO 26 of 212
+====================================================================================================
+Title:       AI has no UNDO button
+URL:         https://www.youtube.com/watch?v=XHGwxPnVtmg
+Published:   2026-09-13
+Duration:    00:00:28
+Views:       888
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+This is our only chance to teach AI what humans actually value.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    You probably intake in one day more information than an average person did [music] in his entire
+    lifetime.
+
+[00:00:06] »
+    Both the channels through which you intake information, but also the amount of information is
+    also going to change the next few [music] years. A lot of people share this feeling that
+    humanity is at at a precipice, and I think our lives from reaching this one point where we
+    cannot revert it, um especially in terms of AI, will depend on how well we align it with the
+    values of the humanity as a collective now.
+

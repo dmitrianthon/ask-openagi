@@ -1,0 +1,20 @@
+====================================================================================================
+VIDEO 10 of 212
+====================================================================================================
+Title:       Open Source AI Can Save Dying Languages
+URL:         https://www.youtube.com/watch?v=ViB_eKMwtHY
+Published:   2026-10-07
+Duration:    00:00:15
+Views:       27
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Over 40% of the world's 7,000 languages are endangered, which is why we're putting $42M behind open
+source builders to keep them alive.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    The mountain
+

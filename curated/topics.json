@@ -1,0 +1,20 @@
+[
+["Open vs closed AI","Who should own the models: open weights and communities, or a few closed labs.","open[- ]source|open weights?|closed[- ]source|closed (?:ai|models?|labs?)|centrali[sz]ed ai"],
+["AI agents","What agents can do today, what holds them back and how they work together.","(?:ai|autonomous|personal|language|web) agents?|sub[- ]?agents?|multi[- ]agents?|swarms?|agentic|agent frameworks?"],
+["Agent payments","Agents that hold wallets, pay for services and trade.","x ?402|http 402|agent(?:ic)? (?:payments?|commerce|economy)|stablecoins?|micro ?payments?|payment rails?|smart accounts?|wallets?"],
+["Agent security","How agents get attacked, and the limits that contain the damage.","prompt injections?|memory injections?|jail ?break\\w*|private keys?|malicious|attack vectors?|adversar\\w+|guard ?rails?"],
+["Privacy and confidential computing","Keeping data private while AI uses it, with TEEs, MPC and encryption.","privacy|private data|\\btees?\\b|trusted execution|confidential comput\\w*|enclaves?|\\bfhe\\b|homomorphic|\\bmpc\\b"],
+["Verification and trust","Proving which model ran, what it returned and whether content is real.","verifiab\\w+|zero[- ]knowledge|\\bzk\\w*|\\bproofs?\\b|provenance|reputation|deep ?fakes?"],
+["Fingerprinting and model ownership","Marking a model so its owner can prove where it came from, and get paid.","finger ?print\\w*|watermark\\w*|\\boml\\b|distillation|model ownership|copyright"],
+["Loyal AI and alignment","Whose values a model follows, and who gets to decide.","loyal\\w*|alignment|aligned|dobby|\\brlhf\\b"],
+["Decentralized training and compute","Training and running models across many machines and owners.","decentrali[sz]ed (?:training|compute)|distributed training|\\bgpus?\\b|data ?centers?|nvidia|\\bh100s?\\b"],
+["Data","Who supplies training data, who owns it and what it is worth.","training data|data ?sets?|synthetic data|data (?:ownership|moats?|labell?ing|provenance|sovereignty)|personal data"],
+["Benchmarks and reasoning","How builders test whether a model reasons or an agent got better.","benchmarks?|evals?|evaluations?|leader ?boards?|reasoning|hallucinat\\w+|office ?qa|seal ?qa|swe[- ]?bench|terminal[- ]?bench"],
+["Self-improving AI","Systems that write their own skills, train on their own output or improve themselves.","self[- ](?:improv\\w+|evolv\\w+|play)|evo ?skill|recursive\\w*|reinforcement learning"],
+["AGI and the future of work","When AGI might arrive, and what it does to jobs and people.","\\bagi\\b|super ?intelligence|singularity|replace (?:humans?|jobs?|people)|knowledge work\\w*|white[- ]collar"],
+["Crypto x AI","What each technology does for the other, and the case that most of it is hype.","crypto (?:and|x|plus|\\+|with) ai|ai (?:and|x|plus|\\+|with) (?:crypto|blockchains?|web3)|web ?3 ai|on[- ]?chain ai|\\bdepin\\b|\\bdaos?\\b"],
+["Investing","What venture investors fund, avoid and got wrong.","venture|investors?|valuations?|fund ?raising|portfolio|series a|seed round"],
+["Startups and open source growth","Building products, finding users and growing a community in public.","start ?ups?|founders?|go[- ]to[- ]market|product[- ]market fit|dev ?rel|developer relations|hackathons?"],
+["Robotics","Humanoids, physical AI and the data they need.","robot\\w*|humanoids?|embodied|physical ai"],
+["Consumer AI","Assistants, companions and interfaces people use every day.","consumer ai|companions?|girlfriends?|user experience|personal assistants?|chat ?bots?|perplexity"]
+]

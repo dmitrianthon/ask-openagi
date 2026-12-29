@@ -1,0 +1,18 @@
+====================================================================================================
+VIDEO 94 of 212
+====================================================================================================
+Title:       Open Sourced with Sentient (OSS) and AWS | Shanghai
+URL:         https://www.youtube.com/watch?v=n5bb4AATbR0
+Published:   2026-01-05
+Duration:    00:00:31
+Views:       38
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Sentient co-hosted a meetup in Shanghai with AWS China on December 21, 2025, where AWS developers
+and AI builders in Shanghai came together to hang out and discuss open source AI developments in
+China.
+
+--- Transcript -------------------------------------------------------------------------------------

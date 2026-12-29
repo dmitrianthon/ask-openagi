@@ -1,0 +1,70 @@
+====================================================================================================
+VIDEO 61 of 212
+====================================================================================================
+Title:       Has Asia contributed more to AI than Europe?  | Arena Debates: Episode 3
+URL:         https://www.youtube.com/watch?v=q3kuap032JQ
+Published:   2026-06-02
+Duration:    00:00:58
+Views:       11
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Cohort 0 builders Alfie and Antonio settle the score in the final episode of Arena Debates.
+
+The question: Has Asia contributed more to AI than Europe?
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    My name is Alfie um from the UK.
+
+[00:00:02] »
+    I'm Antonio and I'm from Portugal.
+
+[00:00:04] »
+    We're back with episode 3 of Arena Debates. Asia has contributed more to AI than Europe.
+
+[00:00:10] »
+    Okay, first thing I don't know any AI model like a large language model that is not American or
+    Asian.
+
+[00:00:21] »
+    You don't know any
+
+[00:00:21] »
+    that people use every day? No. Now people use like CL DeepS and Open AI. When it comes to Asian
+    models, I mean, Deep Seek is the the most talked about one and they they use Chat GBT to the
+    base of the whole the whole model,
+
+[00:00:35] »
+    but is American one, not European one.
+
+[00:00:38] »
+    Exactly. So, what I'm saying is maybe the contribution that Asia has made as a continent is
+    overstated. So, I would say maybe a lot of Asia's best students in the field go to American
+    universities and uh provide more research in North America. I think I do have to give that out.
+

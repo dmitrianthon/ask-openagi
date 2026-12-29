@@ -1,0 +1,119 @@
+====================================================================================================
+VIDEO 49 of 212
+====================================================================================================
+Title:       I Built an AI Agent That Improves Itself | EvoSkill Tutorial
+URL:         https://www.youtube.com/watch?v=Yqutt4CuX5k
+Published:   2026-07-07
+Duration:    00:04:23
+Views:       189
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Learn how to get started using EvoSkill with Sentient Arena alum Leon Liu.
+
+In this tutorial, he’ll walk you through setting up EvoSkill from scratch and testing it with sample
+questions.
+
+Follow along as he defines the task, runs the loop, and evolves the skills your agent may be
+missing.
+
+Github: https://github.com/sentient-agi/EvoSkill
+
+Evoskill Blog: https://www.sentient.xyz/blog/evoskill-automated-skill-induction-from-agent-failures
+
+Arena: https://www.sentient.xyz/arena
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:01]
+    [music]
+
+[00:00:03] »
+    Hey, how's it going everyone? My name is Leon Liu. I am a arena alumni and today I'm going to
+    show you how to use evil skill. Evil skill is what I used to help me build a minimax agents that
+    outperform Opus on the Office QA benchmark. And today I'm going to show you how to set up evil
+    skills as well as running some sample questions. Let's get right into it. Okay, so here we go.
+    First things first, we need to clone the repo. Um, very simple get clone and then now it's uh
+    downloading. While it pulls down, let me tell you what evil skill actually does because that's
+    kind of the whole point, right? So evil skill is a loop. It's in five stages where your agent
+    take a crack at a certain benchmark and for this case we're going to be using Office QA. And
+    then evil skill is going to watch where it fails and collect those failure points and then a
+    proposer would read through them and goes, "Okay, here's a skill or prompt tweaks that might fix
+    this." Each ideas get scored but on held out questions, not just the one it practice on. And the
+    ones that wins, they will stick around as get branches. So fillers goes in, reusable skills come
+    out and that is the whole engine.
+
+[00:01:13]
+    And now it kind of finished building. Nice. Cool. So the clone is done and now we drop into the
+    folder and run the installer and this one script handles everything. Python 3.12, UV, all the
+    dependency. And you'll see this flag, agents open code, that's also pulls in the open code
+    harness, the seal that actually drives the agents. You can pick whatever harness that you like,
+    point it at any model and once evil skill helps come up, you are live. And uh this is the uh
+    what we're running on, the Office QA sample that came with the repo. This is the same benchmark
+    that the live arena challenge runs on, just smaller. And two files runs the whole thing. This
+    one, task.md, is the job itself. Questioning and answering over US Treasury bulletins, then
+    stock human and big tables.
+
+[00:02:01]
+    And uh this one config.toml, it picks your hardness, your model, and how every answer gets
+    scored. And uh that's the whole thing. First, the uh configuration. And this is the fun part.
+    Running on an open-source model MiniMax that is served through Fireworks. Shout out to
+    Fireworks.
+
+[00:02:21] »
+    [music]
+
+[00:02:21] »
+    And then um one command, evil scale run, and it spins up a fresh isolated Git repo that gets to
+    work. And uh give it a second here. It's loading the agents, pulling in the task, and wiring up
+    to the score before the very first attempt. A little bit more, and okay, here we go. Um watch
+    the table. Each row is one iteration. And uh I've kind of sped this uh pa- part up. It's
+    grinding through variants after variants. Every score you're seeing is on held-out questions,
+    the one it didn't train on. Anything that helps gets a star and join the frontier. Anything that
+    regresses gets thrown out. And nothing here staged. This is a uh real run. And um here's kind of
+    where it lands. That's the uh final accuracy measured above where it started, and that's the
+    whole point. It's not chasing one lucky answer. It only keeps the changes that hold up to the
+    questions it never seen.
+
+[00:03:17]
+    And um the run is done. And every program it kept along the way is a Git branch. And uh let's
+    jump into the best one. And here's kind of what it actually discovered. These aren't logs.
+    They're real skill files that the agents can reload. The difference shows exactly what changed
+    against the baseline.
+
+[00:03:36] »
+    [music]
+
+[00:03:36] »
+    Every line the loop added on its own. And this is a payoff. It's a uh table sum uh verification.
+    The scale it wrote by itself to fix the failures that it kept hitting. And uh none of this is
+    locked to just what model. Three configs shipped right in the box. This is the Claude default.
+    Same task, same data, just a different model. So, you'd just swap the config, same command, new
+    model. And that's it. That's Evo skill. You define your task, run the loop, and then it will
+    evolve the skill that your agent was missing. Um this is kind of the similar workflow that I did
+    for Arena Cohort Zero. Until next time.
+

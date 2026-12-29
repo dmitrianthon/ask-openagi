@@ -1,0 +1,53 @@
+====================================================================================================
+VIDEO 76 of 212
+====================================================================================================
+Title:       Arena: Cohort 0 | 3 Weeks, 1 House, the Best AI Builders in the Bay
+URL:         https://www.youtube.com/watch?v=DXzAcko9WXg
+Published:   2026-03-24
+Duration:    00:00:36
+Views:       212
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+$45,000 will be deployed in 3 weeks to the best builders in the Bay Area. They're locked in at the
+Presidio under the same roof, already shipping their first projects.
+
+Arena is Sentient’s hackathon residency program bringing together the best AI builders in SF to
+develop, evolve, and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    $45,000 will be deployed in three weeks to the best builders in the Bay. They're locked in
+    Presidio and have already shipped their first run. These arena builders have world records,
+    published via our research, been acquired for millions, and have turned out offers for much
+    more. And this house is full of them working, networking, debating, and creating chaos. And it's
+    hard to put my money on only one team, but I guess we'll see the results in two weeks.
+

@@ -1,0 +1,260 @@
+====================================================================================================
+VIDEO 139 of 212
+====================================================================================================
+Title:       L1s, L2s, and AI: Driving Decentralized Ecosystem Development | Open AGI Summit | EthDenver 2025
+URL:         https://www.youtube.com/watch?v=1JZ2zHqIS_o
+Published:   2025-03-13
+Duration:    00:19:17
+Views:       45
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+All eyes on this panel as John Peterson from Base, Kuleen Nimkar from Solana Foundation, Seg from
+Sonic Labs, and Matt Murray from EigenLayer tackle L1s, L2s, and AI with moderator Nihal Maunder
+from Pantera Capital at the Open AGI Summit at EthDenver 2025.
+
+Stay Updated Here:
+
+Twitter - https://x.com/openagisummit
+Website - https://openagi.xyz/
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    all right uh thanks for joining us guys for this panel um maybe before we kind of get into the
+    meat of things we'll do a quick intro um of the panelist here and like what you guys kind of
+    work on specifically for your projects um I think they've already told I'm a panta uh I do
+    Investing For defi infrastructure and AI for for the firm but yeah let's kind of go down the
+    line yeah sure hey everyone I'm John Peterson from the coinbase developer platform I'm the
+    engineering lead own coinbase's agent kit I'm SE from Sonic uh we're formerly Phantom f n t m um
+    and we just rebranded with major Tech upgrades and economic upgrades and other exciting things
+    we're about two months old now um but we're layer one obviously hey everyone I'm Matt I'm Igan
+    da devil from Igan Labs hey guys I'm cleen uh part of the team of the salant foundation do a few
+    growth related things internally but relevant to to this group I I lead our efforts in AI okay
+    great um before we kind of get into like L1 and l2s and like all the fights between like what's
+    better for AI agents would love to kind of hear your perspective just in general on why
+    blockchains are uniquely are necessary or or not necessary for kind of the AI stack of today and
+    the future I'm curious to hear kind of your perspective from the types of project that you're
+    working on yeah sure I can uh give some insights there I think the main thing that our team is
+    really focused on is using blockchain as a payment rail for agents
+
+[00:01:33]
+    to interact agent to agent as well as agent to human in a uh you know Commerce setting and so
+    you can use like agents obviously have uh you know browser control in certain settings and
+    they're able to you know interact with browsers put in credit card information and you know
+    transact like a human wood I don't feel that that's the most appropriate or natural uh medium
+    for agent I think programmatic money uh if you want to you know calling that is a much more
+    effective and natural way for agents to transact especially between themselves as well as uh
+    between the web 3 and web 2 world and so I think blockchain provides a unique uh unique
+    opportunity to capture the payment space within agented Commerce yeah and um I think I sort of
+    agree with the sentiment um uh as well it's sort of like there are things that blockchain is
+    just not good at and very square peg round hole type of things and people will try to fit the N
+    sort of shoehorn it in to fit the narrative that they want to present um but I think there are
+    things that the blockchain is really good at and I think agents um being able to transact
+    programmatically um is one of them and I think that um there are certain things like um
+    intensive compute that should occur on a centralized environment because decentralized compute
+    um I mean I don't want to cause the controversy but generally speaking centralization is more
+    efficient and so if you have a decentral decentralized SL centralized
+
+[00:03:04]
+    approach for different tasks that you want to you want to accomplish I think using both in their
+    appropriate Realms makes a lot of sense um and so maybe inference is done offchain and then
+    verifi verification of the inference results are done onchain and then you have a really good
+    robust system that could be used for different sorts of things so at Sonic we're really um uh
+    focusing on right now agents um because that is the most sort of hand and glove use case for AI
+    um but I'm I'm excited to seeing other use cases that open up that actually Mak sense um but if
+    they don't make sense we're not going to try to sort of fit them into into into our narrative
+    for no reason yeah similar thread I would say like program programmatic money definitely is like
+    something that is clear that's not necessarily completely unique to blockchains necessarily
+    right like the earlier reference to like a stripe API I guess the overall intention though when
+    you're executing something on chain you expect it to actually be executed and have this sort of
+    commitment from the service that you're using in this case an agent you have this aspiration for
+    like onchain portfolio management and things like that it's true that blockchains aren't the
+    best tool and sometimes it's a misfit tool and really we do need certain execution to be onchain
+    but even for centralized inference and the benefits as far as performance goes doesn't
+    necessarily mean that you have to trade that off fully for this aspect of like verifiability
+    that you would like to get from an like an onchain environment so instead finding a connective
+    tissue and that's what we are
+
+[00:04:36]
+    very focused on at IG and with I da as well as providing like the scale for these blockchains so
+    that the trade-off in performance is not necessarily a hit which in the end is really what users
+    are going to care about is what is like where can I do my action uh intention as quickly as
+    possible so I think there are some things that make a lot of sense onchain but we also need this
+    connective tissue between onchain and more computationally heavy offchain execution as well the
+    way I think about it is uh blockchains are fundamentally a financial technology and the thing
+    that they're useful for with respect to agents is letting agents use uh and access money and
+    create wealth like that's probably the simplest way I could put it and if you break down that
+    statement a little bit so um we already talked about payments uh and in payments specifically I
+    think it we'll see time will tell whether you use blockchains for it or you use stripe I
+    actually think that there there's one particular reason why you might think that the future will
+    actually favor using a blockchain and that that's specifically permissionless so I think we tend
+    to reason about agents as like we just imagine our head a human and then we replace the human
+    with a robot which kind of works but there's some places where it breaks down most notably that
+    agents are uh scalable so so you can spin up 50,000 agents in parallel if you have sufficient
+    compute and then spin them down once their task is done and if you imagine that use case and you
+
+[00:06:08]
+    for whatever reason wanted all 50,000 those 50,000 of those agents to have access to money for
+    whatever they're doing there's some like logistical challenges like are you going to create a
+    virtual card for every single one of them to use money and then create a bank account as well or
+    are they all going to request transaction from some Central W that you have to approve like it's
+    complicated it's may be solvable but with uh a blockchain like salana you could just if they
+    have internet access they can just create wallets like it's just very simple so for payments I'd
+    argue that like time will tell but permissionless may actually be quite useful and then as soon
+    as an agent wants to do anything that's not just payments so whether that's fundraising
+    borrowing money trading literally any other Financial activity I think that's where something
+    like salana like there is no second best there there's no like easy like NASDAQ API for an agent
+    to to access that lets them trade stuff or JP Morgan API for them to borrow money like we might
+    get there maybe these financial institutions end up realizing that agents are an important
+    customer base but uh that already exists today so to me as soon as the agents become something
+    that we trust with sort of multi-turn uh economic coordination like it's pretty obvious to me
+    that blockchains are simply the simplest thing for them to use uh yeah that's my take hey one
+    other thing I'll say maybe this will be a fodder for future discussion I don't fully understand
+    the the verifiability thing to be honest okay that's good we can talk about that later um but
+    yeah maybe
+
+[00:07:40]
+    Switching gears a bit I know there's probably a lot of builders in the audience we love to
+    understand kind of your guys' perspective on what they should be looking at when trying to
+    choose a chain for their AI project or AI agent you know like when it's a defi project you're
+    looking at liquidity Community what type of you know kind of defi project that they're doing but
+    like for AI agents probably there's new set of parameters that Builder should be kind of looking
+    at in your perspective what what are those yeah so that's that's a that's a great question um so
+    specifically uh within coinbase developer platform and you know with with uh Bas which is uh you
+    know coin bases uh evml 2 the main things that we focus on for uh for agents and AI agent
+    Builders is access to really powerful wallets uh via Smart wallets uh you know account scratch
+    in which allows you to uh you know quickly spin up agent wallets that are able to transact uh
+    with uh gas sponsors I think going back uh to the point that we were talking about just a moment
+    ago it's very likely that if you build something non-trivial with agents you'll want to you know
+    you're not going to have a single agent that's doing everything for you you're more likely to
+    have many agents or many agent swarms that may need to dynamically spin up and spin down wallets
+    individually adding uh you know native tokens uh uh to uh you know spend for gas on all those
+    wallets dynamically is a fairly non-trivial engineering problem if you're able to sponsor gas
+
+[00:09:11]
+    using AA wallets that's definitely something that's a big Pro and something that we provide
+    natively within agent kit today yeah I think um we sort of have a similar Outlook in that the
+    friction required to utilize the chain for agents is a very um important thing to minimize so
+    and also just generally speaking like economic incentives matter a lot for developers humans or
+    not and so for example Sonic offers something that almost no other chain can offer um because it
+    would compromise other chains Economic Security um is 90% FM which is basically you think about
+    a YouTube Creator model when um you put out a video you have Revenue based on the amount of
+    viewers that the gets and so what Sonic has is sort of a Creator economy for um developers in
+    the same way where developers will earn 90% of the gas fees that their contracts generate on
+    chain back and um basically this is taken from the the validator share and given it given to the
+    developers instead so it sort of changes the economic model that has existed for a very long
+    time with misaligned incentives in the blockchain space and the way it applies to agents is that
+    now your agent can monetize um your application or the application that the agent develops
+    without having to sort of like frontload Capital raising with a with a token or something like
+    that that just sort of is just not good long-term incentive alignment wise and so agents
+
+[00:10:43]
+    can go out and they can make a lot of money um just by getting users to use the protocols and so
+    then the protocols are incentivized to be good and so it creates a a thriving Network and then
+    one other point I'll mention is just in terms of tooling and ecosystem sort of robustness um the
+    layer one focused approach that we've taken is that we centralize all of our um resources onto a
+    single layer one that has every imaginable Dev tool that you could need uh every sort of piece
+    of infrastructure that you could need so the agents can sort of um compose just compose a bunch
+    of stuff and build whatever they need to build uh without having to sort of have sort of like
+    like the layer to sort of fragmentation that you're seeing where this is not available on xchain
+    and this is not available on y chain but one of them is available on each so we're focusing all
+    of our efforts on the Sonic layer 1 which is basically an improved version of an evm layer one
+    and we're sort of trying to make it a home for humans developers uh human developers and non-
+    human developers alike in the future so I think that's sort of what it is you optimize for human
+    devs and you're automatically optimizing for agent devs as well I think similar lines overall
+    like and probably what some others will touch on as well is the idea of like performance and
+    this ibrl I think is a shared interest overall is we need to be able to in like increase the
+    effective like block space essentially of like blockchains so like in the current state
+
+[00:12:14]
+    where users are the ones that are manually interacting with blockchains uh this idea of being
+    able to not only just like scale up like agents and participants in a system we need to be able
+    to meet that demand so there's definitely this uh key concept of like performance as well as
+    Laten I think the other aspect too is that these are businesses that are like people are
+    deploying these agents and they have to consider what environment they're working within I think
+    the other sense too to consider is like mature like Dev tooling and the the breath of tooling
+    that you have to actually be able to do more complex flows so I think that's something that a
+    lot of these teams would also consider is uh you can start with like a base piece of maybe like
+    execution and this ability to just have like an input uh you know sort of intents are
+    essentially just like maybe slightly Dumber agents relatively without the ability of of
+    reasoning and you have this output that happens but really from like input to Output there's a
+    lot of like execution or other tools that you might want to call uh as well as like the full
+    like developer like platform as far as considering like what's what's it hosted on and how that
+    actually is ensured that it gets from like input to Output so I think the combination of both
+    just underlying blockchain infrastructure and considering these senses of performance as well as
+    the environment that you're developing it is probably some of the key components to consider I
+    I'll have a slightly different take Dev tooling is important in so far as like your quality of
+    life
+
+[00:13:45]
+    is better as a developer if you have a place with good tooling but Dev Tooling in my observation
+    is like it gets built in the places where there a demand the thing that's really really
+    difficult to do is to get attention uh and be in sort of like a capital Rich environment like
+    I'll use a bad analogy why does everyone uh who launches a mobile app why are they willing to
+    give 30% to Apple uh to be on the App Store it's because distribution and attention is like the
+    scarcest resource that exists today and so I think like actually if you're if you're building
+    any kind of application agent or otherwise like the first thing you do is like okay where can I
+    actually get any meaningful amount of traction then you like look at the set of ecosystems where
+    that's possible then you can look at okay like is there tooling here that's useful for me etc
+    etc but I think your like first order thing to have a su successful commercial Endeavor is like
+    where is their attention and money um so that's like the the one thing I would sort of layer on
+    top of some of the things that I mentioned already awesome maybe a a quick fire around because I
+    know we're kind of running out of time um what is the Primitive or optimization that you are
+    either building on or is part of your ecosystem that you're most excited about specifically for
+    you know AI projects or AI agents yeah so the main thing that coinbase developer platform is
+    working on with respect to agents right now uh is uh coinbase's agent kit uh it is an AI
+    framework uh and model agnostic set of tools that allows uh developers to quickly spin up AI
+    agents with access to
+
+[00:15:18]
+    any evm or svm uh with a variety of wallet support with CDP API wallets uh preview server
+    wallets uh VM accounts Etc uh we focus on making it easily extensible uh to other protocol
+    families outside of evm and svm as well uh quick to add new wallet support and a vast set of dii
+    protocols uh that agents are able to interact with our main goal is to provide a wallet to every
+    AI agent uh that get spun up today um for me I think for Sonic the most exciting thing is
+    actually a ux thing that AI enables um so basically there are a lot of users who don't know how
+    to do various actions on chain that a technical person might be very comfortable with and so for
+    example um doing a transaction here staking this into here and then like doing a third thing um
+    and that's sort of a complex flow for them but there's a clear intention that the user has like
+    I want to get this token I want to get be part of this protocol and then end up here um if you
+    can describe that intent in natural language to an agent and the agent can construct a
+    transaction chain for you obviously with U verif verifiable security and and all this kind of
+    thing you solve that problem then you have a really good ux boost if you can build that into
+    existing wallets and and infrastructure and so that's actually what some of the projects on
+    Sonic are trying to do with AI sort of stepping away from agents for a second it's like AI has
+    many different applications like I said some of them not so good for blockchain but some of
+
+[00:16:49]
+    them are really good for blockchain and this natural language translation of complex technical
+    tasks and Concepts is is one of them and I'm pretty excited to see how that turns out on Sonic
+    thanks yeah for I layer it's this this sort of Gap from you know input to Output there's a lot
+    that is happening behind the scenes for these agents uh you know whether these are like data
+    services including like shortterm memory where you might be able to store it on something like
+    aan da the focus for I da is to scale essentially the effect of block space for ethereum as well
+    so I think there's different categories that we think about that and parts of execution that
+    happened between this input desired output when you're talking about like verifiable Services uh
+    so anything from like data services to data development or model development uh model deployment
+    as well as these tool calls essentially those tools that enhance the abilities of Agents
+    themselves whether this is getting like outside data Fe feeds or the other side where you want
+    to consider uh we want you know agents to be able to perform and execute properly and still have
+    these guard rails so those services that can also provide like policies essentially ensuring
+    that once you put money into this agent and it's running off and doing whatever you also want to
+    ensure that it's doing the intended action that you desired or specified and hopefully also uh
+    those are like executed correctly so I think this like full stack sort of uh from intention to
+    execution is is really what we're thinking about at Ian
+
+[00:18:20]
+    lay I'm going to cheat a little bit I actually don't know if like any particular piece of
+    infrastructure is like that necessary I also think it's like a little backwards like usually you
+    have something you want to do and then you back into like okay what are the tools that need to
+    exist for me to build the thing that I want to build and so actually what I'm more interested in
+    is like seeing people do more experimentation with uh at this stage probably the ver like
+    verticalized agents I don't think we're super we're quite there yet for very general purpose
+    agents but people thinking about building actual consumer or Enterprise applications with
+    specialized agents uh and with that experiment I think that'll teach us a lot about like what
+    needs to exist CU otherwise you build infrastructure in a vacuum and and a lot of stuff like
+    just doesn't end up being that useful because it doesn't solve anyone's problem cool well looks
+    like we ran out of time but thanks so much for the panelists for your insights [Applause]
+

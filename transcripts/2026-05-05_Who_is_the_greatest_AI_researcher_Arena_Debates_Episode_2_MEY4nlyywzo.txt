@@ -1,0 +1,269 @@
+====================================================================================================
+VIDEO 67 of 212
+====================================================================================================
+Title:       Who is the greatest AI researcher? | Arena Debates | Episode 2
+URL:         https://www.youtube.com/watch?v=MEY4nlyywzo
+Published:   2026-05-05
+Duration:    00:05:26
+Views:       213
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Is agentic coding overhyped? Who is the greatest AI researcher?
+
+Cohort 0 teammates Sanjay and Tharun make their case in the second episode of Arena Debates.
+
+00:35 - 02:25: Who has contributed more to AI: universities or companies?
+01:56 - 03:16: Is agentic coding overhyped?
+03:21 - 05:10: Who is the greatest AI researcher?
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    The cohort says you guys are the two smartest people.
+
+[00:00:02] »
+    We're [music] joking.
+
+[00:00:02] »
+    Yeah, they're kidding.
+
+[00:00:04] »
+    Richard Sen has also not published anything right now to be honest. [laughter]
+
+[00:00:07] »
+    He's the guy the smart.
+
+[00:00:11] »
+    Hey everyone, this is episode two of arena debate. [music]
+
+[00:00:17] »
+    The cohort says you guys are the two smartest people in the arena. Is that true?
+
+[00:00:22] »
+    Good joke.
+
+[00:00:23] »
+    No, they're kidding. [laughter]
+
+[00:00:25] »
+    Uh, I'm T and I'm working as an AI researcher at a company called Maker. I'm working for a YC
+    company trying to build agents for BI.
+
+[00:00:33] »
+    All right, question number one. Who has contributed more to AI, universities or companies?
+
+[00:00:40] »
+    Yeah, for sure. I think universities have contributed much better uh when it comes to uh
+    artificial intelligence because like uh before deep mind existed uh even the CEO of deep mind he
+    himself is a PhD scholar. He contributed to a lot of research.
+
+[00:00:54] »
+    Good point. So I think the major contribution came from uh universities.
+
+[00:00:59] »
+    Uh I disagree with that. I think the major contribution is made from companies like OpenAI is
+    the one uh which came out with GBT
+
+[00:01:09] »
+    uh and then anthropic all these companies. Nowadays no one wanted to pursue PhD rather they
+    wanted to work for companies and I agree if like all the researchers actually went to any
+    university it's like uh if if everybody must have done schooling it's not like school is
+    important for actual artificial intelligence
+
+[00:01:28] »
+    but uh I think companies are only doing scaling scaling right like they are not contributing to
+    the main uh core part of the AI like which is algorithms laws optimizers
+
+[00:01:39] »
+    I don't think uh unities are doing right. When was the black propagation or gradient descent all
+    these things in
+
+[00:01:45] »
+    it came from universities right neural nets came from uh universities research came from
+
+[00:01:51] »
+    2019s but what about now deepse
+
+[00:01:55] »
+    reasoning models or
+
+[00:01:57] »
+    what are these even if you
+
+[00:01:59] »
+    you guys want to keep going I'll give an extra 30 seconds if you guys want to keep
+
+[00:02:02] »
+    even if you look at the algorithms like GRPO they came from universities uh not from frontier
+    labs
+
+[00:02:07] »
+    that's a good point
+
+[00:02:09] »
+    what about the actual contribution which is going on right now.
+
+[00:02:12] »
+    They're just scaling it up like they're not contributing anything.
+
+[00:02:14] »
+    I think there's no fundamental innovation happened in the last 15 years or something like that.
+
+[00:02:19] »
+    But also there's lot of algorithms that gatekeeping. They're not publishing anything.
+
+[00:02:23] »
+    I think I do have to give it just he has a point.
+
+[00:02:26] »
+    The next question is agentic coding is overhyped. [laughter]
+
+[00:02:31] »
+    Okay,
+
+[00:02:32] »
+    I'll I'll let you pick since you lost. [laughter]
+
+[00:02:35] »
+    Not the hardest one.
+
+[00:02:37] »
+    Okay, so you're four. So you have to argue that agent decoding is overhyped and you have to
+    argue that it is not.
+
+[00:02:42] »
+    Yeah,
+
+[00:02:42] »
+    of course it's overhyped. If you see the benchmarks, agent coding is only good for next year's
+    projects. Many projects it's not good. I'm not saying it is good. It is overhyped. Companies are
+    trying to overhype it so that they can get more funding.
+
+[00:02:54] »
+    I I I don't think it's overhyped. I think it's the fundamental block of how to use uh AI for uh
+    you know expanding the use case of AI for uh more tasks without agent decoding. Uh uh I mean
+    agentic LLMs like this is not possible. So expanding of various tasks is not possible without
+    agents. So
+
+[00:03:16] »
+    I think you got that one.
+
+[00:03:17] »
+    No, you're just showing sympathy I guess.
+
+[00:03:19] »
+    No, no, no. I I think I think you got a better argument. The last question is who is the
+    greatest AI researcher?
+
+[00:03:25] »
+    I would say the father of reinforcement learning bat. I would say yeah so I think uh he he has
+    done major contributions like even if you look at uh one of the models he trained it's GP4 which
+    is uh one of the major contribution and unlock agentic coding and agentic tasks uh so yeah go
+    ahead
+
+[00:03:46] »
+    okay I think great researcher not only means something uh it has lot of terms he has to be uh
+    contribution to the society is one of the important aspect I think is one of the co-founder for
+    GPD and he didn't do anything after GPD4 came
+
+[00:04:04] »
+    like he started SI and he did not even publish open source work any of this after that
+
+[00:04:09] »
+    true it's true
+
+[00:04:10] »
+    but Richard certain is father of reinforcement learning he's the basis everybody's trying to
+    like all these language models the one is like reinforcement learning with human feedback right
+    he's the father he [music] inspired many people
+
+[00:04:22] »
+    Richard Sin has also not published anything right now [laughter]
+
+[00:04:26] »
+    he's the guy father reinforcement the book he
+
+[00:04:30] »
+    he he he's the guy who made podcast and what he said like the approach we are going is
+    fundamentally wrong
+
+[00:04:36] »
+    true
+
+[00:04:36] »
+    yeah he even said like llm are going to reach a peak like it's not the future
+
+[00:04:42] »
+    yeah but he didn't publish any open source work
+
+[00:04:44] »
+    what did Richard certain publish recently
+
+[00:04:45] »
+    he's the guy who wrote the book and inspired many people to go into the reinforcement approach
+    [laughter] if he wasn't there people would not go reinforcementing approach he would be going
+    for imaginate approach yeah
+
+[00:04:55] »
+    Richard certain created reinforcement learning But Arl Hitchf is contributed by someone else.
+    Like it's not
+
+[00:05:00] »
+    Google created like
+
+[00:05:01] »
+    I mean
+
+[00:05:02] »
+    okay so I guess to summarize you're saying this guy created the foundation
+
+[00:05:06] »
+    this guy scaled up and it reached millions of views.
+
+[00:05:09] »
+    Okay. I think we'll end it here. I think I have to give it to you Sanjay.
+
+[00:05:12] »
+    All right that's 2-1. You were the first loser of arena debates.
+
+[00:05:16] »
+    Um you're the first outright winner.
+
+[00:05:19] »
+    Thank you.
+
+[00:05:20] »
+    Congratulations.
+
+[00:05:22] »
+    Yeah.
+
+[00:05:22] »
+    What do you get? You get you get to cheer that you're the first winner.
+

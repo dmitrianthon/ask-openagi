@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 24 of 212
+====================================================================================================
+Title:       AI will KILL Email in 5 years
+URL:         https://www.youtube.com/watch?v=dMhFFY6stAo
+Published:   2026-09-16
+Duration:    00:00:28
+Views:       1,163
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+AI is coming to every device you own, and email is first.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    I think by 5 years from now, AI will be absolutely [music] everywhere. Every single big
+    corporation will find a way to imbue every single electronic thing on you with AI. So, you log
+    in to to email, maybe the UI will look completely different. It won't look like email anymore.
+    [music] Your Gmail knows what's on your calendar. Everything will be done for you that you
+    didn't care that much about, right? Because the answer was already granted to the sender because
+    it knew from your calendar that you weren't available that day. And then only the things where
+    AI doesn't have enough information, you just log in to your email.
+

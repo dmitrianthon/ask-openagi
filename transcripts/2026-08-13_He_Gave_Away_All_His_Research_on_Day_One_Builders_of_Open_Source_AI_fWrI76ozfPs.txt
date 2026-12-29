@@ -1,0 +1,66 @@
+====================================================================================================
+VIDEO 38 of 212
+====================================================================================================
+Title:       He Gave Away All His Research on Day One | Builders of Open Source AI
+URL:         https://www.youtube.com/watch?v=fWrI76ozfPs
+Published:   2026-08-13
+Duration:    00:01:24
+Views:       36
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+On day one of the Sentient Arena, Jessup posted his entire OfficeQA research to Discord for everyone
+else to see.
+
+He talks about why the knowledge mattered more than the win, what open source means to him, and how
+sharing his work built him a better network than keeping it would have.
+
+Apply for the $42M Open AGI Grant Program: https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    [music]
+
+[00:00:06] »
+    The culture is you know, the arena is able to like have a lot of people, talk to people
+    networking. I think it's valuable. So, you should definitely join [music] the next cohort. We're
+    working on Office QA. Just working on the finance documents and having an LM be able to read in
+    large amounts of data. This is a problem we've never worked on before. I think it's very
+    exciting. And I think this is a great learning experience, right? And I think that's part of my
+    approach, which is I don't really need to win the arena, but the you know, the knowledge that
+    you gain through the process is more valuable. What I'm I did the first day and second [music]
+    day is I actually open-sourced all of my research. So, if you go on Discord, you'll be able to
+    see. I was the only person and the first person that released everything. So, I released the
+    first research proposal, second proposal, and solution proposal for the Office QA. So, everyone
+    has the same information that I do. I think that's in line with the you know, open-source kind
+    of you know, philosophy at Sentient.
+
+[00:01:11]
+    And I think it has worked out well because now, you know, you get a better sense of community,
+    you have better networks. So, I'm very proud of that so far.
+

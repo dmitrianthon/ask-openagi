@@ -1,0 +1,27 @@
+====================================================================================================
+VIDEO 25 of 212
+====================================================================================================
+Title:       AI Must SLOW DOWN
+URL:         https://www.youtube.com/watch?v=AC6leWQobpY
+Published:   2026-09-15
+Duration:    00:00:27
+Views:       1,192
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Open sourcing everything and going full speed is not a plan. It's a handover.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    What do you think about AI accelerationists who think [music] make all data available? Let's
+    just make AI grow as fast as possible.
+
+[00:00:06] »
+    I think it makes no sense. [music] I think if you're going to go ahead down this path, you want
+    to make sure that that data is protected somehow. If you were to open source all the data in the
+    world right now, where is the power [music] still centralized or where is the power still
+    aggregated? It's not in this decentralized community that Sentient is is is putting [music]
+    together, right? We're actively building it right now. We're in the process.
+

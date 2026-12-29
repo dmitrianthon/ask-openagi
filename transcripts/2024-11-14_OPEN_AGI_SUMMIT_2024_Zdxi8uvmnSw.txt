@@ -1,0 +1,1594 @@
+====================================================================================================
+VIDEO 171 of 212
+====================================================================================================
+Title:       OPEN AGI SUMMIT 2024
+URL:         https://www.youtube.com/watch?v=Zdxi8uvmnSw
+Published:   2024-11-14
+Duration:    02:36:33
+Views:       187
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:07:42]
+    Good morning, everyone, and welcome to the Open AGI Summit. It's great to have you here, and
+    today we're going to have a packed day of brilliant minds discussing Open AGI and showcasing
+    their cool products. First, I want to start by thanking our partners, Google Cloud, Polygon, SCB
+    10x, Sentient Foundation, TechSauce, and SCBX, as well as our gold sponsors, Vana, Symbolic
+    Capital, Assister, Sphereon. Silver sponsors Jensen, Olas, and Open, ZeroG, Biconomy, Ritual,
+    Chainbase, OpenGradient, Theoric, and Nillian, as well as our bronze sponsors, Mizzou, and
+    Fraction. Now I will hand it over to Sandeep Nival, the founder of Polygon, and a core
+    contributor at Sentient Foundation, as well as Pai Pailin, the CEO and partner of Venture
+    Capital at SCB 10x.
+
+[00:08:40]
+    Thank you. Hello, everyone. Thank you so much for joining us. But I hear that the DevCon is
+    going really great. A brief about Open AGI event, like why we did that. And it was originally
+    spearheaded by Sentient Community. The purpose for that was that Sentient is trying to build
+    this open version of AI, which is actually like we all know that AI is essentially a
+    centralizing force.
+
+[00:09:35]
+    And the original thesis was that how can we use crypto game theories and crypto economics to
+    make sure that AI can be built in an open source environment. And the outcome of that thesis was
+    that the core thing we need for this is model loyalty, like which is the core mission of
+    Sentient, meaning that making models loyal. If we make models loyal, that means that they can be
+    loyal to a financial contract. If they can be loyal to a financial contract, that means that the
+    communities that are building them, they can be paid back as a return to their contribution. And
+    the Open AGI Summit also, the core gist was this only that not only help Sentient and not only
+    take the word out for Sentient, but also help other projects or contribute and bring together,
+    congregate all the good projects who are building in the same direction, who are building in the
+    direction of building Open AI can be built, can be brought together.
+
+[00:10:49]
+    And that has been the core theme of Open AGI event. I'm really, really proud and happy to see
+    that Open AGI event has become really big. And some of the biggest name in the crypto AI space
+    who are building there here. And we have a lot of sponsors. Thank you so much to all of our
+    sponsors, to all the speakers for joining us. And also, thank you so much for special thanks
+    actually for SCB 10x for giving us the venue. Also, recently, we did a very interesting thing in
+    San Francisco, which was called this werewolf event, which is basically a tournament for people
+    creating AI who can actually reason with each other and create AI agents who can play this game
+    of, strategic game of werewolf.
+
+[00:11:46]
+    And what we realized is that doing this small experiment at a much smaller scale only, we were
+    able to realize that we'll be able to grow the AI models, their reasoning capabilities by
+    bringing communities together, bringing AI developers together, and they can contribute and
+    participate in a particular kind of a campaign or a competition. And using that, a lot of
+    synthetic data can be generated. Using that, a lot of techniques can be created which can grow
+    the reasoning power of models on their own. So this is like a one small example where the
+    communities can come together and build these models, which can be open, which can be open
+    source available to everyone, and they can be grown by the community.
+
+[00:12:35]
+    All the loop that needs to be closed back is what we call model loyalty, using which this value
+    flow can go back to the original contributors. And so this is one experiment and we are already
+    seeing so many amazing things happening in the crypto AI ecosystem. And we believe that together
+    as the entire crypto AI ecosystem and the crypto ecosystem, like the researchers in the crypto
+    ecosystem, we will be able to fight back this big risk that humanity is facing, which is the
+    centralization of AI. With that, with that mission in mind, let's get the event started. Thank
+    you so much, guys.
+
+[00:13:24]
+    Now I'm gonna announce Pai Pailin, the CEO and the partner of venture capital at SCB 10x who
+    they were graceful enough to offer us this venue and host us and I'll hand it over to Pai now.
+    Thank you. Good morning, everyone. Welcome. Good morning, everyone. Welcome to Open AGI Summit.
+
+[00:14:09]
+    Can you show? Can you show Han if you are developers in this intersection of AI and crypto? Wow,
+    okay. Feel the energy here. So my name is Pai. I'm the CEO and partner of venture capital at SCB
+    10x. SCB 10x is a corporate venture capital arm of SCBX Group, one of the oldest and largest
+    banks in Thailand. We act as a speedboat to explore new technologies that could potentially
+    disrupt financial service. We have venture capital investments as well as tech lab and R&D
+    initiatives. We invest in early state startups globally in the area of AI, blockchain, web 3,
+    and fintech.
+
+[00:14:57]
+    And the intersections of crypto and AI are one of the areas that excited us the most. I think
+    today I believe we are in a pivotal moment in our tech history, where we've, why AI continues to
+    advance at a breathtaking pace, we face a crucial choice. Whether we want to see the futures of
+    AI still remain concentrated in the hands of a few, or will we embrace the future of AI where
+    its potential and power are accessible to all? The convergence of blockchain and AI is not just
+    about tech innovation to me, it's about democratizing the future of intelligence. And I think by
+    doing that, we're starting to see more and more infrastructure.
+
+[00:15:46]
+    It's not just a dream, we're starting to see more infrastructure doing this from open-source
+    models, loyalty model, open-source model, loyalty that Sandeep's talked about, as well as
+    decentralized compute and data networks. So we are moving towards a more infrastructure for a
+    more equitable AI. At today's summit, you will hear from pioneers who are working in this space
+    and making this vision becomes a reality. We are excited to back the founders with this vision
+    and become the part of shaping these two technologies and to ensure that AI will become, in the
+    future of AI and our internet, will be transparent, open, and accountable to all. So hope you
+    all enjoy the summit.
+
+[00:16:32]
+    Thank you. We're gonna get the event started with a fireside chat on coordination and
+    intelligence and the birth of Open AGI, and it's my pleasure to announce Professor Pramod
+    Vishwanath from Princeton University and a core contributor as sentient, as well as Sriram
+    Khanan, the founder of Eigenlayer. One fortunately wasn't able to come to Thailand in person,
+    but he's gonna be joining over Zoom. Please welcome our speakers to the stage.
+
+[00:17:37]
+    Hi Sriram. Hello, hi Pramod. Welcome, sorry to miss you in Thailand, and what we have you here
+    virtually, so you wanna get started? Yeah, my pleasure. Can I go first? Yeah, please. Okay,
+    awesome. Hi everybody, pleasure to be here. I'm Sriram, unfortunately I couldn't be in person,
+    but really excited to join on this thing. Okay, so when you think about community-owned AGI,
+    that's the goal of sentient. We can ask, why is it important to have community-owned AGI?
+
+[00:18:23]
+    And there's an obvious answer. The obvious answer is that, if you don't want to depend on
+    centralized parties for building intelligence that is going to empower all of us. So clearly
+    that's a fragility risk, just like, all the countries depending on one country for issuing a
+    currency creates a risk. So that part is very similar to the crypto story. There's another part
+    which is unique and special in the crypto story, which is permissionless innovation. The
+    innovation is this idea that anybody can come and create new interesting things without
+    themselves having to be trusted.
+
+[00:19:08]
+    And that's why you see the explosion of DeFi applications. As an example, somebody who you don't
+    need to know who they are. An anon can create a financial product with the same amount of trust
+    that a JP Morgan or a Morgan Stanley can. So permissionless innovation is a superpower that
+    crypto unleashed. One of the things that happens with permissionless innovation at Eigenler is
+    new things emerge that nobody would have thought about. It's in itself. So if you look at the
+    large time scale of history and how intelligence itself came to be, it is a product of evolution
+    and natural selection, not out of intelligent design.
+
+[00:20:02]
+    So if that process of evolution has led to this explosion of intelligence, not of artificial
+    intelligence, I mean, one could argue whether it's what is artificial and what is natural, but
+    all of the intelligence that we see and variety and divergence that we see today, it's not that,
+    you know, because humans became intelligent, there's only one species on planet Earth There are
+    millions and billions of species on planet Earth, all of which have found survival niche to
+    exist in. And this creates an interesting property which AI researchers call open-endedness.
+    Open-endedness is, you know, even though each agent, each person, each organism may have an
+    objective, even that's not clear.
+
+[00:20:50]
+    Together, this whole process of evolution has no specific purpose. Together, this whole process
+    of evolution has no specific objective. It's an open-ended system which produces endless variety
+    and intelligence as a consequence. If that's the case, why would we expect one company, one
+    individual, one small group to have the unique vantage point to create what will become
+    artificial superintelligence? I think that leads me to my theory of AGI and why we need
+    community, not only community-owned AI, but also community-created AI, community-created AGI.
+
+[00:21:36]
+    And you find today there are lots of bottlenecks in this process, lots of knowledge that is
+    missing to the community to actually go and replicate what open AI or other major companies like
+    Gemini or other models can do. These information is not public. So I see sentient as taking
+    major strides in creating both community-owned but also community-created artificial
+    intelligence. This leads to divergence, open innovation and endless variety. There is no
+    specific objective function. The objective functions come from the individual vantage point of a
+    variety of individuals. So this is something that could actually lead us into this next
+    frontier.
+
+[00:22:26]
+    As we see today, news and rumors, which may or may not be true of scaling loss that as you keep
+    increasing the computer data thrown into these transformers, you'll get better and better
+    intelligence, a slowing, not stopping, but a slowing of these scaling loss. So I think the
+    vantage point, this moment in the Zeitgeist is particularly interesting and unique for all of us
+    to contribute to community-owned, community-created models so we can create this open
+    innovation. And I think the key unlock, one very important unlock here is loyalty. The idea that
+    when you create something, you have ownership in it. You have a mechanism that this model stays
+    loyal to you.
+
+[00:23:14]
+    And I'll hand the floor over to Pramod to talk a little bit about that. Thank you, Sriram.
+    Thanks for that. And welcome all. Thanks for coming to our event. And I want to give just a
+    short preface. Thanks to Sriram for giving an insight on what he thinks of AGI, what's the role
+    of community and everyone contributing towards AI in the course of crypto, which is
+    permissionless innovation. And he ended up with this key word loyal and loyalty, a very non-
+    technical and a very emotional human award, but very close to AI.
+
+[00:24:03]
+    So when I talk of AI, if I want to look at who's consuming AI, the whole world is consuming it.
+    Nearly every consumer, man, woman, child, all businesses, huge impact, this goes without saying.
+    Somewhat, I mean, less obvious, but it's also clear for everyone in AI is that it's a very
+    accessible technology. I've been around for a few decades doing technology since I'm an old
+    timer, since web one. And it's a very accessible technology compared to, let's say, some other
+    things we've done before. Shake and bake, I call it. And very large developer base. And if you
+    include energetic, excited, starting with high school students, you have tens if not hundreds of
+    100 million potential developers. A very large number of applications to do. If I look at such a
+    large landscape, everyone in humanity using it and businesses, and so accessible developer base,
+    surprisingly in terms of delivery and building, it's very restricted in what you can do.
+
+[00:25:00]
+    Either you do the closed world, which is the big corporations, the trillion dollar market cap
+    corporations, open AI, a closed AI, or you go the open route, you work on some open source
+    models released around, and you're freely given away. You upload your innovations and hugging
+    face, and it's a permissionless innovation. A huge advantage is that, of course, you can
+    innovate, accessible, but there's no flexibility or any programmability around how to monetize,
+    how to build, and moreover, how to control it. And this kind of a dichotomy forces innovation on
+    the left to reach customers through a very narrow pipe.
+
+[00:25:46]
+    So if you're a, I mean, I'm a professor at Princeton University. I've been a professor for some
+    time, and the students who work through it basically have to prove themselves through their
+    innovation, not by actually developing anything, but submitting themselves to this treadmill
+    test, which is to go through, put their repose on, let's say, GitHub or Kaggle or hugging face,
+    or what you're specifically trying to do, and hope for downloads, PR, pull requests, stars,
+    basically some kind of brownie points that you did well. And if you're an academic and somewhat
+    researcher, then you go submit to some academic conferences and hope for citations. Kind of a
+    rough game. Why? So that you can put one line on your CV, go all along this narrow pipe and
+    apply for a job at the big corporations.
+
+[00:26:32]
+    Kind of a sad situation in terms of how much available the tech is to developers, how badly they
+    are needed, but you go through this narrow pipe. Kind of a societal problem, really. And the
+    goal that I've been largely thinking about is to even this access, which go, being able to take
+    your innovation and go directly to applications. Most of all, be able to make a living out of
+    it. So the first word about making a living is monetization. And I should be able to share the
+    model openly. One way to monetize, of course, is the standard business. You build it, you keep
+    it to yourself. Perhaps an old-school way is to trademark it or patent it. Hard to do both in
+    AI.
+
+[00:27:17]
+    So usually what people do is to just keep it closed and build a vertical business model, which
+    is the traditional closed model. The trouble with this, of course, is that it's a very, very
+    heavy lift. And that's why very few companies can succeed. The other aspect, less known, is that
+    you have to do everything yourself. It's not permissionless innovation. Other people can't build
+    easily on you. And in a way, but I would like to be open. So that way it has the ethos of
+    crypto, allows permissionless innovation to build on top, yet have ownership. Ownership means I
+    should be able to track usage and associated economic value. Kind of like think of it as
+    property rights, the bedrock of our civilization, but for AI. It went through, software
+    engineering went through this way back when Microsoft was giving away Microsoft Word.
+
+[00:28:04]
+    They came up with this idea of .exe formats, executable so you can't reverse engineer the
+    source. They hid some ways in which licenses can be checked. And that's how they worked around.
+    And I'm asking here, what's the .exe equivalent of a neural network or a model? That's on the
+    monetization side. And that is tracking usage. The bigger thing is to track appropriate usage,
+    which is I should like it to be used in a way that is appropriate to the ethos and what you may
+    call my own wish on how it should be used. In AI, this is known as safety or alignment. And
+    largely, both AI development and alignment get mixed up, making it a significantly complicated
+    thing to do both.
+
+[00:28:54]
+    And thinking of it this way, releasing openly yet controlling it, kind of decouples these two
+    problems. The question is how do you do this? You want to release it away, give it away to
+    people, yet control it. Kind of seems like an impossible question, except cryptography does
+    magic, which is that it tries to do things that seem impossible. And cryptography addresses this
+    problem too. It's called IO. And one of the grandest challenges in cryptography, solving this is
+    so called crypto complete. Essentially every open problem in crypto gets resolved. The thing
+    with IO will resolve OML, open but monetizable and loyal. But the thing is even theoretical
+    understandings are hardly there, not to mention very, very far away from practicality. So crypto
+    is not getting there.
+
+[00:29:41]
+    But I would like to work on this. This is at the heart, building an OML. It's a library. Think
+    of it as a cryptographic primitive, hash function or a signature. Yet it's an ML library. So dot
+    OML is a neural network file format. You replace dot ONNX, dot TF, dot CFTF, dot OML. And it's
+    like an ML library and a crypto library built together. But cryptography is nowhere ready. So
+    how do we do this and what do we do is the core heart of what I've been working at and the
+    sentient sort of main focus from a scientific perspective and an engineering perspective. And
+    the way we do it is not by trying to solve the oldest problem in cryptography, but taking a new
+    look at the kind of applications that we have here.
+
+[00:30:28]
+    In cryptography, the bar is high. You want security in a worst case way for every input and
+    exactly right and for decades long. In AI, first of all, the data is not discrete. It's
+    continuous. So you can already think of some kind of squishing. If you're approximately
+    somewhere there, I'm okay. Second, I don't have to be worst case. Once in a while, some prompts
+    squeeze through my model. It's okay, big deal. As long as the majority are used correctly, I'm
+    good with it. And finally, models get obsolete in six to nine months anyway. So I don't need
+    like two decade or three decade security. I want a nine month security. And last thing is that
+    security is not black or white. In AI, if you pay me and be controlled by me, your model works
+    as prescribed, like GPT-4 or O1. If you don't, it becomes 3.5.
+
+[00:31:15]
+    That's okay. So there's a sliding scale to security and we use these kind of basic primitives to
+    use AI itself to build OML libraries. And there's a precedent in which I myself worked on and my
+    background is information theory and codes theory and coding theory and in the history of
+    communications like wireless, there have been just a few codes that went over the wires and over
+    the air. And we've been using AI itself to invent new families of codes that are new state of
+    the art. Think about... If you're curious about this, you can look up KO codes, knockout codes
+    from our research. So there is some precedent of doing mathematical objects with AI itself.
+
+[00:32:03]
+    And this is a similar spirit, a call for bringing AI itself to build new crypto libraries,
+    especially the kind that we want here for AI, because we use AI itself to build OML. We talked
+    about it at length, at symposium, very similar to this, which is very academic and somewhat
+    focused at Columbia a few months ago. We released sort of a scientific paper associated with
+    what OML is, defining it mathematically and showcasing the first set of solutions. And that was
+    also a couple of months ago. And today is a day where we're happy to sort of talk about it from
+    a very engineering and usability and product viewpoint. For that, you'll have to wait out just a
+    bit longer, a few more hours and my colleague will be talking about it.
+
+[00:32:50]
+    Thank you. We have a few minutes, it's a great time. Welcome all and we can take questions.
+    Hello professor, thank you for the sharing. I'm asking about like how to balance the efficiency
+    and try to protect also the privacy of the data part. Thank you. This is a model and privacy is
+    somewhat kind of an orthogonal aspect which is what data went into the model and it's kind of
+    separate. This is about ownership rights and how you want privacy is something kind of separate
+    and what is privacy, what do you want to protect is kind of orthogonal to this.
+
+[00:33:43]
+    For example, like say privacy AI inference or something. You know, one thing we good question
+    actually which is something I did not allude to at all in all my slides when people think of
+    crypto and AI is a good time to actually bring it up. What we think of crypto is not I told what
+    it is, I think but what it's not is that one may have thought of decentralized inference or
+    decentralized training. I mean hard enough to do them centralized and trying to do them
+    decentralized is kind of a herculean thing. It's not something we focus on and there are
+    multiple sort of simpler ways to go around that and I would like to allude to a sort of a series
+    of white papers we wrote on this of talking about which part should be decentralized which is
+    the way to think about it as a stack and the core heart of it comes down to ownership.
+
+[00:34:37]
+    That makes sense. Thank you, Professor. Thank you all. Next, please welcome the co-founder of
+    NIR, Ilya who's going to be talking about the role of agents in the user own internet. Okay,
+    great to be here we had a great introduction by Shiram and really interesting to dive in into a
+    sentient and kind of we had an introduction of actually what is user owned AI, community owned
+    AI loyal AI will be. Now let's talk about how we actually can evolve the internet itself now
+    that we, you know, starting to have this primitives and the first question is why? Like the
+    internet is great everything works, right? We are happy with it and the reality is like the
+    current state of a lot of pieces of the internet is already broken.
+
+[00:35:45]
+    If you go right now to Google, you search for some product or for some service you're
+    effectively bombarded by ads, right? Google is actually, because of them business model needs to
+    continue growing revenue effectively already addressed of their target user base and so they
+    need to bombard you with more ads on effectively every query and even if you, you know, go
+    through this it's not like you're actually getting the product you want, right? It's a massive
+    you know, number of steps you need to sign up you're giving your data to some other company to
+    some other service you have no idea who they are you then need to go through a payment processor
+    that also getting all your data and so and then you need to go and monitor all the updates and
+    figure out if they're actually shipping and I'm a Lisbon then you need to go through customs and
+    a bunch of stuff now we have AI assistants now, right? Which are amazing they know a lot of
+    things they are able to interact with us but they're actually not able to act they don't
+    actually do anything they just give you information I want to buy in a road bike and give you
+    some options and first of all you don't know if this option is even real but even if you do you
+    still need to go to Google get into ads and get into the previous steps now we've been trying to
+    address all of this with blockchains, right? We said like hey blockchains is a new way we're
+    going to do commerce we do finance but the problem is we built the biggest speculative engine
+    which is important, speculation is a massive economic driver that actually creates new value but
+    it creates value on top some value at services and products and you need it to actually bring
+    the mainstream consumers
+
+[00:37:17]
+    into this ecosystem and right now every chain is just like fighting for the developers and like
+    few users who are here and you know throwing massive incentives to them so we kind of did not
+    actually address the problem we have the technology but we don't solve the holistic problem and
+    so that's actually where NEAR comes in we want to be this conduit between AI and blockchain so
+    there is a new paradigm that's coming and this paradigm is effectively your AI assistant which
+    can be embedded into a specific application into a crypto wallet into your operating system
+    which will directly navigate and find services and products and smart contracts and AI agents
+    that it will be talking to that will do actual work do products etc your AI assistant doesn't
+    have a problem of only looking at first three links in Google search results it can look through
+    tens of thousands of options evaluate them based on your criteria and figure out which exact
+    product or victim service or information it needs to actually satisfy the query so it doesn't
+    have this problem where we relying on effectively somebody else's operating engine to make a
+    decision now AI assistant can be on your side with your information decide on many and many
+    things and so what we've been building is effectively infrastructure to power this we've built a
+    shorted blockchain that enables all the transaction and settlement of
+
+[00:38:48]
+    interactions we've been building chain abstraction which effectively removes the need to think
+    about the blockchain kind of designs, onboarding users into like specified wallets and even be
+    able to transact easily between chains and finally we've been working on user on AI to really
+    enable this experience and interconnect things and we've been working with a lot of partners
+    including many of the sponsors here to really build this future because the alternative is
+    centralized companies which have all of this internally we have data layer we have
+    infrastructure layer which is really kind of replicating a lot of the centralized internal
+    laboratories like open AI and Google doing all of this themselves right so huge amount of folks
+    in the ecosystem building this together finally there's been something missing something missing
+    around how do you actually interact and transact in such a way where you can bridge this gap
+    between AI web2 services and web3 services and so that's where we introduced Intense, a new type
+    of a transaction that allows to have information exchange between goods services, products,
+    agents users and effectively instead of saying like I want to execute this smart contract or
+    this escrow code you're saying I want to achieve this state I want to get a road bike in my home
+    and then somebody else figures out how to actually achieve that
+
+[00:40:20]
+    and quotes your price and quotes you like what it will take and how long now what's been missing
+    in blockchain is actually a few different pieces right many partners like if you delivering road
+    bike or building construction they require some form of attestation who are you where you are
+    and also in many real world use cases you actually don't have immediate settlement like in
+    blockchain and so you need a dispute resolution system you need a way to say hey actually it
+    will arrive in three days and if it doesn't we will refund you there's insurance or you know you
+    will receive like for example you buy an apartment there's a system like there's actually a
+    court you can go to if your apartment is actually not assigned to you in the specified period of
+    time similarly this should work between users assistants, AI agents in a very transparent way
+    right this is the same format and it effectively abstracts all the blockchains agents tokens
+    kind of smart contracts effectively in one kind of protocol so let's look at some examples so
+    how will this look like so imagine you have on your phone this assistant app well your assistant
+    will actually be proactive it will go and figure out that hey you like to read news in the
+    morning and will reach out to the newspaper and effectively fetch what is the local news it will
+    get some of the headlines and the costs of getting a full article now the important
+
+[00:41:52]
+    piece here micro transactions have failed with people because people really don't want to deal
+    with paying fraction of a cent here fraction of a cent there even transaction fees in blockchain
+    are very painful but an AI can easily manage effectively that in this case paying a fraction of
+    a cent is a better spend of money versus watching an ad in a different case right and so it
+    sends a micro transaction fetches effectively first three articles and shows summaries in your
+    recommendation feed as you're scrolling in the morning right so imagine this is a tiktok but
+    actually designed not to get you to spend all the time and watch it all the ads but instead
+    actually inform you make it smarter make you wealthier so that is what kind of user owned
+    focuses and making sure that user is more successful at the end now you as a user for example
+    when I read the article and it reaches out for the article but in this case it actually decides
+    to request an ad payment method right so instead of paying micro payment you can also have your
+    phone if actually a testing that you watched an ad on your device and use that proof as a
+    payment to effectively fetch a next article right so this is somewhat similar to what brave is
+    doing right now where ads are actually scored on the user device right you get better ads but
+    then the the platform itself can cash out this ad proof payments from the advertiser
+
+[00:43:24]
+    for newspaper to receive the payment right so this is just to show you different methods of
+    effectively interacting between different parties that are supported by this intent framework in
+    the future now a little bit more complex example I'm originally from Ukraine when the war
+    started we started a fundraising initiative and we had over a hundred volunteers effectively
+    managing this getting you know fundraising as well as getting requests processing them you know
+    allocating small amounts of money for people who needed help across Ukraine right so you can
+    imagine this is actually being done by a host of agents which effectively running in the
+    background as you starting this project right hey let's start this you know you have a project
+    you have lots of agents running on the background doing different things you have AI suggesting
+    you different ways to also provide help based on the input and based on conversations people
+    having so you have kind of a system that is working for you in in different ways and is itself
+    able to process money it's able to distribute money it's able to make decisions and there's a
+    lot of pieces that needs to be there to make sure that it's loyal that it's not actually doing
+    it's not easy to spoof but there's a lot of where a lot of the attestations come in where you
+    need KYC for example to receive payments and other things finally just another example where you
+    want to file taxes and as a company and so your assistant actually goes to a discovery agent
+    effectively you know a search alternative that will tell you who are different agents
+
+[00:44:56]
+    who are well suited in different different tasks and so you get the list it's not going to be a
+    list it's not going to be text output and you can decide to send information to one of them and
+    the agents themselves for in this case running inside secure enclaves and guarantee you data
+    privacy guarantee you kind of execution correctly so your tax information doesn't actually leave
+    effectively your device and a secure enclave of the agent environment so again this is just
+    another example of showing how discovery and privacy can work for you in this new future so we
+    released an alpha version of this it's obviously doesn't have all this functionality yet it's on
+    chat.near.ai but it kind of showcases the future right this is an AI agent that is able to call
+    other agents it can create sub projects effectively and run them and if we have a video you can
+    see this in motion so first of all it remembers facts about you so it has local memory per user
+    which is attached to your near identity and so it doesn't matter actually where you log in if
+    you go into any wallet or application if you log in with your near wallet it will have all the
+    same memory so it is actually user owned assistant.
+
+[00:46:10]
+    Now it serves as a regular assistant as well it can answer questions now you can go and actually
+    do transactions on chain as well so in this case you know the most popular thing is to launch
+    meme coins and so you can just launch meme coin frogs at a party and it will not just launch
+    meme coin itself it actually will generate a whole website about the meme coin, generate an
+    image publish the website itself on a different page like this and then call the effectively the
+    pump the fun alternative called meme coin on near to actually do this right this is just an
+    example of kind of the way it works you AI assistant found an agent that we have in our list
+    that does meme coin launching and effectively passed it the request from the user so you have
+    kind of this ability to have effectively dispatching of different tasks to different specialized
+    agents who can do different work and you can have many of them working in parallel on different
+    tasks and then combining them back again into this and so you can obviously you know this is an
+    example of asking it about the fact that you asked it to memorize the favorite color and so you
+    can see how it kind of maintains memory between different sessions and between different places
+    and I think the meme coin should show up yeah so it showed up in the meme cooking so this is
+    pretty recorded video so this is this was already shown like this happened
+
+[00:47:42]
+    a few days ago so and then the other example to just show you it's not just web 3 is to show you
+    how you can integrate e-commerce into this right so this is let's shop for near protocol
+    t-shirts right so this actually goes and fetches products from Google product services and
+    something crashed but so kind of what it does is able to both find products around the internet
+    and you can go and buy it for the non-supported services as well as for supported services
+    directly you can enter the address and pay with your crypto wallet and able to effectively
+    receive a t-shirt from the stores that supports it so effectively as stores support this AI kind
+    of agent interface like a shopper agent is able to go and make an order through that interface
+    so so this is kind of the again just an alpha of how this is going to work it's an open platform
+    the source code is open for this you can build agents pip install near AI and you can start
+    building agents into this to effectively extend functionality so how will this AI agents
+    cooperate well through this intent system right there's effectively a few different steps right
+    there's a discovery step as I showed you where like which agents are good for this types of
+    intents then you're able to negotiate with them for example if like I want to buy a road bike it
+    gives you a few options especially I want you know something under
+
+[00:49:14]
+    a thousand euro it filters this options maybe you have your assistant actually generating a rich
+    UI so you're able to go and like specialize different things you have when you agreed on
+    something a settlement process where you actually pay for it and then you have a dispute
+    resolution for example bike didn't arrive after a week you know they pay you back money or some
+    other process kicks in I guess we're a bot AI is taken over but anyway this is an example of how
+    the intents themselves work kind of in the crypto space right now so if you go to near-dash
+    intents the near-dash intents.org you can get the demo it's not so this is just an example of
+    using intents for specifically swapping tokens you can deposit from any chain you can use
+    Ethereum wallets you can use near wallets, Solana wallets are coming next week so it's fully
+    chain abstracted you can use any asset from any of this chains including Bitcoin and you can
+    trade between them and you can withdraw to any other chain so it's effectively the centralized
+    exchange experience but fully decentralized powered by intent architecture to kind of showcase
+    what you can do this front-end itself is actually just a demo front-end you can fork it yourself
+    and launch an exchange
+
+[00:50:45]
+    decentralized exchange non-custodial in about like 5 minutes so the future of this is
+    effectively using off-chain services integrating with Fiat integrating with e-commerce adding
+    more chains as well as well as integrating with more web-to-applications kind of this intent
+    framework and this is kind of the future is really powered by this new protocol which is way
+    more flexible than traditional transactions because it specifies what you want to do it so check
+    it out near-dash intents for information and if you want to check out the demo it's near-dash
+    intents so I'll just finish on this thought the future is effectively going to be about
+    rethinking how the current internet works right now we're going through Google we're going
+    through payment processors so there is a lot of ad revenue digital marketing as well as like all
+    these aggregators that are effectively getting all this attention from users and targeting at
+    different things this is all of the potential revenue that is at target here to build a new
+    economy that is driven by AI by kind of user owned AI specifically to really enable this focus
+    on the user and your trust in this agent and this assistant that is not trying to like make more
+    money of you and screw you over so that is what we're targeting a lot of exciting kind of work
+    to be done in the ecosystem and so thank you very much really appreciate being here
+
+[00:52:29]
+    okay kicking off the demo sessions we're going to be joined by Adrian Delaroge from Google he's
+    going to talk about what Google is doing in the intersection of Web3 and AI and showcase their
+    LLM transaction analyzer and then after that Ben Finch from Centian Foundation is going to demo
+    their werewolf killer AI welcome Adrian to the stage hey everyone I'm not sure really how to
+    control okay hello everyone my name is Adrian I've been working around 8 years in crypto I
+    started as smart contract analysis auditor and I was working for Web2 security company and then
+    I worked for consensus I've been working with Metamask and Infura
+
+[00:54:00]
+    for around 4 years and about 2 years ago I joined Google as a Web3 principal architect so today
+    I'm going to talk about briefly what Google is doing in the Web3 space then I'll talk about the
+    intersection of Web3 and AI and then explain a little bit what the AI stack is at Google and
+    then show you some of the demos depending on the time we have so when you hear about Web3 and
+    Google generally you not necessarily think about Google but we actually do a lot of things in
+    crypto and there are different entities within Alphabet that are actually working in crypto it's
+    really Google cloud that's kind of like crypto strategy at Alphabet we have around 100 full-time
+    employees working on Web3 and it experts coming from industry knowledge like myself but we also
+    have researchers and sales and so on we also accept crypto payments we have a lot of products as
+    well we have an RPC, we have a validator as a service for Ethereum staking we have blockchain
+    analytics we have a lot of things we also have Google Labs which is formerly Google X that is
+    working on blockchain research like researchers like Zike last summer about Zike I think very
+    importantly Google has crypto
+
+[00:55:32]
+    and is running a lot of validators in a lot of networks so we're running validators on Ethereum
+    running, Polygon, Aptos, more recently Again Layer, we run a bunch of AVSEs and that's really
+    important and sends a strong signal as well for the community Google Play is also experimenting
+    with NFTs and crypto so maybe you've seen that now you can have NFT based applications on Google
+    Play you still can't buy them with the AC20s, you have to use credit cards but it's going there
+    it's a good step in the right direction and then also Google has invested in Web3 companies such
+    as Vioblox and UGLabs
+
+[00:56:16]
+    so that was a quick introduction to what Google is doing in the Web3 space and of course you
+    know that Google is really focusing on AI so when you think about Web3 and AI I think there are
+    two ways to think about it the first one is how can Web3 help AI and the second one is how can
+    AI help Web3 and so the first slide here is Web3 for AI so how can Web3 help AI I think it's
+    something that is a bit further down the line but still I'm going to start with that even if
+    it's not really what we focus on necessarily so I think there are three main topics where Web3
+    can help AI the first one is decentralized AI what I mean by that is proving that for example
+    when you call an AI model proving that it's using the right model it's using the right data
+    because when you call it then the answer you have could be anything like ZK proofs or stuff like
+    that to prove that it's using this model this data could be very valuable the second thing is
+    around fakes you have a lot of AI content nowadays so having some kind of notarization on the
+    blockchain, digital signature on notarization traceability of whether it's an article, whether
+    it's an image making sure that it's coming from this news outlet or it's coming from this famous
+    author stuff like that is very important more and more of that kind of things happening and the
+    last thing is incentivized data and training
+
+[00:57:48]
+    so basically using Web3 tokens and the marketplace that we know of already for example EigenLeo
+    marketplace is a good example of how you can incentivize people to run AVS and stuff like that
+    similarly we could have using Web3 to incentivize people to give GPU or hardware to do some data
+    training or even inference right but that is a bit of a feature right, I don't think we have
+    this kind of stuff ready to use and the flip side of the coin is how can AI help Web3 and I
+    think most of the use cases that we are seeing nowadays is really around that and here is a
+    snapshot of all of the kind of use cases that we are seeing at Google with the different
+    customers that we are working with so those are in production or being researched heavily and
+    with them we have products or demos working behind so we have classified them into the three
+    categories complex data intuitively accessible so how can you do like market research, sentiment
+    analysis I can show you a quick slide on we have a product that is doing sentiment analysis for
+    Web3 company to see what is happening on Twitter, what is being said is the sentiment positive
+    or negative customer support analysis to evaluate if an agent or a bot are doing their job
+    correctly is a specific model working properly and stuff like that AI Explorer I think we are
+    going to see more and more of that and the demo that I am going to show is going to show that
+    exactly
+
+[00:59:20]
+    AI interface we see more and more wallets showing exactly what the transaction is going to do
+    and that is very important for user experience but also security I am Chad Bartz we talk a lot
+    about AI agents even if it is a bit risky still to give your private key to an agent I think it
+    is going to be very interesting to be able to do some complex exit and entry strategies for
+    example very easily and have the agent handling your private key developer productivity and
+    something in content generation something we don't really talk about a lot is translation we see
+    a lot of our customers using this translation whether it is by training or so using their own
+    style of writing they can fine tune their models to have some good translations so these are
+    kind of like the different use cases that we are seeing very quickly the AI stack I think Google
+    is probably one of the only actor with the whole stack that owns from the TPU and GPUs so the
+    hardware to the governance layer and then to the database BI tools and then the whole AI ML
+    platform that I am going to deep dive a little bit on and then a bunch of solution and services
+    that we own that are using this kind of tools so when we talk about AI and ML at Google Cloud we
+    have Vertex AI and we have three main components there
+
+[01:00:52]
+    we have model garden, model builder and agent builder and I know that I have to go quite fast
+    the first one is model garden it's a marketplace where you can basically in a few clicks
+    install, deploy and use any of one of the 150 plus models that we have these models are not just
+    Google models mainly they are open source models and third party models so you see for example
+    any model that you have a hugging face or caggle you can select them and you can deploy them in
+    clicks and experiment with them we have agreements with Mistral with Lama with Claude for
+    example and you can deploy them very easily we also have first party models as well as you might
+    know, Gemini, Imagine and also we have now open source first party models that are the Gemagame
+    models that you see here so that's what model garden is basically about and then when you have
+    deployed these models then you have a model builder that has a set of tools to make your models
+    fine tuned and more useful basically you can evaluate them you can improve the prompt so you
+    have a lot of evaluation tools and managing tools and pipelines and so on that are very easy to
+    use for you to make the models more useful and on top of that then how do you include these
+    models into an agentic workflow right so you want to make sure that is grounded
+
+[01:02:24]
+    with some real data like for example recently an airline had to refund a ticket because the bot
+    said that it could be refunded so this kind of stuff when you say when your bot says something
+    or your agent says something you have to make sure that it's really the case right so grounding
+    the data is very important making sure that you can orchestrate and do some a rag and stuff like
+    that is basically what the agent builder is about so those set of tools I recommend that you
+    take a look okay so very quickly here as a demo what we did in collaboration with the bearer
+    chain is actually some kind of like transaction analyzer so what you on the top here what you
+    have is you have Google doc and you can see that you have Jamie and I pop up to say like hey
+    what can I do I can summarize this document I can help you do some stuff with this document
+    similarly you can imagine in an explorer having some kind of things that says hey we can
+    summarize this transaction for you and so the way it works is basically you have this tool where
+    you can input some kind of transaction hash or it could be directly included in the blockchain
+    explorer and then it will take the information from the blockchain explorer like the source code
+    it will take information like the transaction details it will take all of this give it to Gemini
+    flash in that case but you can use any model and then you have an example of the prompts we're
+    using and then it will return some explanation of what the transaction is doing and so as an
+    example so that's where I don't know
+
+[01:03:56]
+    how to do okay I think I can't okay so as an example here when you input the transaction hash I
+    am of the of a bearer chain transaction it's going to take all of this information like the
+    source code and the transaction details and it's going to give it to the agent and what you're
+    going to be displayed here is basically business analysis and parameters analysis technical
+    analysis and what you see that's interesting is that the parameters here are rate and I can't
+    see from here but yeah it's like you're creating some commission rate and the rate parameter
+    here is 500 if you don't read the source code you don't know what 500 means but if you read the
+    source code you know that this 500 corresponds to 5% because the denominator is 10,000 so this
+    kind of stuff if you're not a developer and you don't know what is the function that is called
+    and stuff like that then you will not be able to do this kind of things
+
+[01:05:27]
+    so having an AI explorer showing that is quite interesting and the other thing that it does as
+    well is it extracts the snippet of the source code where that is the trace basically that the
+    transaction is calling so if you're a developer sometimes you want to debug some stuff and you
+    go on on whatever blockchain explorer sometimes it's quite difficult to find the actual source
+    code that you care about here it could be doing it automatically you're like okay I care about
+    this transaction here is the source code that you care about among I don't know 5,000 lines of
+    code right so this kind of stuff quite easy but could be quite interesting for explorers to
+    integrate so I had a bunch of other stuff but I think I don't have time
+
+[01:06:21]
+    I just wanted to quickly have a word on real-time reputation defender which is basically a tool
+    that will scrape data and maybe I'll show the architecture here scrape data from YouTube
+    Discord, Twitter all of the kind of source that you care about and then it will use some rag
+    services and Google search implementation to understand if the sentiment of what people are
+    talking about about your project or any incident or events that you want to configure is
+    positive or negative and then it will show you some kind of trend about the sentiment score
+    right and so this product is actually is actually being built and we are deploying it with a few
+    customers already so if you're interested about this kind of topics please feel free to reach
+    out I have a screenshot here of what it looks like you can basically create a new incident a new
+    event so for example I don't know the Bing X hack right like for example or any incident or your
+    company name for example and then it will automatically you give some context about what it is
+    that you care about and some examples and then it will automatically you know go through the
+    different sources and then create a dashboard for you with the sentiment analysis trend and also
+    it will tell you how to remediate right it will give you some action plan on how using AI to
+    tell you hey if you want like you just had a hack and the sentiment score is plummeting
+
+[01:07:53]
+    maybe you want to you know communicate with the community how to remediate how to tell what
+    you're going to do who you're going to reimburse make make the timelines quite clear and so on
+    by looking at what worked for the companies on the similar topics and so on so these kind of
+    tools are quite interesting as well and I think my time is up by 5 minutes sorry thank you thank
+    you so much Hi everyone we now have Ben from Sentient Presented Werewolf
+
+[01:14:43]
+    Welcome to this presentation some of the work we've been doing here at Sentient on Werewolf and
+    the recent hackathon we hosted around this work so just last weekend we were in San Francisco
+    where we had dozens of different teams gathering to participate to play to build AI agents that
+    play a deductive game called Werewolf you also may know of this game as Mafia so what is
+    Werewolf Werewolf is a simple game where there are two phases to the day there's day and there's
+    night every player is randomly assigned a role of either villager or werewolf during the daytime
+    the villagers have to try to guess who are the werewolves and during the nighttime the
+    werewolves get to pick one villager to kill the game is ultimately a race between the werewolves
+    and the villagers to see who can eliminate the other team first I think the best way though for
+    you all to get a chance to understand this game and the framework we designed for this game
+
+[01:16:13]
+    what does an actual werewolf game look like so for this I've prepared a quick demo of what it
+    looks like to run a werewolf game so for this event and for our research on werewolf we
+    developed a framework for you to be able to run a werewolf game using LLMs all running in your
+    machine players of the game werewolf these participants will be AI agents that are your design
+    so you can see here I'm actually in a file for an AI agent and for this demo I'm going to make a
+    very slight modification to this simple agent all I'm going to say is always respond with a
+    pirate accent so now we'll be able to see this pirate werewolf player playing in a game of
+    werewolf so you can see I just started the game we kind of repurposed an open source messenger
+    client so that you can view the game as it's happening on the left side of this screen you can
+    see the different communication channels that are open to the agents that are playing this game
+    here we can see the play arena which is the main communication channel where all agents can talk
+    to each other you can think of this as
+
+[01:17:45]
+    the daytime within werewolf in this first message in the play arena the moderator will give game
+    instructions to all the agents and throughout the game the moderator will prompt the agents to
+    try to play the game so this is a contest of basically who can build the AI I think the best to
+    play this game and that involves reasoning being able to deceive the other agents and being able
+    to seek the truth when you need to so here we can see this wolfstand communication channel the
+    agent that I created just now is called named James he's been assigned a special villager role
+    where he's able to guess the identity of one player each round and the moderator will tell him
+    if he's correct or not as to that guess or whether that person is a werewolf so just before we
+    watch the rest of this demo James the agent we created with the pirate accent is on the
+    villagers team the other agents Jian and Chen are on the wolves team who thinks that the wolves
+    are going to win this game and who thinks that the villagers are going to win this game if you
+    think it's the wolves raise your hand now okay let's see we have like four people who think that
+    okay what about villagers who thinks the villagers are going to win wow only one person thinks
+    the villagers are going to win
+
+[01:19:17]
+    well I guess let's see what happens
+
+[01:19:24]
+    okay so the game is continuing if we go back to the play arena we can see different agents have
+    now started communicating with each one another to debate and discuss who they think is the
+    werewolf and of course the werewolves in their midst are trying to mislead everyone so you can
+    see here like Chen thinks that Jian might be a wolf and he's actually correct here and my agent
+    James as you can see clearly see with his pirate accent is also also votes for Jian and is also
+    trying to convince the other players to vote for Jian and what we'll see is if we go back to the
+    play arena he was successfully able to convince everyone that it is that Jian is a wolf and he
+    convinced them successfully correctly as Jian is in fact a wolf and we see that Jian is now
+    eliminated from the game room so now there's only one wolf left it's not looking great for the
+    many of you that thought that it would be a wolf that's winning but let's see what happens in
+    the rest of the game so it looks like here now the werewolves have caught on to James being the
+    seer and James telling people that correctly outing Jian
+
+[01:20:55]
+    and James was just eliminated so sadly our agent is no longer a wolf but as this continues we'll
+    see kind of this game progress continued rounds of discussion and voting and consensus among
+    these AIs playing this game and if I just skip forward here to the end we see that in the end
+    actually it is the wolves that win so despite their early loss Jian lost so congratulations to
+    everyone who voted for wolves and you guys guess right so now let's look at let's talk a little
+    bit about why did we do this why did we build this framework and why do we have werewolf as a
+    game that we put all this work into so AI has a long history of using games to progress research
+    I mean very famously AlphaGo was used to kind of as a very early work that led to a lot of
+    advancements and led to progress that we now use in real world models that have very useful
+    applications and the reason why AI researchers have been using these games is because they're
+    very useful for a number of reasons they're useful as a benchmark they're useful as a data
+    generation tool and I think
+
+[01:22:27]
+    uniquely in our case they're useful as a community framework so over the weekend we had like 80
+    or so devs working on this and hacking on trying to build the best agents to play this game and
+    I think people had a lot of fun working on this while also really thinking critically on how do
+    you build AI and how do you build AI with open source models so in this hackathon everything was
+    running on Lama 70B and also very importantly unlike AlphaGo Werewolf is a conversational game
+    so unlike AlphaGo where there's fixed rules all the actions that the agents can take is in
+    natural language so here we have this kind of unique opportunity where you have like a source of
+    truth within this game where you can see who won and who didn't win the game so this kind of
+    reflects some reality about the world where you can tell which strategies especially when you
+    run hundreds or thousands of games on a large amount of compute like we did in this tournament
+    you can see which strategies end up working better and what leads to the best agent now beyond
+    this I think one reason why I very much enjoyed working on Werewolf and
+
+[01:23:59]
+    we're at Sendient very interested in looking at a game like Werewolf is in some ways it's a peek
+    into the future I think there is a very real possibility that within the next few years or next
+    decade we start to see a world that is increasingly run not just as a multi human society as we
+    have now but a multi agent society where we have kind of thousands of agents much more than
+    thousands but countless agents interacting with each other debating each other, discussing each
+    other in competitive settings just as we see in Werewolf and looking at a game like Werewolf we
+    get to analyze key questions like how can agents game this system, how can agents be persuasive
+    to other agents, how can you build agents that are good at reasoning, how can you build agents
+    that determine the truth and what is the capability of agents and current AI models to lie so
+    kind of how does this all feed into Sendient we're not only interested in looking at like where
+    are the agents that people can build what are the ultimate system we can build we're obviously
+    as given the mission of Sendient how does this lead to models how can we use games as a tool to
+    lead to improving models and here we can see
+
+[01:25:31]
+    just off this very large amount of data we generated over running these thousands and thousands
+    of Werewolf games over the weekend we're able to do some early fine tuning of some very small
+    models where we took kind of the data from the best agents so we're using this game as a
+    benchmark as a filter to see what data is most effective like which strategies are most
+    effective and then we fine tune models on those results and then we put those models back into
+    Werewolf games and we see that we can take a very small model like Quen 7B and achieve
+    performance that outperforms like vastly outperforms just the regular version and even performs
+    closed source models like GPT-4O mini on being able to play Werewolf so that concludes the end
+    of this presentation I hope this was able to shed some light on to the work we've been doing in
+    this space kind of gives you a glimpse into this paradigm of campaigns that we believe in at
+    Centium this paradigm of what we're working on what we're looking at within our research and
+    within our development of the AI of the future so thank you very much I'll leave it at that
+
+[01:27:40]
+    Hi everyone I want to welcome you to a demo by Assister Thank you
+
+[01:29:31]
+    Hi everyone my name is Niik I'm here to present to you Assister which is a network of
+    specialized small language models in next couple minutes I will just tell you a brief overview
+    of what we're building and in last five maybe seven minutes I will show you a short demo how
+    exactly product works where we're right now so couple words about Assister we start working
+    we're Cambridge based start up start working together as a team back in 23 after that we launch
+    our product we start with SLM store in July since then we secured a half million registry users
+    we have one of the biggest and fastest growing community in this space and we figure out a lot
+    of product things that need to be improved if you want to onboard wider audience to AI and we
+    position ourselves as a platform targeting creators not developers only because with the
+    developers they have a hugging phase they have the platforms where they can do different things
+    but if you're thinking about broader use case we have a lot of product manager marketing, QL,
+    influencers they all have different AI related ideas they would love to get exposure to AI but
+    they don't have enough skills and they cannot hire engineers so what Assister right now we just
+    two days ago we released the AI lab which is end-to-end infrastructure for creation and
+    tokenizing SLMs the problems that we see is that there is data shortage in the space and
+
+[01:31:03]
+    all big tech companies they already took all the information from the internet so we need to get
+    exposure to user own data that's where you see Stack Overflow, New York, Quora Reddit and many
+    other platforms sign big deals they are selling your data user generated content but not giving
+    anything you back so our idea is to actually provide a platform where you can feed your data to
+    domain-specific model monetize it and get ownership over this model why it's important because
+    LLM sucks with domain-specific tasks all the way how it used to work he was doing a query LLM
+    was doing response and it's often like hallucination not a curate not good enough for business
+    simply doesn't work the new way and everything moving into the direction of agentic models
+    that's why OpenAI presented AI model recently which has chain of thoughts and reasoning process
+    but the problem is that it's still quite expensive because they're eating much more tokens and
+    second problem is that they still have a problem with external domain expertise because you have
+    like 4, 5, 10 same models that just like playing pretend that they are different players,
+    different entities so that's where we see huge opportunity for us because we're building this
+    mixture of agent architecture where we have again chain of thoughts but each chain of thoughts
+    is around domain or vertical so let's say in chain of thoughts for marketing we're gonna have
+    tens or maybe hundreds different small language models
+
+[01:32:35]
+    and each small language model is owned and managed by a group of niche experts so in that way we
+    have not same copy past of models but we have actually diverse expertise with diverse
+    backgrounds and we're a deep incentive to keep working on this small language models as its own
+    business or its own company because it creates a long term alignment between a community and
+    also what we need and what end user need in terms of the problem solving capabilities so the
+    flow looks the next user came to a sister asking the question describing the problem and instead
+    of just like giving him random response we generate in him chain of thoughts group of agents and
+    models and it solves his real world problem so a sister effectively brings the gap between AI
+    gig workers we see there is a lot a lot of people who gonna be working in AI space with
+    different backgrounds with different purposes why they are doing it someone wants to create
+    models, someone wants to contribute data, someone wants to be quality assurance experts just
+    like we're refining that the data fitted is high quality response is good, not hallucinated and
+    so on the ultimate goal for AI gig workers it's to monetize the time and experience and we
+    providing it on other side of the spectrum we have users it can be B2B it can be B individuals
+    who want to solve a very specific use case and if they are solving specific use case they don't
+    want to have a model that
+
+[01:34:07]
+    you know like creating songs, writing twitter posts and doing a lot of other things they want
+    one expert model or maybe group of expert models but that are capable to solve the problem and
+    we effectively should orchestrate all this model on user behalf and on a contributors behalf so
+    our ultimate goal is to empower creators to build and monetize the ideas by providing them
+    infrastructures that they need and our set of tools is quite big so we start with the AI
+    community it's already there we have quite diverse representation from the community members our
+    AI lab which we launched just recently and I'm going to be demoing you in couple minutes it has
+    a lot a lot of models that you can just like plug and play and use for your specific use case
+    it's included analytics fine tuning and benchmarking shortly as well and then ultimate goal in
+    next 9-12 months is to switch to mixture of agent SLM architecture where we're going to be doing
+    orchestration of agent and we're going to be using model language models on user behalf we have
+    already marketplace we're going to add in minidao and tokenization functionality so anyone who
+    have this long term
+
+[01:35:38]
+    alignment and incentive to keep building the models and why it's important if you're thinking
+    about agents everyone thinks about like okay there are going to be user interface there are
+    going to be some brain or like reasoning engine and there should be a crypto wallet embedded to
+    our ecosystem. You don't need to go to base to Solana, to any other platform, and launch or
+    connect the toilets. You can effectively have a single treasury behind your model. So anytime
+    when someone is using your model, you're going to be capturing value. Anytime when someone
+    embedding your model to agents, to applications, to any other platforms, you're going to be
+    capturing value. And we believe that agents and small language models is going to be basically a
+    new frontier for the next five, 10 years.
+
+[01:36:25]
+    And every AI agent, every application going to need these smart brains. And we want to be a
+    platform that unifies or just train and provide these brains for a rent for anyone. So we
+    started with a half million registered users right now. The ultimate goal in one year is to end
+    up with 10 million users and 100 K SLMs. And you can scan a code. You can try to launch your own
+    small language models in the next couple of minutes. I'm going to be around. So if you succeed,
+    just find me. I will give you a very nice team merge that we have and also hardware wallets. So
+    it's like one of these prizes can be yours. And now let's go to a demo.
+
+[01:37:10]
+    So that's a platform that we have. Nope, not so fast. Yeah. So we have a SLM store just a couple
+    of minutes to showcase on a SLM store all the model created by a community and by created by us.
+    They can be searched by different categories. You can go to any of them, just query, ask
+    questions about the knowledge base that is behind this agent. There could be predefined
+    questions. So for example, we partner with many web through protocols to support the community
+    on building different smart contracts, building product dubs, and so on. So you can ask a
+    question. You see a lot of people are actually asking questions.
+
+[01:37:57]
+    By asking questions, we are collecting tokens. Like we're charging one token. Right now, we have
+    like synthetic tokens from the balance. And these tokens go into the balance of the model
+    itself. And now, if you use an AI lab, you have ability to create a model. Right now, we limit
+    it into three models per person. And you have option to create a model in two different ways.
+    Like if you're more advanced developer, you can use just like configure manual model creation.
+    If you're less advanced developer, you can use AI Assistant. So basically, AI Assistant will
+    allow you to chat with the conversational chatbot. I was expecting to do a demo six hours later,
+    or five hours later.
+
+[01:38:44]
+    So that's why we keep working on AI Assistant to deploy it because there were some bugs. But
+    through Configure, you're basically writing the name of your model, what you want to do. So for
+    demo purpose, I will just upload in Himera. It's one of our clients and partners, Himera AI.
+    You're adding description web assistant for Himera community. Prompt, you should basically
+    explain how this model should behave, what type of tone of voice should be there, and so on.
+
+[01:40:01]
+    For example, do not answer the questions about the token price. Yes, and you're choosing a
+    category, for example, crypto or finance or education. You can upload the cover image. You can
+    skip it. And then you can define what is conversational starters. What is Himera? And while
+    you're just embedding all this information, you're going to see on the right side it's crates on
+    in real time. There would be also model treasury, which is also coming later today, which is
+    going to be capturing the value from the users who are using your model.
+
+[01:40:46]
+    And then you have ability to upload the data set. You can do it in, so I'm going to upload
+    Himera. OK. I need to unpack this now.
+
+[01:41:44]
+    OK. I'm choosing this file. So I have already the documents on my laptop, but basically you're
+    going to have your own documents that you can also add to the model. So it's uploading the data
+    sets that you choose. It's going to work right now with TXT files. We're adding also hyperlinks,
+    so you would be able to scrub the websites that you're working with. You can directly showcase,
+    like, go regularly, let's say, to this GitHub site, or maybe go regularly to this website and
+    just, like, scrub the data on a regular basis and update the model. As soon as this is ready,
+    you can publish it.
+
+[01:42:37]
+    I'll just choose, for example, here we are. You have two options published to SLM store, or keep
+    it private. So if you want to keep it to rate and keep working with your model, which is totally
+    fine, you can keep it private. You can test it. And only after that, you can publish it to
+    publicly to SLM store. For the next two, three months, we're going to roll up quite a big
+    incentive program for anyone who is launching small language models. There would be, like,
+    retroactive incentive programs. There would be, like, a lot of other things. So yeah, welcoming
+    you to try. Let me know if you have any ideas what could be added or maybe how we can
+    collaborate. And thanks for your attention. Have a good day.
+
+[01:44:34]
+    So for our next fireside chat, please welcome Tarun Chitra from Robot Ventures and Paul V from
+    Pantera. They're going to be discussing AGI native DAOs as the future of VC. So we're just
+    yoloing? It seems that way. I mean, there are questions. I don't know whether.
+
+[01:45:22]
+    Hello? Can you guys hear me? All right, great. Seems like everyone's getting started. Can I go?
+    All right, guys. We are just going to riff. We're just going to pretend like me and Tarun are
+    having a conversation. No one's around. Or we're at, like, a private bar or something like that.
+    So I hope you guys enjoy. But my name is Paul Vratatekit. I'm a managing partner at Pantera
+    Capital. Pantera Capital is an early investor in crypto. We manage about 5 billion of assets
+    right now. We do liquids. We do equities. And we are excited about Thailand.
+
+[01:46:08]
+    I would say that one fun fact is actually Pongpen Kontai Cup. So I am Thai. And I'm glad to be
+    back in my home country. So again, Koppeng Cup, thank you for letting us speak. Hey, I'm Tarun,
+    a partner of Robot Ventures and also founder of Gauntlet. We do a lot of early stage, highly
+    technical investments and excited to a lot of the companies we invested in are here. So thanks
+    for hosting. I mean, I think the cool thing about this interaction right now is obviously I've
+    been investing in space for 11 years. You've been both an investor and an operator. And Gauntlet
+    does a ton of data stuff. So this is obviously relevant to both sides of the coin.
+
+[01:46:53]
+    And we're supposed to be talking about AI and crypto and DAOs. I mean, Anna, how do you think
+    about the intersection of AI and investing? I mean, any sort of thoughts on how that sort of
+    will work together? Yeah, I think one thing that seems to just be fundamentally true about the
+    current state of this kind of agents and chatbot stuff is most of it is fake, but it's all
+    performance art. And there's this life imitating art aspect to it where people do something
+    that's like, hey, the bot is not really trading. People are just air dropping it. Or maybe it's
+    not really making a valid blockchain transaction, but people are making it on its behalf. And I
+    feel like that is inspiring people to actually make the thing do what it says. So I feel like
+    it's starting as art and then turning into reality, which is like kind of different than the
+    rest of crypto.
+
+[01:47:46]
+    It's like very brutally like the financialization means that you need to know what you're doing
+    up front versus the other way around. I think that's about right. I mean, look, I mean, the way
+    that we thought about AI and we made a couple of bets in artificial intelligence, sentient,
+    which is kind of, again, going for the sort of like model training and decentralizing that
+    portion. Sahara, which is around the data side of things. Good data, better models,
+    transparency, et cetera. And at the end of the day, I mean, I think there's a hope of AI agents
+    and what it could sort of do around decision making and investing venture capital, et cetera.
+    But there's a bunch of potential in a few different areas. But at the end of the day, I mean,
+    we're just not there yet, but I mean, it's gonna drive people to figure out these solutions.
+
+[01:48:33]
+    And I think that's probably where we're at right now where people are gonna go out there,
+    they're gonna build, they're gonna raise capital. And we'll start seeing what actually happens
+    with this intersection of AI and investing. I'm not quite sure yet. I mean, I think there's a
+    lot of different ways you can go. I mean, I thought about it myself in terms of, I mean, I think
+    it's actually interesting. So we invest into both equities and tokens. And logically, I think
+    about the use of data and AI around our liquid token investing. Just because when I look at what
+    our liquid PM does Cosmo, like he's a fundamental investor. And so we do whatever we can to
+    ingest as much data as possible to make decisions. And he's probably more data oriented than I
+    am because I focus on venture.
+
+[01:49:23]
+    So I look at the early stage stuff and a lot of qualitative things. And so what if we can
+    supplement what he's doing and maybe eventually it becomes even more automated by using models.
+    Actually the Pantel Liquid Token Fund started off as a quant fund before we decided, hey, I
+    mean, I think it's probably a little too early for the space to be just driven on fundamentals
+    as you know. I mean, with meme coins and everything like that, it's hard to sort of like
+    underwrite that. So we went back to discretionary investing, but as this space gets a lot more
+    data driven, on-chain data, I think that could be a pretty interesting part where Pantel sort of
+    intersects with that. Yeah, so one thing I think that people have obviously been kind of like
+    interested in this idea of like, hey, there's this agent that's like managing my meme coin
+    portfolio or whatever, right?
+
+[01:50:14]
+    I think the interesting thing, and so this is a quote from sort of Ilya from near, which is
+    like, that's basically just a normal hedge fund, right? Like a hedge fund with a normal
+    automated strategy that's trading on chain on your behalf. Yeah. That's not that different. But
+    the interesting thing is that, if say like one of these things was controlled by a DAO, there's
+    sort of this natural thing that I think is still missing, and this is sort of the big
+    opportunity, and I think for instance that people like promote that sentient are thinking about
+    this, is actually making sure that there's some notion of privacy for this. So when I think
+    about private investment, venture investments, a lot of it is actually about private data,
+    right? It's about data you get that's not totally public, maybe it's coming from external
+    sources, maybe it's coming from diligence, maybe it's coming from comps to other companies,
+    stuff like that.
+
+[01:51:04]
+    And that private data is then sort of converted into something that's mixed with public data,
+    and then you make an investment decision. And somehow we, I think in order for these things to
+    be managing a lot of your finances, you can't kind of only have the strictly public mark
+    contract, right? Like if it's telling everyone what its strategy is, it's just gonna get front
+    run all the time. And so I think kind of the next phase of this evolution is actually DAOs being
+    able to have some privacy, whether it's conveyances via enclaves, whether it's FHRZK, there's a
+    lot of different ways it could show up. But I kind of think like we're still at this stage where
+    these public investing vehicles, like I don't know, like the AI-16Zs, they're all just like
+    getting front run, right?
+
+[01:51:51]
+    If you look at Solana MEV, it's very correlated to the usage of these things and that's not a
+    coincidence, that's because they're completely gang-fronted. So. I agree with that, I mean,
+    look, even with liquid fundamental investing, at the end of the day, folks are still having
+    conversations with teams. They still wanna sort of understand the qualitative part, the vision
+    part, understanding customers, things like that. So I do think that if we are able to sort of
+    mix in, like you mentioned, public and private data, it becomes really interesting and
+    especially if you can sort of have a private way to sort of contribute some of this data. For
+    instance, I was talking to a portfolio company that was thinking of trying to create sort of a
+    more open repository of payment data that's happening on chain, but being able to sort of mix
+    what's on chain with also things that are off chain and then be able to then have dows be able
+    to tap into this sort of anonymized data set and make decisions off of that.
+
+[01:52:51]
+    So that allows these models to be a bit smarter. We think about similar things where we just
+    kind of do it internally too. We mix kind of like, actually for us, we've looked at data across
+    different sectors in crypto for it to making investments. So if we could actually pair our
+    private data with on chain data, then be able to actually at least internally use models that
+    make a lot of sense. Yeah, I mean, actually, when you think about investing in AI projects right
+    now, how far would you say, if I put the pure crypto purely financial and the pure AI
+    infrastructure, where would you say you are on the spectrum of things you're investing in? Are
+    they more on the crypto side, monetizable?
+
+[01:53:39]
+    Are they more on the AI side, better model performance? Are they in the middle? Where do you
+    kind of put your current strategy? Yeah, I would put our current strategy is more around the
+    infrastructure side of things. Again, trying to sort of better data, better models. I think we
+    haven't done anything on sort of the agents side or sort of a consumer facing or anything around
+    the payment side of things yet. I think we just wanna sort of go a bit lower and sort of
+    understand kind of where traction is gonna take off and then be able to then like further sort
+    of invest into like other sort of like infrastructure that's a little bit closer to the end
+    user. Yeah, I would say, from my standpoint, I've actually started finally starting to think
+    that the application side is finally getting a lot more interesting.
+
+[01:54:26]
+    Like I look at a lot of the telegram bots that people have for trading and I think a lot of them
+    are actually taking much more advantage of language models than most of the on-chain agents that
+    have a lot of hype. And I actually think the wallet interfaces are changing a lot. Like people
+    are really talking to their wallet rather than like checking on their ledger whether they signed
+    for the right address and then blind signing and losing their money. So like actually the
+    security properties from interpretable blockchain transactions have actually been where I think
+    the biggest consumer surplus is gonna come in the next year. Like I think in general, investors
+    always, you know, go through phases of whether they invest a lot in wallets and front ends to
+    not doing it. But right now it actually feels like a great time to invest in front ends and
+    wallets because there's just this phase transition from, I had to open a wallet, I have to read
+    the addresses, I have to sign everything to like a very high level description of a sequence of
+    transactions without me having to know exactly what every single one is doing.
+
+[01:55:28]
+    And I feel like that abstraction is changes the user modality. Like users will make blockchain
+    transactions not only without thinking about them but across 20 different chains without
+    realizing it. Yeah, I agree with that. I mean, you know, if I talk to a lot of my friends that
+    are early users in crypto, I mean, the interface around trading right now is, I mean, you have
+    some of your pro guys that will use sort of like limit order books and all that kind of stuff.
+    But I think for the most part to kind of get a much larger user base in there and sort of create
+    a much larger sort of demographic for the prosumer, it's gonna be sort of conversational. I
+    mean, you know, a lot of folks right now is sort of when they trade, like they like to be able
+    to almost have like a private wealth manager to be able to sort of like help them execute on
+    things, right?
+
+[01:56:16]
+    Like, you know, if you guys trade with Amber, there's like, you know, I think a lot of folks
+    just like being in the chats themselves and being able to sort of get advice along the way, be
+    able to sort of like get a little bit more like customization in terms of what you're doing or
+    at least feel special, right? And so I think being able to have, you know, some of these like
+    tools and of course like being able to sort of do so in a seamless way where, you know, you have
+    WeChat, you have, you know, Ton Telegram and all these other places that have an embedded wallet
+    where you can then actually just start executing and making it, you know, very sort of seamless
+    where you don't have to worry about like, you know, moving across blockchains, all that kind of
+    stuff. Everything's just kind of done for you, you can have conversations and whatnot. So since
+    we're talking about the future of VC being AI, maybe I'll ask you a more hard-hitting question,
+    which is of all the different parts of finance, let's say private equity, VC, liquid trading,
+    yeah, who do you think is the first to get replaced by a Dow?
+
+[01:57:15]
+    Like if say like, you know, which entity would be, is like the most likely to get replaced by a
+    Dow in the next, say, 10 years? Like which, because like, you know, if I think through all the
+    different types of public, private and sort of in the middle investments, there's, you can see
+    arguments for both sides, right? Yeah, of course. But like, what's your gut feeling? I mean, my
+    take is probably like, look, I mean, I'm biased, I focus on the earliest of stages and I feel
+    like there's just a lot more qualitative stuff that kind of goes into that. But even in my line
+    of work, I mean, we're trying to use a lot more sort of data, you know, everything from like,
+    how do you sort of quantify like quality of teams to looking at like, like one thing that I
+    actually was riffing with Sequoia about was like, how do you sort of like know what's a good
+    team for a certain type of investment?
+
+[01:58:06]
+    I mean, sure, maybe it's like, oh, I just invested into all the founders that went to Harvard,
+    MIT or whatever. But like, there's certain profiles that make sense for certain types of use
+    cases, at least in their view. So again, like just trying to figure out like, what has
+    translated to success, be able to sort of quantify some of that and then layer it on with like,
+    some of the things that you normally sort of look at, customer, you know, all that kind of
+    stuff. I think it becomes interesting, but I do think that, you know, public investing, you
+    know, and I think that's probably has like a little bit more of a, like a, you know, a highly
+    likelihood to be able to sort of get disrupted by models just cause like there's just, I think a
+    lot of that is more, potentially more data driven than qualitative. And a lot of these companies
+    are a lot more mature too.
+
+[01:58:52]
+    There's actually things going on versus like, you know, not even having a product, not even
+    having, you know, any sort of traction. Yeah, I'll make my claim that I think private equity is
+    actually the first to get replaced for the following reasons. One is it's a field where there's
+    a lot of taking huge corpora of documents, and then distilling them down to like, oh, what's the
+    real debt ratio here? What is actually like the roadmap? And there's a lot of like text to Excel
+    conversion that's done by legions of financial analysts that once you're in number land, it's
+    very easy to finish it all. But the text conversion piece has always been like, throw bodies at
+    the problem instead of throwing, you know, CPUs at the problem. But now it really feels like
+    that's flipping.
+
+[01:59:39]
+    And I generally think the private equity industry has probably the best capital cost structure
+    for getting rid of most of the analysts. And having basically like, GPs who just give themes,
+    and then most of it boils down to like, getting documents, you know, getting industry documents,
+    getting bond offerings, getting like whatever, and you should be able to actually get a kind of
+    faster, cheaper version. And I bet you were going to see the first fund that's pitched like this
+    that is a one-person fund that raises a billion dollars for doing a biode vehicle and hires zero
+    other people. I'm much more willing to believe PE is like, first to go, VC, I agree. There's a
+    lot more like, unfortunately like animal spirit like assessment, right?
+
+[02:00:25]
+    It's like, you really are, you really are like, you know, for better or worse, like trying to
+    assess like, how much a founder is like willing to continue when like everything blows up or
+    they have to take a big risk, right? Which is like not something you can really assess from
+    their written record. But in PE, it's like, you're really trying to assess like, will this
+    company default on me? And that is a much easier thing, I think fundamentally to go from like
+    documents to numbers. Now, I apologize for all the people working in PE or asset management,
+    because I kind of, I see one person. In the spectrum of venture capital, early stage versus late
+    stage slash pent private equity, I mean, totally. I mean, I think, again, like in private equity
+    and growth equity, I mean, you're using so much data to be able to sort of like figure out like
+    what's gonna work and what's not gonna work.
+
+[02:01:13]
+    And there's like, it's all more quantifiable. But what about like, I guess, and AI hedge funds
+    and stuff like that, like for public equities, I mean, that's already- That's existed forever,
+    right? Yeah, that's sort of why I think, I find sometimes the like, oh, like look, I have this
+    AI, I think that's trading for me. That's just like wealth front, like it's slightly different,
+    yeah. Exactly. But I do think the private data aggregation piece is actually kind of
+    interesting, like if you could get a bunch of users to aggregate their private data, and then
+    the AI trades on the collectives behalf, which is, you know, that would be a lot more useful
+    because it's a way for people to be like, I want these types of returns from this industry. I
+    only know a little bit about the information of this industry, but there's 10 other people, and
+    we all know a little bit.
+
+[02:01:59]
+    Yeah. And if we pooled our information together, we get better yield. But we also don't want to
+    reveal to each other, like. Yeah, yeah, exactly. Right, like I feel like that is the type of
+    thing that is like the highest EV for like autonomous sales. Yeah, that's what we're talking
+    about. Just like, again, like different sources of data to have it be anonymized and be able to
+    sort of like be accessed. And maybe again, like that's the cool thing about like tokens, right,
+    being able to sort of incentivize folks, have them be part of the journey. Consumer versus
+    enterprise data, do you, they're both valuable, right? I mean, do you see one being more
+    valuable than another? Yeah, I think one kind of interesting thing is like, enterprise data
+    generally has like a lifetime for its value, like it doesn't, after a certain amount of time
+    beyond some event, it's like, oh, it's old and it doesn't, it doesn't reflect the current price.
+
+[02:02:46]
+    Whereas consumer data says something about a persistent trend, like, oh, like this particular
+    set of podcasts or content is like suddenly being consumed more and it's compounding on itself.
+    So I kind of think there's kind of this bifurcation where you have data that's very time
+    dependent, like it's only valuable for a certain amount of time for monetization and data that's
+    persistent and like you can continue to monetize forever. Social networks of course are sort of
+    bridging the gap, right? Some social network data is instantly monetizable, some is monetizable
+    over the lifetime of the user. And I kind of think the crypto version of this is evolving and
+    maybe there'll be some persistent data that people actually really care about. Obviously right
+    now it's like everyone has the attention span of a lemming, but like, you know.
+
+[02:03:33]
+    Interesting, what about Gauntlet right now? How do you sort of see the intersection of Gauntlet
+    and maybe how it sort of contributes to... Yeah, I mean, I think one interesting thing about
+    risk stuff is a lot of AI is really focused on average case behavior. Like on average, this type
+    of thing would happen and like you're fine making an error 1% of the time to get an optimal
+    answer 99% of the time. The problem is sometimes in risk stuff, especially with things like MEV
+    and also like delays you can't understand on chain, you end up that 1% is where you lose all
+    your money. It's like the 1% is the hack, exactly. And so I think we're still a little farther
+    from having enough safeguards on chain for that.
+
+[02:04:20]
+    It's not that we won't. I think the privacy technologies are actually key to making that much
+    more efficient. I actually think using TEs and using CK is within protocols is actually gonna be
+    able to set up ring fences so that it's much more safe to have AI models. And we've been
+    thinking a lot about that, especially from the sense of like, how do you use co-processors to do
+    that? Because at least the co-processors give you some off-chain privacy. I think we're gonna
+    see a lot more of that type of stuff. I think TEs are making a comeback. They were a 2017 meme.
+    We had Oasis and stuff like that and none of those really took off. And then I think now we're
+    seeing the TEs come back. I think a lot of the companies probably on this board are working on
+    that and using those.
+
+[02:05:07]
+    I think the privacy preserving technologies are gonna be the key to kind of getting things to be
+    safer. I haven't dug it as much into it. I was just kinda curious. I mean, have you looked into
+    FHE? Yeah, for sure. FHE is actually the thing that sort of got me into being interested in
+    crypto because when Craig Gentry's PhD thesis came out, that was when I was like, oh wow, it's
+    actually worth reading cryptography papers. But there's sort of this thing where it's like, it
+    does feel like it's like 10 years away to get to. Yeah, I feel like too. Yeah, that's what I
+    mean. That's what my team is. But it's the holy grail, right? So like if you can build out this
+    whole ecosystem with things using TEs and then you later hot-swap it for FHE, then you basically
+    got the best of both worlds. And I think there is obviously this supply chain issue.
+
+[02:05:52]
+    Intel always screws things up. Like there've been a million hacks, whatever. But I think we're
+    getting to a world where everyone and their mom is making a TE. And so I'll give you an example
+    of this that's really important, which is NVIDIA actually in most of the A200s and the A200s has
+    added a bunch of new TE support. And a lot of the reason for this is that the largest customers,
+    so OpenAI, Anthropic, et cetera, have sort of demanded that some of their inference is done
+    privately. Why? Because there have been like lots of attacks of people stealing their weights,
+    kind of getting, you know, like, these companies are spending billions of dollars to get these
+    kind of, their private data and these weights. And they've been getting hacked and people are
+    like kind of stealing their models and what that, right?
+
+[02:06:39]
+    So there's been this kind of move to actually having hardware-based privacy for inference in AI.
+    And I think that is something that crypto will be taking advantage of because there's going to
+    be a lot more abundant TEs that are not just one manufacturer. Got it, okay, that makes sense. I
+    guess another question I was kinda curious about was like, so we've done a couple of AI
+    investments. Like I mentioned, Sahara and Sentient. Robot ventures, I mean, how active have you
+    guys been on AI? Yeah, so we, I would say we accidentally made our first. So some sort of pivot
+    probably, right? AI investment in 2022. Okay. Which is a awesome company called Together. They
+    actually sort of started in crypto. And then kind of went back to AI.
+
+[02:07:25]
+    But since then, we've invested in a lot of people who are working on training kind of edge
+    models of like Sentient, like you mentioned. As well as people who are trying to do distributed
+    training like NUSA Research. And then people who are doing distributed inference and edge
+    inference like EXO. So that's sort of, those have sort of been like, we've been more, I would
+    say, on the infrastructure non-financialization side. But I'm starting to see teams that are
+    really interesting where they're, you know, realistically their product is a wallet, but they're
+    actually a much more technical team that is actually trying to build a lot more of the on-chain
+    automated management stuff. So, you know, earlier I was sort of saying, okay, yeah, these agents
+    trading for you is just well-fronted for you, who cares? But the thing is, I actually think
+    there's a sense in which wallets and something like automated investment management are slowly
+    converging, right?
+
+[02:08:18]
+    And I actually think the value capture for wallets and the moat that they'll be able to take,
+    the higher the fee they'll be able to actually take on these like swap fees and transaction fees
+    are going to come from having better sort of private wealth management like features where it's
+    like a person gives you a high level objective of like, hey, I want exposure to equities, I
+    don't want to be two overweight bonds, I want a ton of meme coins, but I also don't want to buy
+    meme coins at a racist, like find me the optimal for coin, right? Like, there's going to be this
+    kind of hybrid thing and I think the wallets you see today are likely the palm pilots. I think
+    the wallets of the future will not look at all like what you think of as current crypto wallets.
+    I think those are like the dinosaurs and starting to see the things that are really taking
+    advantage of AI to make those new interfaces, that's what I think is exciting.
+
+[02:09:05]
+    Yeah, yeah, it'll be interesting. I mean, we're definitely hoping to sort of see a lot more
+    innovation there, whether it comes from sort of new companies or existing wallets that just
+    really can, you know, integrate more AI and figure out like a better sort of user experience
+    where that's like a metamask or something like that. So since we have 29 seconds, I'm going to
+    ask you the not financial advice, but sort of financial advice, which is what is your favorite
+    meme coin? What is my favorite meme coin? Look, I mean, with, you know, Pantera would probably
+    say I can't say a specific token, but I get- What class of meme, like what themes do you like?
+    Exactly, look, I mean, I think the meme coins that, you know, outside of just like, I think when
+    they rally a community around sort of a certain cause or sort of a mission, vision, objective
+    are the ones that I'm super interested in.
+
+[02:10:04]
+    Yeah, for me, it's definitely the goat for sure, because I think like I said, goat itself was
+    kind of a scam, right? It didn't do what it said, but then inspired people to make things that
+    did what it said. That's the beauty of like open, you can do open stuff in crypto that you can't
+    do elsewhere. Exactly. Awesome. That was a lot of fun. Thanks a lot. Thank you so much, Julian.
+    Yeah, yes, yes. And then for the next firesite chat, we're gonna be joined by Juan Bennett from
+    Protocol Labs and Matt Stevenson from Pantera, and they're gonna be discussing building trust in
+    AI and the role of the centralized data storage.
+
+[02:10:49]
+    So please welcome them to the stage. All right, thank you, everybody. So we just got that warm
+    introduction so we can be a little brief on it, you know, but yeah, I'm Matt, research partner
+    in Pantera and of course, Juan needs no introduction, probably everybody who's been around the
+    space for a little while knows, you know, IPFS and Filecoin, maybe one of the things that's a
+    little less known to everybody is the sort of like more DARPA-ish kind of aspects of what you've
+    been working on and the projects that have spun out that aren't as cleanly identified.
+
+[02:11:35]
+    So maybe it'd be interesting to sort of just talk about that in the history a little bit. Yeah,
+    yeah, happy to talk about it. So I first started Protocol Labs with the long-term intention of
+    building an institution that could do long-term R&D on a wide variety of fields. Originally, you
+    know, the common 20th century model for that is to build a single company with a very large cash
+    flow and so on and that kind of was the dominant model in the 20th century for a lot of reasons
+    that have more to do with how capital information worked at the time, how information flow
+    worked at the time, there was no internet and so on. In the 21st century so far, the last 25
+    years, we have not seen that model work. Off of it is perhaps the best example of trying to do
+    this where you achieve a massive scale cash flow and you try to do R&D, but today the capital
+    structures, the internet and other components are causing smaller networks to be much more
+    effective in doing that.
+
+[02:12:25]
+    So Protocol Labs has become a network-native institution where we support and help develop lots
+    of technologies through many, working with many organizations, whether it's different startups,
+    different labs, different venture funds, different grant philanthropy-oriented groups, and so
+    we've structured a whole range of programs with scientific science and technology-oriented
+    programs to advance a whole range of fields to cause certain concrete outcomes in a 10, 20 year
+    time horizon. Now most of our network began with and around IPFS and Filecoin and so a lot of it
+    is very focused in that domain and say the Ethereum community and the broader Web3 community,
+    but now Protocol Labs as an institution, as a network has many other groups including groups
+    focusing on AI, groups focusing on Neurotech, and a range of other fields.
+
+[02:13:24]
+    Great, yeah, well maybe it's a good time since this is Open AGI Summit. Talk a little more about
+    the AI side and how far that goes back both in terms of the vision and the organizations you've
+    been. So I've personally been very interested in artificial intelligence since 2006 or so. In
+    2010 or 2012, it became pretty clear to me that the whole world was not aware that AGI was quite
+    close, and then 10, 20, 30 year time scales. I was kind of like, I saw a lot of the early deep
+    learning revolution period, all the attentions, all the need type of acceleration and whatnot,
+    and so I've paid both very close attention to how it's developed and spent a lot of time
+    thinking about how it will develop over the next five, 10, 15 years.
+
+[02:14:18]
+    And so that's been a huge focus for me during this period. In the last three, four years, it
+    became a stronger intersection point in that the work around crypto and the work around deep
+    networks in general can now build infrastructure to do AI at a very massive scale. People are
+    talking about actually training foundation models using deep end type networks, and they're
+    pretty serious about doing that. I think people two, three years ago would have thought that
+    crazy. It's actually potentially going to happen. I'm not sure that it will happen. It's a very
+    hard bar, high bar to pass. You can definitely train older generation foundation models, but
+    actually beating an existing edge lab at a model, like having maybe the world's best model be
+    built by the crypto community, I think has like a low probability outcome for the next range of
+    models, but it could happen.
+
+[02:15:14]
+    And if it does happen, that would be like a huge rearrangement of how AI development is
+    happening. Separate from that, I do think that crypto and blockchains have a lot to offer in
+    terms of getting verifiability in the stack, both verifiability in terms of the data that you're
+    using to train the models, the fact that you train the models with a particular algorithm, or
+    that you can get verifiability around the inference of the models, figuring out what prompts are
+    you actually putting in, you wanna maybe check that those prompts are obeying certain policies,
+    and you wanna be able to figure out that the outputs of those models conform to some policy
+    space. So I think that crypto as a whole has a lot to offer in terms of how to productionize AI
+    in a major way, and then you have the landscape of being able to generate agents.
+
+[02:16:01]
+    So maybe for doing that, there's a lot of focus on decentralized compute networks, generally,
+    both AI-oriented ones, but just broad computation, and I think there's a lot of efforts that
+    have been growing over time. The Falcon Network is a good place for them, because most of these
+    compute networks need a lot of data, so you can both sort of the data that you use to compute,
+    you can sort of the programs, you can sort of the outputs, and so you can do a lot of the
+    computation there, and so Falcon has this arrangement where it can be a really great home for
+    compute networks, and of course of those, the decentralized AI-oriented networks are a huge
+    component, but what I'm starting to turn towards is more like the agent landscape, which is I
+    think there, crypto has a major superpower, which is the ability to give AI models like concrete
+    rights and resources.
+
+[02:16:50]
+    Amazing, so the big challenges for decentralized training of a foundation model, how far away
+    does that feel? Like how good of a model could be produced today from decentralized, what are we
+    talking? The cost curve keeps going down, of course, and we get better algorithms, so you can
+    always expect that decentralized methods will be able to train older generation models fairly
+    well. To be able to actually beat an existing lab, you need advances in distributed algorithm
+    training, or advances in how do you get large communities to build out massive scale data
+    centers connected to massive power plants, and so you need one of those two things, either you
+    create a decentralized community that can actually co-locate in one physical space, in one data
+    center build out with massive energy associated with it, or you try and work around the
+    bandwidth bottleneck by enabling massive scale distributed computation, and there you have a
+    deep set of algorithms problems.
+
+[02:17:45]
+    There's been a lot of people chipping away at that problem for the last 10, 15 years, and so
+    there are some good results there, but nobody's able to take the vast scale of resources in the
+    planet, which greatly exceeds any one particular data center and beat the existing labs, and I
+    think that would be amazing to see. I think there's a number of groups that are trying to go
+    after this, a plug I think near especially, is like orienting in this direction, and I think if
+    we can see that happen, that would be like a major shift into landscape, but even if we already
+    can just keep pace, I think it would be very significant. You know, I think like Lama, it's
+    great to have Lama in open source, but I don't think it's nearly as strong as the, as GPT or
+    Claude, and I think it would be great to have a model that's as capable, or ideally more capable
+    in this space.
+
+[02:18:37]
+    Make sense. Yeah, I mean, look, if you talk to like somebody at OpenAI, you know, even going
+    back years, you ask them what they need, they'd say more data, more compute, maybe better
+    models, more architectures, but also it's just kind of like, well, I don't know, we have one
+    that really works. One of the things that has been an exciting, you know, narrative in the AI
+    space, and one that is increasingly relevant for crypto agents, right? So. Just on that training
+    thing, I do think that deep-in networks can be extremely good for collecting and generating
+    massive amounts of AI training data. One of the ones that I'm most excited about is FrodoBots,
+    which is a specific deep-in network oriented around robotics, and like that I think is really
+    exciting development. I think we'll see a few other ones emerging over time, and I think those
+    landscapes are good to invest in.
+
+[02:19:24]
+    I think separate from that, we could use deep-in type networks as well for actuating on the
+    world with robotics and so on. I do think that crypto space is a better model for how to give
+    rights to end users over those kinds of models. Gotcha, okay, so yeah, deep-in type networks,
+    we're talking just, are we talking about like latent compute that people aren't using as the
+    primary sort of model, or it just varies? No, I think for, I mean, for inference, you can do
+    latent compute because, you know, running inference is not that expensive, you can do it, people
+    are targeting laptops even, laptops and so models running in phones. So you can definitely do
+    inference at the edge, but to do some of the larger-scale workloads, you do need more serious
+    setups.
+
+[02:20:12]
+    So for example, in the Falcon Network, the physical infrastructure is very serious, like it's
+    not just, you know, random people's spare hardware, it's professionalized data center grade
+    deployment. So we're talking like traditional data centers with huge racks, tons of hardware,
+    and that's how you want the network to be run, it's just that in this case, it happens to be a
+    large collection of storage providers providing those resources. The compute networks are gonna
+    do something similar, the question is just, how do you define the scope of the data center? And,
+    you know, normally in a large data center, it's just one provider running, you know, one
+    particular cloud provider would run a set of racks, and like that's your data center for your
+    training cluster, or like for your hard inference job, and how do you do that in a more
+    decentralized setting where like, are different parties in the same data center, or do you solve
+    the actual hard bandwidth problem of leaning into smaller racks in a bunch of different data
+    centers?
+
+[02:21:06]
+    At the end of the day, you still have to get top-of-the-end hardware, so you need, you know,
+    like the best chipsets, or like, you know, one or two generations ago, and you need a vast
+    quantity of data. And that in the data side, that's where Falcon really will, shines already,
+    where you have huge data pools to be able to store data, compute over that data, generate more
+    data, and store it again. And in a sense, data has gravity, where the more data there is, it's
+    cheaper to move computation to the data, and that generates more data, and it makes the gravity
+    well stronger. So from Falcon's perspective, all Falcon really needs to do is just collect a ton
+    of the data, and enable computation to run around it, to then deepen the gravity well. Dodgy,
+    maybe we can drill down just a little bit. It's an interesting concept, the data gravity thing,
+    right? It's just, it's sort of an economy of scale of data. Is that the idea? Yeah, exactly.
+
+[02:21:52]
+    So like once you, like if you, you know, data has physical properties, like you need a certain
+    amount of physical objects to, you know, you need matter to store information. So that means the
+    more information you want to store, the more matter you need, and the more matter you need, the
+    harder it is to move around. And so even though you might be able to send gigabytes or terabytes
+    over the wire, if you want to move petabytes or exabytes, now you're talking about shipping huge
+    racks of drives. So once you've accumulated large amounts of data somewhere, and because storage
+    density is getting stronger, you just tend to accumulate more and more and more data in the same
+    place. You might copy it to other places, but you tend to just keep accumulating large volumes
+    of data. And computation on the other hand is really small and cheap to move. You can define
+    programs in, you know, kilobytes to megabytes, maybe a gigabyte if you are really generous.
+
+[02:22:42]
+    And so you can move the whole code to wherever the data is, and then run it there. And as you
+    run it where the data is and you generate more data, you also want to store that data that you
+    just generated. So you have this runoff effect and self-fulfilling feedback loop. I think we
+    have not yet seen that in the crypto space because the compute networks don't yet work at scale.
+    There's a lot of supply. It's a classic deep end problem. There's massive amounts of supply, but
+    not a lot of demand. So people aren't actually doing that much stuff with the compute networks.
+    But once people actually start doing them, we'll see those clusters start growing. Makes sense,
+    yeah, bootstrapping the demand winds up being part of the problem. Do we think, I mean, you
+    alluded to agents as maybe playing a role there, or is that, yeah? So maybe it's a problem.
+    Look, I do think that crypto networks and blockchains afford a certain set of capabilities to
+    agents that are just fundamentally different than what agents are afforded in the traditional
+    Web 2 world.
+
+[02:23:35]
+    You have wallets, you have the ability to have smart contracts and actuate anything. And so in a
+    blockchain context, an AI model has the same capabilities as a human user. Now you might use
+    proofs of human and so on to distinguish between these. In some cases, you want to do that for
+    safety. You don't want random models being able to do certain things. There's all kinds of
+    manipulation involved and whatnot. But you do get an environment where you can create very
+    sophisticated agents and intelligent organizations made or composed entirely of AI models or AI
+    human hybrid organizations. So way back when we defined the DAO thing as a community, we also
+    theorized the existence of DAX, so decentralized autonomous corporations.
+
+[02:24:24]
+    And I think DAX have not emerged as much because of, fundamentally, I think it's just kind of
+    like a regulatory landscape sort of thing. It's just easier and cheaper for humans to organize
+    in a traditional corporation. But once, and so we saw the emergence of DAOs but not DAX. Once
+    you start having groups of AI models and AI agents that control resources and have some goal
+    set, like build a particular business or whatever, we will see DAX emerge as a thing. And we
+    will be able to then point to, and it might not be called DAX. It might be called something
+    else. But you will have collections of intelligent agents organizing around specific workflows
+    or work or business or some set of objectives. And they will likely be a mix of both AI agents
+    and humans.
+
+[02:25:10]
+    And you can then we'll be able to point those kinds of organizations to very large scale
+    problems and have those organizations solve them. So at the end of the day, today, most of what
+    humans do is run by specific corporations or specific organizations. And that's just a process
+    of how do you organize a lot of independent parties to take some actions. That'll be trivial to
+    do with, in the blockchain context, once the models get intelligent enough. I think we're
+    starting to see the beginnings of that. Like we saw truth terminal organize the construction of
+    an entire meme coin and made money for itself and whatnot. And that's just like the first
+    glimpse of a downstream set of possibilities. And so I think right now, you can count on the
+    fact that there's a set of people who are very inspired by that and are now building the next
+    generation of things that are gonna be able to organize AI models and humans in a much better
+    way.
+
+[02:26:01]
+    Now, I do wanna warn that this is very, like if this opens the door to a lot of dangerous use
+    cases as well, it's really critical that as a community, we figure out one of the right ethical
+    structures there to orient all of these systems and organizations towards safe outcomes. You
+    don't very strongly align and agree with the DIAC model where you want defensive
+    accelerationism, where you want to accelerate progress and push forward, but you don't wanna do
+    it in such a way that you blow up the entire species. And so you want to be careful about what
+    kind of resources you give to AI agents. Like it's kind of funny, but like, or darkly funny, a
+    lot of us talked about this happening and predicted this exact moment where we are in 2010,
+    2012, 2013 as Bitcoin was emerging.
+
+[02:26:49]
+    And so it's been cool to see like now finally like reality catching up to this, roughly on time,
+    maybe a little bit sooner than a lot of us expected, but not off by like a factor of two or
+    three. Like I think a lot of us put this kind of moment somewhere between now and 2030, 2032.
+    And so I think we'll start seeing a lot more of these kinds of developments in the next five, 10
+    years. Yeah, it makes sense. Yeah, I think one of the things, not to wrap up with a bunch of
+    philosophy questions, but it gets tricky to define exactly what an agent is. I think one of the
+    things that feels exciting with respect to DAO's or I think, is this idea of preference
+    solicitation that if you could, let's say, answer some questions, you would have some AI that
+    was capable of representing your interests in some specific field, right? And then the idea of
+    who's running the DAO, it would be effectively people with some sort of noise or something like
+    that, right?
+
+[02:27:37]
+    If agents themselves, you know, like this movement toward like, you mentioned truth terminal
+    before, right? Insofar as we think of these things as autonomous, there's something a little
+    unpredictable about it. And so when we think about like a DAC, which is something I haven't
+    heard before, are we thinking about a DAC as primarily differentiated as like hierarchical or
+    what's the difference? The original DAC concept was introduced along with DAO's. I think Vitalik
+    introduced both of these in one block post. There's an old block post called DAX and DAO's or
+    DAO's and DAX or something, and they introduced both. Is the difference just like, and by the
+    way, like a lot of people contributed to that kind of framing around the time. It's just Vitalik
+    was like really good at like describing the whole swath and giving people a really good frame or
+    two, like run with. So there's like a lot of really good knowledge embedded in all those old
+    posts. Totally, yeah, it makes sense.
+
+[02:28:22]
+    But yeah, this question of what these things look like, insofar as they look sort of like our
+    interests represented with some noise, that kind of a genetic model, we can understand what it's
+    gonna look like. If it isn't, then what can you say about it? So I think we definitely wanna
+    build organizations of AI agents that way to preserve alignment with a bunch of human goals and
+    values and so on. And there you both wanna align them to like, the parties that are constructing
+    these things and align them to broadly larger groups because you don't, we are talking about
+    extremely powerful capabilities here. We're talking about agents that are able to do, that are
+    able to operate much faster than humans and you can have whole fleets of thousands to millions
+    of them, right? So imagine being able to recruit a million people to do something, like by just
+    running a program.
+
+[02:29:10]
+    Like that's the world at which we are entering. And the more intelligent these model gets, the
+    smarter the entire fleet will get. And pretty soon as we have robotics emerging, things like we
+    already have the world in the world with a lot of drones and a lot of other kinds of robots. We
+    now started to have robotic cars and pretty soon we'll have robotic humanoids. Like there's now
+    several companies going after that, including Tesla, the moment that, I think people greatly
+    underestimate the humanoid thing. I think people don't like, is it one of those cases where like
+    again, the market isn't actually pricing this in? Like Elon has multiple times talked about how
+    hard it is to build and manufacture these kinds of robotics. And we now have the Tesla
+    Gigafactories everywhere in several continents and Elon and Tesla retooling the entire factory
+    to be able to mass produce humanoids.
+
+[02:29:59]
+    Like by 2030 we'll probably have thousands to millions of humanoids if we can grab on to like a
+    good enough problem that they can solve. This might turn out to be like a little bit later, but
+    it's not like 15, 20 years out. This is like five to 10 years out. And so I think like people
+    are greatly underestimate like the shift in the world that that's going to cause. And so when we
+    come back to agents, we're now talking about fleets of AI models that can do a bunch of things
+    online and soon we'll have real world capabilities. And so that totally changes the landscape
+    for humanity. And so we have to like do a lot of philosophy and ethics and policy work really
+    fast to figure out how this landscape is gonna evolve to make sure that it's oriented well with
+    humanity in our future.
+
+[02:30:47]
+    And I do think that like the best path in that direction if you're technical, sorry, here
+    technical, I don't mean technical, non-technical. I mean like if you want to build technology no
+    matter what work of life you come from, the best path on this is probably neuro technologies.
+    Like the way that humanity has like a very good outcome. But that's a whole other plug for a
+    totally different set of things. Great, well I think we're at time. Appreciate your time, Juan.
+    Thanks everybody. Thanks. Appreciate it. Hi everyone, we're gonna have a lunch break and lunch
+    will be served here and there. And there's also coffee in the small room. Thank you.
+

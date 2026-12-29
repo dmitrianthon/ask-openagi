@@ -1,0 +1,38 @@
+====================================================================================================
+VIDEO 50 of 212
+====================================================================================================
+Title:       AI Could Be Crypto’s Breakthrough Moment
+URL:         https://www.youtube.com/watch?v=-yoiTJ2HQzk
+Published:   2026-07-04
+Duration:    00:00:59
+Views:       605
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+AI may be the backdoor that helps blockchain reach enterprises and the public-sector.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    People are trying to figure out what the product market fit [music] is for AI crypto projects
+    and there's this sense and you can feel the shift in culture where people now actually feel
+    we're on to something here. People are just trying different things, figuring out where AI will
+    need blockchain, be it through agent [music] identity layer, be it through this coordination
+    layer, be it through something around security and privacy. There's definitely a sense that
+
+[00:00:28] »
+    [music]
+
+[00:00:28] »
+    we can scale blockchain even more and for what sort of this crypto community [music] gets from
+    it is that AI is a very has a very strong market pull as a technology right now.
+
+[00:00:39] »
+    [music]
+
+[00:00:40] »
+    And blockchain has friction when it comes to implementation within [music] the public sector and
+    I think you can use AI to sort of as a back door to to penetrate into these markets. [music] I
+    think that this is the shift that AI brought to crypto.
+

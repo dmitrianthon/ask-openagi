@@ -1,0 +1,58 @@
+====================================================================================================
+VIDEO 55 of 212
+====================================================================================================
+Title:       She Built an AI Agent That Works for Her | Builders of Arena: Paulina
+URL:         https://www.youtube.com/watch?v=wCz9YIekme8
+Published:   2026-06-17
+Duration:    00:01:05
+Views:       74
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+As a startup founder and researcher, Paulina is always looking for problems worth solving in AI.
+
+In the Arena, she shares how she built an AI agent that works for her, why she joined an open-source
+AI hackathon, and how the community ended up being the most rewarding part of the experience.
+
+Arena is Sentient’s hackathon program that brings together the best AI builders to develop, evolve,
+and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:06]
+    Hi, my name is Paulina. I'm ML engineer and researcher. I'm also working at my own startup and
+    uh I'm a cognitive science student. uh most probably what kind of issues and problems I can find
+    in it and then solve because I really like to question stuff, find problems and then experiment
+    with these solutions. The community for sure, the challenge was very uh fun, but the people, the
+    community, that was the best. uh most probably the self-improvement uh behavior control loop
+    that I did. It helped me a lot to progress and I tried to do it um so it will do the work for me
+    instead of me uh doing the task. So that was also part of my own research that I wanted to do
+    and I'm quite happy with the results.
+

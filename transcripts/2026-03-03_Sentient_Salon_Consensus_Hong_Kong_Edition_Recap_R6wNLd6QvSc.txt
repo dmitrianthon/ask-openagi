@@ -1,0 +1,32 @@
+====================================================================================================
+VIDEO 89 of 212
+====================================================================================================
+Title:       Sentient Salon | Consensus Hong Kong Edition Recap
+URL:         https://www.youtube.com/watch?v=R6wNLd6QvSc
+Published:   2026-03-03
+Duration:    00:00:44
+Views:       37
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+A short recap from Sentient Salon during Consensus Hong Kong.
+
+Hosted at Soho House Hong Kong, this edition brought together AI agent builders, researchers, and
+investors for focused conversations on decentralized intelligence. No stages. No pitches. Just real
+discussion in a room small enough to actually talk.
+
+Panels explored AI agent coordination, human and machine collaboration, and the infrastructure
+required to scale open intelligence systems. The evening closed with a curated happy hour where
+collaborations and technical debates continued off stage.
+
+Sentient Salon is designed for those shipping AI agents, building compute networks, researching open
+systems, or investing in the decentralized AI stack.
+
+Co hosted with HashKey Capital.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:02]
+    You
+

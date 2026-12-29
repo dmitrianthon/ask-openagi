@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 34 of 212
+====================================================================================================
+Title:       AI will get WORSE on purpose
+URL:         https://www.youtube.com/watch?v=H3GSsWgK2bw
+Published:   2026-09-02
+Duration:    00:00:30
+Views:       1,209
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Enshittification will come for AI if we don't go down the open source path.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    We're going to have AI that is so capable and so powerful and you start depending on it, the
+    enshittification starts. You will see the ads and there's random things being sprinkled in in
+    the middle of the answer like, you know, have you heard about the new Bose headphones? Suddenly
+    the prices start climbing. Oh, if you want to use this premium AI service that you've been using
+    for [music] a long time, how about you pay a $100 a month subscription? And so this kind of
+    methods of enshittification, making sure that you're as distracted as possible from the original
+    purpose of AI, that's going to start happening.
+

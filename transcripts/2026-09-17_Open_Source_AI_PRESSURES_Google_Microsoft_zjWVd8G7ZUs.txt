@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 23 of 212
+====================================================================================================
+Title:       Open Source AI PRESSURES Google & Microsoft
+URL:         https://www.youtube.com/watch?v=zjWVd8G7ZUs
+Published:   2026-09-17
+Duration:    00:00:25
+Views:       193
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+If users shift to open source AI, Google and Microsoft will have no choice but to open up their SDKs
+and APIs too.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Here's a tool that I think is useful. Let me share it with everybody else. That's what open
+    source was always about. People opening up their ecosystems [music] and collaborating across the
+    entire open source. If these giant corporate overlords of Google and Microsoft, etc. are seeing
+    that people are shifting their usage, what we're going to likely to see is Google and Microsoft
+    will start having similar integrations and they will start opening up some SDKs. They're going
+    to start opening up some APIs.
+

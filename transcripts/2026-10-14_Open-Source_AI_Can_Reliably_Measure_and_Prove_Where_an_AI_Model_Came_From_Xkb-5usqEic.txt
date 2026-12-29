@@ -1,0 +1,62 @@
+====================================================================================================
+VIDEO 6 of 212
+====================================================================================================
+Title:       Open-Source AI Can Reliably Measure and Prove Where an AI Model Came From
+URL:         https://www.youtube.com/watch?v=Xkb-5usqEic
+Published:   2026-10-14
+Duration:    00:01:00
+Views:       25
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Lexicographers, mapmakers, and painters all found ways to prove where their work came from.
+
+Now AI finally gets provenance of its own: not in the logs, metadata, or outside investigation, but
+in the model itself.
+
+Introducing the Fingerprinting Leaderboard, an open benchmark for testing model provenance, even
+after a model is copied, fine-tuned, or distilled.
+
+Explore the Fingerprinting Leaderboard: https://fingerprint.sentient.foundation/
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• Open AGI Reddit: https://www.reddit.com/r/openagi/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Every mark in this story was planted before the theft by someone who knew it was coming. So, we
+    plant the mark first. A model fingerprint is a distinctive behavior designed to survive
+    distillation, renaming, and rebuilding.
+
+[00:00:17] »
+    [music]
+
+[00:00:19] »
+    And the fingerprint comes with it. Open weights have lacked this. Release a model, lose your
+    claim to it. So, Frontier AI stays closed and calls it safety. It does not have to be a trade.
+    Lexicographers planted words. Mapmakers drew streets. Painters signed inside the paint. Open
+    source AI builders can prove where intelligence came from.
+

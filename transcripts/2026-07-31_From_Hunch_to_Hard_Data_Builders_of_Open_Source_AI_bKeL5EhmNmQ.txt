@@ -1,0 +1,61 @@
+====================================================================================================
+VIDEO 43 of 212
+====================================================================================================
+Title:       From Hunch to Hard Data | Builders of Open Source AI
+URL:         https://www.youtube.com/watch?v=bKeL5EhmNmQ
+Published:   2026-07-31
+Duration:    00:01:20
+Views:       9
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Some come to Arena to compete, but Cat Varnell came to run an experiment: treat AI as a
+collaborator, not a tool, and it performs better.
+
+She left with data to back her theory, and a community that shares her vision for open-source AI.
+
+Join the open source AI movement and apply for our $42M Open AGI Grant Program:
+https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    [music]
+
+[00:00:03] »
+    I'm Kat Farnell, the founder of Hyp Edge. We're an organization that helps companies [music]
+    with AI adoption. I discovered a few things about the [music] way people interact with AI and
+    how it changes the way the AI responds. [music] And I was here today to test that. Arena has
+    been an amazing place to meet [music] other builders, founders, people who are in this space and
+    who are creating the future together. The experimental [music] piece has been an absolute joy
+    for me. Being able to create empirical evidence of things I had only observational data about
+    previously [music] has been really enjoyable. For me, the most exciting part was being able to
+    actually create [music] a very balanced empirical frame around how the way that we engage with
+    AI changes [music] its cognitive abilities. So, by treating AI with dignity as a trusted [music]
+    collaborator rather than treating it as a tool for extraction, [music] we get empirically better
+    accuracy on the Office QA [music] benchmark.
+

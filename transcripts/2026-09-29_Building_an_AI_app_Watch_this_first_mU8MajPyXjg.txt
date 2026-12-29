@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 12 of 212
+====================================================================================================
+Title:       Building an AI app? Watch this first
+URL:         https://www.youtube.com/watch?v=mU8MajPyXjg
+Published:   2026-09-29
+Duration:    00:00:29
+Views:       157
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Your AI app needs an “AHA” moment if it wants to stand out from other products.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    I think the way that people now perceive things, they perceive a new consumer AI product as
+    successful or good only if they're sufficiently wildly different. There has to be this aha
+    moment. That's what this product is for. That's the value it brings me. This is so amplified in
+    AI. The moment the user steps on your homepage of your AI application, always have to compare it
+    with something else. So there's two [music] things you have to do. One is you have to either
+    write down very clearly the value proposition on that homepage or it has [music] to be so good I
+    can't even compare it with anything that's out there in the consumer
+

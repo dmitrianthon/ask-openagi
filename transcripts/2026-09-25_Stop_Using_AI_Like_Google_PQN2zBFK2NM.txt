@@ -1,0 +1,28 @@
+====================================================================================================
+VIDEO 16 of 212
+====================================================================================================
+Title:       Stop Using AI Like Google
+URL:         https://www.youtube.com/watch?v=PQN2zBFK2NM
+Published:   2026-09-25
+Duration:    00:00:26
+Views:       1,263
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Google is faster for quick answers, but AI is best summarizing large text and complex research
+questions.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Where has been the most valuable [music] implementation of AI in your personal life? It sounds
+    like the most is organizing all this chaotic data.
+
+[00:00:06] »
+    Yeah, organizing chaotic data. I still Google most of the things, man. It's so fast, right? Like
+    I I Google it and then I see the answer. It's only for these complex things that I use AI. So,
+    either large quantities of text summarization, or second use [music] case that I usually use AI
+    for is taking some complex researchy [music] question and then throwing it into a deep research
+    workflow.
+

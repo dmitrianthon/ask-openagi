@@ -1,0 +1,66 @@
+====================================================================================================
+VIDEO 73 of 212
+====================================================================================================
+Title:       Arena Cohort 0 Builder Spotlight | Meet Jessup Jong
+URL:         https://www.youtube.com/watch?v=0CSfyHabIDQ
+Published:   2026-03-27
+Duration:    00:01:05
+Views:       343
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Meet Jessup Jong: he deferred a $1.5M/year offer, packed his car, and drove five days straight to
+San Francisco to build open-source AI with Cohort 0.
+
+He holds a Master’s in Computer Science from the University of Chicago and has three world records,
+one of which includes using NVIDIA hardware to achieve the fastest benchmark for DeepSeek R1.
+
+You can find him building wildfire fighting drone intelligence and multi-agent systems inside the
+Arena.
+
+Arena is Sentient’s hackathon residency program bringing together the best AI builders in SF to
+develop, evolve, and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Meet Jessop. He has three world records. Let me say that again. He has three world records. And
+    one of them was with NVIDIA. This guy was a researcher at Harvard Medical School and has a
+    background in political science. But, he shifted to AI because
+
+[00:00:17] »
+    I follow the money. He got into AI while doing his masters at University of Chicago and started
+    to pitch his weekend project. Eventually, he landed a 1.5 million offer to work at Avian. But,
+    he deferred it. He went all in on his own vision, driving five days straight from Chicago to San
+    Francisco without any lease and two bedrooms worth of stuff in his car. Now, he's building the
+    brains of wildfire [music] fighting drones. In Cohort Zero, Jessop is building a multi-agent
+    system for document grounding QA and specialized agents for retrieval, re-ranking, reasoning,
+    and verification. For Jessop, the goal isn't just [music] better AI. It's AI that learns how to
+    get better. And we're happy to welcome him here in the arena.
+

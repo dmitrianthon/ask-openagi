@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 13 of 212
+====================================================================================================
+Title:       How to BEAT OpenAI
+URL:         https://www.youtube.com/watch?v=SKBAenfFHFs
+Published:   2026-09-29
+Duration:    00:00:24
+Views:       1,082
+Language:    en
+Source:      Whisper (small) local transcription
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+The big AI companies look unbeatable, but they can’t match open source on speed.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    open AI, Google, Anthropic. The narrative still is that they are dominating. What are they
+    missing out on? What are they doing wrong? What are these AI startups doing right where you
+    think they can catch up and they can compete with closed source? Incubents are just slower and
+    there's much more friction in adapting to new trends. Smaller startups are just nimble. The
+    velocity of shipping is much higher. At the space that AI is progressing at, these big companies
+    just can't capture all these trends. This is the only way you can beat a big company is to
+    adjust to your velocity.
+

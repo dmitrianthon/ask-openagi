@@ -1,0 +1,35 @@
+====================================================================================================
+VIDEO 72 of 212
+====================================================================================================
+Title:       Day in the life of an AI builder at San Francisco
+URL:         https://www.youtube.com/watch?v=p1RhqEehqGU
+Published:   2026-03-30
+Duration:    00:00:36
+Views:       1,659
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+POV: You got into the most exclusive AI hackathons in SF
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:01]
+    [music]
+
+[00:00:09]
+    [music] [music]
+
+[00:00:19] »
+    I went to the beach. I like watching the bridge from here. It's great to touch grass, get a
+    break from the computer.
+
+[00:00:26] »
+    [music]
+
+[00:00:28] »
+    You can break down this process in
+
+[00:00:32] »
+    [music]
+

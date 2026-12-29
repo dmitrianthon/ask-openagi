@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 36 of 212
+====================================================================================================
+Title:       Open-Source AI SCARES Google & Microsoft
+URL:         https://www.youtube.com/watch?v=TORYQRhZjPg
+Published:   2026-08-27
+Duration:    00:00:36
+Views:       1,435
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Here's how open source AI wins by making closed source unprofitable.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    If these giant [music] corporate overlords of Google and Microsoft, etc., are seeing that people
+    are shifting their usage because let's say privacy [music] or data concerns, what we're going to
+    likely to see is Google and Microsoft will start [music] having similar integrations, and they
+    will start opening up some SDKs. They're going to start opening up some APIs. That's what
+    [music] open source was always about. The North Star is for open source to develop such a
+    network of open intelligence and open apps and open software that we are putting pressure on
+    closed source competitors to reconsider their strategy because they're starting to lose market.
+

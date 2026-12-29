@@ -1,0 +1,330 @@
+====================================================================================================
+VIDEO 210 of 212
+====================================================================================================
+Title:       The Evolution to AGI
+URL:         https://www.youtube.com/watch?v=3g7fA18dHKM
+Published:   2024-04-07
+Duration:    00:27:13
+Views:       137
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Title: The Evolution to AGI - Panel Discussion
+
+Speakers:
+Illia Polosukhin (Co-Founder of NEAR Protocol, @ilblackdragon)
+Sreeram Kannan (Co-Founder of EigenLayer, @sreeramkannan)
+Pramod Viswanath (Co-Founder of Sentient, @viswanathpramod)
+
+Moderated by Sam Lehman (@SPLehman)
+
+The Decentralized AGI Summit was made possible by our sponsors:
+
+Sentient (@Sentient_AGI)
+Polygon (@0xPolygon)
+NEAR (@NEARProtocol)
+Eigenlayer (@eigenlayer)
+Symbolic (@symbolicvc)
+Canonical (@ai)
+Lightspeed (@lightspeedvp)
+EDGE (@EdgeAGI)
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:01]
+    uh this panel is titled the evolution to AGI we'll be welcoming back Ilia onto this panel we
+    will also have promode vispo he is part of sentient witness chain and also a professor at
+    Princeton University and we'll also be joined by S Ram Conan who is a CEO and co-founder of igen
+    Lair come on stage please [Applause] all right so before we actually get started um I wanted to
+    get a bit of a temp check in the room here so this panel is about AGI um and if you'd humor me
+    raise your hand if you are optimistic about a future in which AGI is achieved so The Optimist
+    out there okay lower your hands you see where we are here uh raise your hand if you're
+    pessimistic about that future a brave soul over there a couple more okay so it's a pretty
+    friendly room um that's helpful for us those who who pessimistic came to destroy it here is that
+    um all right so IL I want to start with you did you know what you were doing what you were
+    unlocking when you published the Transformer paper I mean definitely not at this scale right um
+    I think like you know as
+
+[00:01:34]
+    as you work in research and you have like kind of day-to-day improvements it doesn't feel like
+    major breakthroughs because it it always is very incremental like I like I was kind of but the
+    basis of this is you know we we were using very basic models like beg Awards models to run stuff
+    in production because you cannot run like a Rec on your networks in production it's too slow and
+    then the attention was another mechanism and a team that yakob was leading another coauthor was
+    using attention for querer similarity and then we're like well why don't we use attention and B
+    of words and use it for you know sequence generation and it's like well it's a crazy idea but
+    let's try it right and so obviously there's a ton of work went into like actually getting it to
+    state-ofthe-art getting it like to scale all of this and obviously open I did an amazing work at
+    like scaling it up and showcasing um what it can do so I would say like it's kind of a lot of
+    incremental work that you know compounded into like a fundamental change right um but as a i
+    researcher you always actually wish for this thing and like I remember even before Transformers
+    like we were discussing kind of use cases that you know some of the models we were doing like we
+    had you know language models that can read text and we actually had like even kind of our own
+    Wikipedia that was fully generated of a language model um obviously not at the Quality that's
+    right now but like I was like can we
+
+[00:03:05]
+    like publish it back to Wikipedia and the legal department said no um but but this is kind of
+    you know things you were like thinking about like oh you know it would be really cool to have a
+    like language mod like the question answering model directly in your browser that knows every
+    page you're visiting and stuff like this so I think kind of the wish and vision is always there
+    in AI space and it's more that like we continuously trying to improve the tools to get us to
+    what we think is possible and so on on that point I think it' be helpful for the rest of the
+    conversation to get a little more specific with what we're talking about when we say AGI um so
+    promote what does what does AGI mean to you can you sort of put constraints around it yeah
+    thanks Sam I mean Sam started by asking who's optimistic and pessimistic can you hear me um I
+    think it's good to First Define AGI and people have utive definitions they think they mean
+    common sense um they would think that it's uh self-replicating it can replicate itself it can
+    start spawn off other agents spawn off other intelligences uh they're all sort of heuristics and
+    they're reasonable I mean there're one ways to do some kind of litmus tests on what AGI is but
+    to get a feel for uh so here's a sort of a definition that I have that helps me think about what
+    AGI is it's the union of intelligences so GI is a union of of intelligences but it's more than
+    that it has to self-replicate and um and how does this
+
+[00:04:36]
+    where does this intelligence come and evolution already has an answer which is that you um I
+    mean that's the birth of GI itself without the AGI part and that requires putting some basic
+    building blocks hydrogen carbon oxygen under an incentive mechanism and uh then you get life and
+    it evolves and evolution is that process which leads to general intelligence and if you follow
+    this Logic the equivalent for AGI at least there's a definition that comes out which is you need
+    to have intelligent agents intelligences that interact under short term so some incentives you
+    know quickly I get a meal I make some money my wallet gets up air drops and evolutionary
+    pressures these are longer term you succeed you um and you have future Generations uh both these
+    pressures you put together but they should these intelligence should interact in a free way just
+    like an evolution and uh this free composable and free mean Sovereign like you put in the
+    execution you put in the like the DNA and then like the in this case a contract it just executes
+    uh this platform is crucial for uh to have AGI to be born and you already see it in the sort of
+    the latest AI models coming out Sora was already built out of some forms of simulating Worlds
+    and even gp4 had some feedback with human feedback to
+
+[00:06:07]
+    improve alignment so you already see that AI itself needs some interaction uh and getting the
+    feedback to improve itself and AI is just the summation of all such intelligent agents
+    interacting well what platform allows that internally big web 2 companies AI Giants try it out
+    but you want the entire summation of intelligence to interact well there is already a platform
+    for that it's called blockchains uh we don't think of it in this way but blockchain is the
+    platform where agents can interact incentive driven Sovereign way and um uh so it's like
+    blockchains are a necessary condition to bring out AI um so that's how iine fantastic um a lot
+    of what you said was very optimistic and exciting um fream I don't know if you were an optimist
+    or a pessimist but could you could you talk a little bit about some of the the challenges or the
+    risk that you see with achieving AGI and what role if any does blockchain play in addressing
+    those risks yeah I I'm neither an optimist nor a pessimist I you know weal grow this post uh
+    with two forks in the road right so you have the two forks one fork could lead to dystopia the
+    fork could lead to some semi Utopia and uh I think it's always like that you know we have uh
+    always choice and
+
+[00:07:37]
+    discretion and ability to influence the outcomes so either an optimist or pessimist means you
+    already kind of assume the outcome but I think we have to actually act to get the outcomes that
+    we want and deserve so the the question is what are the kind of bad outcomes that could happen
+    with uh AGI so the first thing is one way you know promote defined AGI uh in as a sovereign
+    entity what do we mean by Sovereign one of the most fundamental lens to think about it is is
+    Darian Evolution operational what is Darian Evolution you have an entity that entity can create
+    further entities right which can then create further entities and be subject to a selection
+    pressure some Fitness pressure from the environment so this is Darian Evolution and how do we
+    see Darian evolution in AGI you know you have to imagine a far out world with robotics and other
+    stuff self assembly creating new robots out of materials all of this stuff but the proximal way
+    that's a distill the proximal way in which we are going to get this is Sovereign digital AGI
+    what is Sovereign digital AGI it is purely existing in the digital space it doesn't have any
+    physical manifestation exists in the digital
+
+[00:09:08]
+    space why does it exist it exists in the cloud it exists as software but software which holds a
+    wallet crypto right wallet holds a wallet uses the wallet to go pay for its stuff right compute
+    you know several people here building decentralized compute for AIS so our AG going to come in
+    and pay for itself training itself and improve itself and earn more Darian Evolutions started
+    right it's very important that this this can happen only in crypto because crypto has censorship
+    resistance and permissionless built in there's no account access control you can't distinguish
+    whether a human's accessing or an AGI is accessing either for opening a wallet or for opening a
+    compute connection all of it on equal footing okay so that's the definition of AGI and the
+    proximal way this is going to happen in two to three years my bet we are going to have Sovereign
+    digital AIS which have some amount of survival Advantage you know they farm for ad drops they
+    figure out Arbitrage opportunities they do all the things we do just a bit better and they're
+    going to have survival Advantage okay maybe they figure out how to hack your computer and then
+    earn you know tokens immutably right blockchains
+
+[00:10:41]
+    immutable so a has a Bitcoin a has a Bitcoin what are you going to do about it you can't we
+    going to have to start thinking about sanctions you know people think about International
+    sanctions we going to need AGI sanctions how do you sanction an AGI which is going rogue hacking
+    everybody's computer what do you do about it so there are all these problems okay now like you
+    know we talking about a fork in the road so I must have some Alternatives here otherwise you
+    know this is not good um the high level thing is when we looking at this kind of a this is
+    proximal right this is Sovereign digital AGI not not you know physical AGI which requires
+    Robotics and self- application and maybe at least 30 years out okay when we're talking about
+    sour and digital AGI what sets of things can we do how do we build better coordination
+    mechanisms for us to express our preferences into these systems for example I just mentioned
+    sanctions against tral AI how do we express these you know already we are facing this in a non
+    you know AGI manner in crypto for example we see somebody's uh contract get hacked and we we sit
+    around hopelessly that oh my God you know they lost 300 million
+
+[00:12:12]
+    not being able to do anything when all of us know it's a hack it's not an intended consequence
+    of the blockchain blockchains don't have enough expressivity for us to coordinate around the
+    outcomes that we want how do we get there so I'm just placing questions not giving answers but
+    important questions to make sure that when we build s and AGI you have all these things taken
+    care of of course even more proximal than a sovereign digital AGI is a corporate AGI which is
+    how do we ensure that you know AGI is not controlled by a couple of Corporations how do we
+    ensure that you know the The Optimist answer to this is the following if you look at the history
+    of innovation we see that Innovation is not individual Centric individual Innovation is
+    evolutionary so if we can build a framework for permission Innovation where Innovation can
+    Cascade one on top of the other I build something you can build something on top somebody else
+    can build something on top while all the people who are building things are incentivized we can
+    actually get really really high rates of innovation which can beat the corporate rate of
+    innovation a single company doing stuff on their own so how do we build incentive mechanisms
+    where people can come and innovate together that's the important question how do you build
+    systems where we can express complex conditions of coordination that's what we as a
+
+[00:13:45]
+    blockchain community need to do to enable the optimistic side of AGI IL I saw you smiling a bit
+    during that um I wanted to give you a chance to to respond if you have any thoughts well I think
+    maybe High high level point I would say that as a Humanity we don't actually want a fully
+    Sovereign AGI running around taking our air drops uh what we want is a tool that is either
+    personal or a community that expresses our interest that is working on our behalf that is
+    contributing to our you know well-being and success and whatever the kind of like even for for
+    the example you used the with Sovereign AGI the reality is actually it's not sovereign it's it
+    relies on the governance of the underlying blockchain that it's running on and you know if like
+    actually we have a you know AI writing for example on bitcoin and we really all decide that we
+    don't want that like Community can actually censor it and disable it and do whatever so there is
+    a governance framework work for Community to interface with that it's very not very expressive
+    right now we should make it more expressive but I think the the main important point I think for
+    me is that like what we want is an agent that represents us and and acts on our behalf
+
+[00:15:15]
+    again be personal or or Community or organization or country or whatever the group of people is
+    and represent their interests and act on their best kind of interest and optimize that and I
+    think maybe just kind of stepping back the the kind of definition that people in AI space use
+    around AGI is really about that it's actually better like if you find a best person at any
+    particular skill or uh act it is better than that right and so it so compared to the narrow like
+    uh artificial narrow intelligence which is you know it's better at specific type of thing and
+    this we know like AI being good at or better than human different things over time and we just
+    kind of see this explosion of spaces where AI is now better at uh that like really closing the
+    Gap across different dimensions and so and again that definition is really M very utilitarian
+    it's not like hey we want a sentient being that is like you know we want to talk talk to and
+    like find feelings it's more like hey we want a tool that is like actually doing stuff we want
+    but better at scale you know instead of us and that's really I think like you know in some way
+    AI is like a mirroring representation of humanity right uh and like that interests and I think
+    the to me The evolutionary part here is really about Humanity kind of becoming one with this AI
+    tools right and like augmenting intelligence and
+
+[00:16:46]
+    becoming more individually and globally more intelligent and more sophisticated more uh kind of
+    advanced because of this tools and because of the way we kind of start interacting with this
+    computing and web 3 in this sense is a tool to facilitate this to uh kind of create this
+    communication and uh for communities to Define what is a uh interest they are and kind of
+    provide feedback and give ability to execute on behalf of this with wallets with kind of
+    deploying resources and at the same time to create incentives to for this permissions Innovation
+    which I totally agree is probably the most important to kind of contact the kind of close the
+    eye evolution which in my talk I was talking about right is very dangerous has a lot of
+    downsides and we see you know past week kind of showed a lot a lot of issues just like wiiz a
+    like the I think the fundamental point to understand there there's no good answer there's no way
+    to have like because like data is always biased there's always biased in the data it's either
+    you know to whatever majority is or they try to fix it and unbias it and now it's you know even
+    across minorities and now that's a different problem right like there's always going to be a
+    problem and so you kind of need to move away from that like a single party controlling the
+    decision making and allow people to have kind of full control and then through that be able to
+    communicate that so anyway I think that like that's where web 3 is really becoming a powerful
+    tool and uh
+
+[00:18:17]
+    you know to facilitate that um I want to respond and this can be for the group um with maybe a
+    provocative question but are there any pros to centralization um um in achieving AGI and then
+    maybe controlling it putting guard rails around it are there is potential upside to having a
+    centralized Authority be able to uh you know avoid a diffusion of responsibility if something
+    gets out there that is not not all that positive or or perhaps maybe centralization would be uh
+    allow for better interpretability of models given that there might be one Authority that knows
+    what went into it um are there is there any upside to centralization yeah I I think there are
+    many upsides to centralization centralization is clearly much more efficient than
+    decentralization and um the you know one of the places where this kind of an argument shows up
+    is whether we should have models Beyond a certain size be regulated or be you know open um um I
+    think uh there is a little bit of false dichotomy here um in in the one sense that when you have
+    uh closed models um one of the risks that you know safety people for example worry about is is
+    there can the model go out and do
+
+[00:19:48]
+    something which can be destructive in the in in to the larger humanity and uh I think open
+    models already are come prepared uh or with some protection the protection is imagine you're
+    going to go into a battle okay with with an enemy but you know the enemy's entire game plan okay
+    you're going to battle and you have this enemy and you have their you have cracked their codes
+    you you know their cryptography you know exactly what each person is thinking and you to go
+    battle with this enemy it's infinite easier when you have an open source model when you have an
+    open source AI it's much more much easier when you know what the open source AI is in order to
+    go contract it okay but what could be dangerous is close Source AI which is unregulated okay so
+    I have like you know like I said the fork in the road kind of a Viewpoint so neither or you know
+    so what might be a really good barbell regulation is models Beyond a certain size have to be
+    either regulated or be open source you can't have a large unregulated closed Source model that
+    might be a much more interesting policy position than saying either one is actually good so
+    again careful measured
+
+[00:21:22]
+    cautiously optimistic and promote um the last question here is the blockchain industry ready for
+    AGI where are the gaps um what needs to be done to handle an AGI that you know these other folks
+    seem pretty optimistic about being achieved oh heavens no I mean I don't think you know many of
+    us are what I call gen C you know my kid is Gen Z but this is Gen Z generation crypto we can all
+    um and um no no we can all agree that the industry is nowhere near anywhere mature where are the
+    opportunities then I was thinking about where centralization helps and where decentralization
+    helps I'll give an example that's also related to the other question you had about umia was
+    talking about toxicity and and how it's very hard to have one party do be the Arbiter of
+    everything one of the grandest CH one one of the grand challenges of AI there are three of them
+    in my mind mind but one of the grand challenges of AI is to be effective a good chatbot yet be
+    robust that is uh non-toxic and they're very different things and trying to do them both
+    together is a is really a Grand Challenge in AI I gave an example of the chatbot but this is
+    just true of all of AI how to be effective efficient and be robust and uh the trouble it's hard
+    is
+
+[00:22:52]
+    because they're quite distinct and the chatbot example makes it very clear the centralized
+    approach is particular good for building an effective bot the data is already there you turn in
+    capitalistic in invention brings in all the capital and for and everything together the
+    efficiency kicks in and you really do a effective chatbot but alignment or non-toxicity is
+    something different it's something that Community agrees you need very many people to agree and
+    that's inherently the strength of decentralization so one of the things we were thinking when I
+    was thinking of sensient itself is this kind of a decoupling to come in naturally there are
+    places where Cal ization makes a lot of sense just efficiency but you decouple where
+    decentralization helps and toxicity is something that should be Community owned it's a it's a
+    societal cultural societal civilizational aspect and efficiency is simply where Capital
+    capitalism is so good at to getting it and uh yeah so I feel like decentralization and
+    centralization have both have roles in this ecosystem and having a AI native proof system
+    systems crypto systems that tie them all through through some Byzantine resistance and
+    appropriate incentive alignment is really the challenge associated with such a platform the last
+    word to you IIA yeah I think there's I mean there's few Dimensions where there's opportunity I
+    think the creating incentives around open source that indeed allow people to build on top of
+    each other and kind
+
+[00:24:25]
+    of have capture some value value from what they created because kind of one of the challenges
+    right now in AI there's a lot of people who actually want to build open source software there's
+    a lot of Builders who actually you know if they had access to resources would build really
+    interesting stuff but if you building open source you're not capturing any value right you're
+    not making any revenue and so if you start a company you're kind of in this like Perpetual
+    search for a business model and uh you're probably spending more time doing that than actually
+    building stuff right and so interestingly crypto kind of has a solution I mean it's not like
+    fully worked out but but like we have in tools for that and so I think that's a biggest probably
+    opportunity to really bring like how do we bring incentives how do we Ben how do we reward
+    people who are actually contributing value to the open source while there will be companies
+    commercial companies that are centralized that are like benefiting from that open source they
+    should be kind of paying back for this and so I think that model is really interesting and
+    something that I'm exploring I think the flip side of this is you know the approvable inference
+    and kind of related stuff is like as we want this models to be more robust more approvable there
+    is like a obviously you know a lot of companies working on that but that's probably a biggest
+    Gap like the current zkl for example is nowhere near the capacity that we need for like even the
+    model I can run on my laptop right and so so there is a kind of a
+
+[00:25:55]
+    trade off there that that needs to be closed and kind of figured out both on crypto and Hardware
+    on like multiple sites uh and that is an opportunity that's why there's so many companies doing
+    that and finally I think we just need to start putting applications that are actually
+    interesting I think there's a lot of talk but you know and like got earlier today for the
+    hackathon I was actually giving a bunch of specific examples what you can do now like with the
+    current Tech no you don't need to wait for like proval inference like with a current Tech with a
+    current like that you can build that are interest that like useful that you know benefit people
+    that allows them to use local models like kind of all the pieces like just like hey let's do
+    useful stuff now to prove out to Showcase to let people see how the things actually start to
+    work together I think that's all the time we have for this panel uh we'll be back in a few
+    minutes with a Fireside conversation uh between two leading Founders in the industry thanks
+    everybody got to get
+
+[00:27:12]
+    up
+

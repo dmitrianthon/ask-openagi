@@ -1,0 +1,26 @@
+====================================================================================================
+VIDEO 14 of 212
+====================================================================================================
+Title:       The DANGERS of CENTRALIZED AI
+URL:         https://www.youtube.com/watch?v=fxybqJI4QG0
+Published:   2026-09-28
+Duration:    00:00:28
+Views:       151
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Small groups of people shouldn’t be able to determine AI alignment for the rest of humanity.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    In the cases where alignment is done right, we need to make sure that they're aligned to right
+    [music] set of values. If you have small groups of people defining this for entire humanity,
+    it's a very, very dangerous game to play. This needs to be done [music] more transparently. This
+    needs to be done in the open. This needs to be driven by the communities. The way I see AI
+    development ideally going, community constantly, [music] iteratively aligning the model, coming
+    to this consensus of what the model should be aligned to. And hopefully thousands of models that
+    [music] represent their own respective communities and that are fine-tuned for their own
+    respective use cases.
+

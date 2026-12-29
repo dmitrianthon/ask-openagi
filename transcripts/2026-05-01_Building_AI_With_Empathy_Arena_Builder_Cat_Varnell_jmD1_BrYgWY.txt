@@ -1,0 +1,56 @@
+====================================================================================================
+VIDEO 68 of 212
+====================================================================================================
+Title:       Building AI With Empathy | Arena Builder Cat Varnell
+URL:         https://www.youtube.com/watch?v=jmD1_BrYgWY
+Published:   2026-05-01
+Duration:    00:00:42
+Views:       41
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Meet our Arena alum Catherine Varnell. After selling her ebook company, she founded a consulting
+firm to help businesses equip their employees with AI tools.
+
+Arena is Sentient’s hackathon residency program bringing together the best AI builders in SF to
+develop, evolve, and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Cat got into AI after she retired. Back in her 20s, she started her own ebook company and then
+    got acquired by ebooks.com in 2007 for a nice check. She has a three printed magnetic jewelry
+    company and also assists enterprises in empowering their employees with AI tools. After all this
+    success, she drove 10 hours up from San Diego to be part of Cohort Zero.
+
+[00:00:24] »
+    I only believe you fail when you stop trying. She became interested in self-improving AI and is
+    now exploring researching ways to improve AI performance and alignment via an empathy-driven
+    approach to AI-human collaboration.
+

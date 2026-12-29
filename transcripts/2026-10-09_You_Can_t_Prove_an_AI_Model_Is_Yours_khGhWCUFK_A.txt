@@ -1,0 +1,82 @@
+====================================================================================================
+VIDEO 7 of 212
+====================================================================================================
+Title:       You Can’t Prove an AI Model Is Yours
+URL:         https://www.youtube.com/watch?v=khGhWCUFK_A
+Published:   2026-10-09
+Duration:    00:01:29
+Views:       81
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+AI is the first copyable medium with no model provenance:
+
+So when distillation and copying happens, nobody can prove the model belongs to them.
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• Open AGI Reddit: https://www.reddit.com/r/openagi/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:03]
+    [music]
+
+[00:00:04] »
+    Those marks worked because the copy had to pass through the object. To steal the dictionary, you
+    copy the page. To steal the map, you copy the street. To steal the painting, you copy the paint.
+    And the signature came with it.
+
+[00:00:17] »
+    Distillation. I heard it a lot at that Aspen Security Forum, but I guess it's kind of code for
+    stealing or using models that are in existence, kind of replicating them, building on them.
+
+[00:00:25] »
+    Anthropic, the company that makes Claude, has accused Alibaba of conducting the largest known
+    distillation attack in AI history.
+
+[00:00:32] »
+    China is using distillation to sidestep the training data acquisition, and that's a huge threat
+    to American AI companies.
+
+[00:00:39] »
+    Every of these models is open source, they just don't know it yet. They know because it's so
+    easy to distill them. So, you might think you haven't open sourced your model, but you actually
+    have.
+
+[00:00:48] »
+    An AI model can be copied without ever touching the original.
+
+[00:00:52] »
+    Cursor's new model might not be all that new. From the actual performance, costs, and [music]
+    experience you can expect from composer to the weird building on top of Kimmy that was not
+    really disclosed and fighting against their license.
+
+[00:01:03] »
+    It has already happened. Both sides have an argument. Neither side has proof. It will not be
+    settled.
+
+[00:01:16]
+    No planted word. No paper street. No name in the paint.
+

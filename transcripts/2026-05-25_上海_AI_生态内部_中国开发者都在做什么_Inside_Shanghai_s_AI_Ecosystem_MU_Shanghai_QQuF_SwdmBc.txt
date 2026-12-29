@@ -1,0 +1,103 @@
+====================================================================================================
+VIDEO 64 of 212
+====================================================================================================
+Title:       上海 AI 生态内部：中国开发者都在做什么？| Inside Shanghai's AI Ecosystem | MU Shanghai
+URL:         https://www.youtube.com/watch?v=QQuF_SwdmBc
+Published:   2026-05-25
+Duration:    00:04:03
+Views:       154
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+We caught up with Arena Alum Leon Liu at MU Shanghai 🇨🇳
+
+He reflects on his Arena experience, shares how EvoSkill shaped his workflow, and chats with
+builders on what makes China's open-source AI scene so strong.
+
+我们在 MU Shanghai 🇨🇳 与 Arena 校友 Leon Liu 聊了聊。
+
+他回顾了自己参加 Arena 的经历，分享 EvoSkill 如何影响了他的工作流，并与现场开发者一起探讨：中国的开源 AI 生态为什么如此强大。
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Open AGI 是全球领先的开源 AI 运动，汇聚研究人员、开发者与 AI Builders。我们有一个共同信念：AGI 必须保持开放，并让所有人都能平等获取和使用。
+
+Open AGI 由 Sentient Foundation 推动。Sentient Foundation 是一个致力于推动全球开源 AI 发展的 AI 组织。
+
+Sentient Labs 则是 Sentient Foundation 的技术研究与产品实验室，通过应用型 AI、产品与前沿研究，加速开源 AI 的普及与应用。
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:18]
+    Hey, my name is Leon Liu. I am a researcher based out of San Francisco. Um I recently
+    participated in Centien Arena Cohort Zero um with the highest accuracy on the Office QA
+    benchmark. And from Centien Arena, I was able to turn that agent's configuration into Teller,
+    which is a financial reasoning devkit that I'm planning on launching soon. Uh and it will
+    integrate with Evals skills so that the agents will be able to discover skill and improve itself
+    recursively. The nature of the arena alone, being able to, you know, having to perform and
+    scoring benchmark every single day and seeing like the leaderboard evolve in real time, it's uh
+    it brought out like the inner competitor, you know? Like uh I'm a former athlete, I love to
+    compete. And um everyone brought their A-game, and it was a great learning experience. And uh
+    for like a Cohort Zero, I think it's always going to be special since it's going to be the first
+    one. And I was able to make a lot of meaningful connections during the Centien Arena.
+
+[00:01:28]
+    Um my main interest is uh reinforcement learning right now. And uh Evals skill is extremely
+    helpful uh regarding to like, you know, skill discovery. And then like uh having that as like a
+    bootstrap where I can see what works and what doesn't. And um being able to distill those uh
+    behaviors into models via supervised fine-tuning. And during like uh Centien Arena, it was
+    extremely helpful because you have to run benchmark and Evals every single night. And uh
+    sometimes I would just like let it run overnight and then like at the next day evil scale is
+    going to find like what was working really well and then like change like the skills and then
+    prompt injection and was able to see drastic improvement in like my agent configuration.
+
+[00:02:14]
+    I always believe that like um a lot of the good contribution can come from like anonymous like
+    resource from all over the world and I kind of see like this like uh open source AGI revolution
+    as like this Lego building blocks that you can kind of build on top of each other. So, Sentient
+    published like a evil skills. I was able to integrate that into like my tailor agent dev kit and
+    then from that on I believe that more people can contribute and add on top of it like a Lego
+    building block so that was a strong foundation we can kind of see it evolve over time into
+    something really special and um something that uh I think closed frontier lab is not able to
+    replicate.
+
+[00:02:59] »
+    It must be open now because uh some then like all the people from all the backgrounds can take
+    advantage and like build a just better world for all of us.
+
+[00:03:10] »
+    That's interesting. Um even before coming here I had this idea. I think Chinese community in AI
+    is a little bit more open open source open way compared to the western community.
+
+[00:03:25] »
+    Coding anything to be able to deploy an MVP in less than a in less than a week is never is
+    unprecedented.
+
+[00:03:35] »
+    I would just have basic V4 pro trial to hold. When we see the data that we have we don't have
+    the data to do this because we don't have the data to do this. Now since I have V4 we don't have
+    the data to do this. Now we don't have the data to do this. We don't have the data.
+

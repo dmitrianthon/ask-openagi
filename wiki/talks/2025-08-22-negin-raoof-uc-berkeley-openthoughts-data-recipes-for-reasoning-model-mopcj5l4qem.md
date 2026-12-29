@@ -1,0 +1,166 @@
+# Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models
+
+[Watch on YouTube](https://www.youtube.com/watch?v=MopcJ5l4QEM) · Open AGI Symposium, UC Berkeley 2025 · published 2025-08-22 · 19:54
+
+- [Negin Raoof](../speakers/negin-raoof.md), UC Berkeley
+
+Negin Raoof from UC Berkeley presents OpenThoughts: Data Recipes for Reasoning Models at the Open AGI Symposium.
+
+## Highlights
+
+Lightly cleaned up from the captions.
+
+> “If a model actually does better on these benchmarks, it doesn't necessarily mean that the model is a better teacher model.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [11:11](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=671s)
+
+> “Qwen is the worst performing model on the benchmarks, but it is the best teacher model.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [11:11](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=671s) *Contains a claim to check.*
+
+> “More than 60% of the samples in our training data set are not finished. They don't even have the final answer.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [16:53](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1013s) *Contains a claim to check.*
+
+> “Contrary to the common belief in the community, filtering based on the answers didn't really give us a good signal.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [10:23](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=623s)
+
+> “DeepSeek R1 is actually an SFT model. This was very surprising to us.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [0:56](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=56s) *Contains a claim to check.*
+
+> “There is no science to this point. These are basically projects we did over weekends, 48-hour projects, and we were already seeing very good signals.”
+>
+> Negin Raoof. [Negin Raoof (UC Berkeley) – OpenThoughts: Data Recipes for Reasoning Models](../../wiki/talks/2025-08-22-negin-raoof-uc-berkeley-openthoughts-data-recipes-for-reasoning-model-mopcj5l4qem.md), [2:04](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=124s) *Contains a claim to check.*
+
+
+## Transcript
+
+From captions, so names and terms can be wrong. **»** marks a new speaker where the captions show one.
+
+[0:00](https://www.youtube.com/watch?v=MopcJ5l4QEM) Hi everyone. Um I'm Nein Ralph. I'm a PhD student at UC Berkeley advised by Alex Demarquez and I'm u here to present Open Thoughts, our project aiming at um curating best open source reasoning um data sets. Um so we all know about reasoning and the advancements in uh reasoning benchmarks over the past year um like almost um it's been many years since the release of OpenAI's O1 model and um I always want to go back to
+
+[~0:27](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=27s) this graph and we talk about that to see like over the past year we can see how like the huge advance advancements in um reasoning benchmarks like um Amy which is like competitive math questions or um suen which we talked about a lot today and um it's very interesting to know how such tasks can benefit from um long chain of thought and test time um scaling um kind of like see we see this like huge improvements over the um these benchmarks.
+
+[0:56](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=56s) Um one thing that was a very like a huge turning moment in during the past year was the release of deepseek R1 and um it was very beneficial because um now we had the the weights of these models open at our hands. Another interesting thing is that we had some information about the the details of the training pipeline of this model and this was very um useful for the open source community and the research community.
+
+[~1:22](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=82s) U another interesting thing about um like as we read about the details of the training is that deepseek R1 is actually an SFT model. Um it means that it's been uh basically trained on this is this is the model itself has like 600 almost like 700 billion parameters but it's been trained on uh a combination of 600k reasoning and 200k um general uh QA samples.
+
+[~1:44](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=104s) These samples were generated by a model that was developed with RL but the model itself was just like trained using SFT and this was very surprising to us. uh along with the big model they also released this um these smaller distilled models um in the scale of 1.5 to 7B to 32 to 7 TB billion parameters.
+
+[2:04](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=124s) This was again very exciting for us because this is this is like the scale at which is feasible for us in the research community to actually try to reproduce these results. So um I think it's very valuable to start um looking into how you can actually um get uh performance comparable to these models because first of all you can have control over over the data the like you have you can have transparency you um you can
+
+[~2:30](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=150s) mitigate a lot of privacy issues uh once you start u building such open source data sets um you have you can like basically start like tuning your model for a specific performance um in a specific benchmark and then you can also like have all the costs controlled. So um a little bit of yeah so these are basically the questions that came up to our minds.
+
+[~2:52](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=172s) Okay, if you want to start developing such a model, what type of data we need, how much data we need and like if we want to actually give you a recipe, not just a data set but a recipe to come up with such models, what are the the best choices at different stages of data curation. a little bit into the history from u what we know.
+
+[~3:14](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=194s) I think um Skyab Sky Sky T1 was the first project that did this from the Skyab at Berkeley and they started with um 17K um questions sourced from um uh high quality question questions sourced from the internet. They started annotating these questions using QWQ model and surprisingly they were able like their 32B model was able to u achieve um 01 preview level results.
+
+[3:36](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=216s) Um so within the dataccom community we are always very interested in solving the question of given a fixed model and a give and and a fixed training recipe. Um how can you iterate over your data set to find um the the the the samples within the the within the data set that like performed the best? And um so the natural question for us was um to start looking um to reproduce these models.
+
+[~4:01](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=241s) I'm going to like um kind of like go um fast forward through these slides because these slides kind of go over our very first um attempts in how like basically finding the available sources on the internet, evaluating these sources on downstream benchmarks, kind of finding okay what like which sources are more valuable to us and kind of scaling the same recipe that um that Sky T1 had and u testing whether verification matters or not.
+
+[~4:27](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=267s) There is no science to this point. Surprisingly um even like our initial efforts um kind of got us to a performance matching the dis the distill R1 models. Um but again like we haven't had any done any science like this is basically um projects that we did over like weekends or like 48 hour projects that we did and we were already like seeing very good signals.
+
+[~4:50](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=290s) Um but the goal here for us is to actually come up with this recipe and um we need to like going back to the questions that came up to our mind. We started like designing this pipeline. So the first uh first part of the pipeline is sourcing
+
+[5:07](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=307s) high quality questions from the internet. Then we look into okay how what what are the best strategies for mixing these questions. Um then we ablate and um look into different filtering u mechanisms for questions. Once we have a high quality set of questions um we use a powerful model powerful um a bigger model to to answer these questions and um once we have the question answers we look into what are the different better best strategies for
+
+[~5:33](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=333s) filtering um the questions given the answers and we at the end of the day once we have a good set of high quality question and answers we look into okay now what is the best teacher model that we can use so we have uplated all these all these like steps of this pipeline through um almost 1,000 experiments and we have um over I think like 5,000 um data sets and around 3,000 models that are all available
+
+[~6:00](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=360s) on hugging face online. All the models that we trained over um this project and um so at the end of the day this is um basically the scalable recipe and um in these graphs here you can see the performance of our uh recipe uh across three different domains. So all of our experimentations were done um across three different domains, math, coding and science. And uh on the x-axis here you can see the scale um this is the the data set size.
+
+[6:29](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=389s) And it's important to note that um going like um basically like just expanding the size of the data set can get like exponentially more expensive as we go. So um it is very interesting to see that as you can see our open plus three our final data set recipe um kind of uh maintains this this like advantage that it has over like across different scales and um our experimentation and actually so yeah this is these are
+
+[~6:57](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=417s) the final results um so by the time that uh open thoughts was released this was the state-of-the-art um open data reasoning data recipe for um SFD and then um you can see the performance of the um of our model on the benchmarks that we used during our development phase as well as the held out benchmarks.
+
+[7:18](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=438s) Um so now I want to actually go into um the the interesting part of the talk which is basically the interesting findings that we had and um I just want to go over this like setup um initially to um basically just set the ground. So throughout all the ablation experiments that we did um we had a fixed set of 31k question samples basically and um all the annotations were done using deepseek R1 unless stated otherwise um
+
+[~7:45](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=465s) throughout each scale all the all the hyperparameters were fixed and we use the quan 2.5 um 7B instruct model across so um how we evaluate the performance of a of a data set is we take we take this base model we train it on a data set and then we per we measure the performance on a downstream benchmark.
+
+[~8:07](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=487s) So very first uh cool finding of the paper is that we realize that actually the quality of the source questions matter a lot and it's important to note that like all of these questions are again like fed to deepseec R1 basically the answers are generated from the same model but where you get the source of the questions can actually play a huge like um difference in the downstream performance of your um uh train model and um
+
+[~8:35](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=515s) what's also very interesting is that combining this like data from different sources um doesn't u always help. So we realized that like across the math domain if you actually take the top performing data set and don't include the data sets the
+
+[8:50](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=530s) the data sets that are like scoring lower doesn't doesn't help you for science and um code domains. We realize that combining the top two performing domains it performs the best. Um so now that we have our \[sighs\] now that we have our our set of um questions then we uh look into okay what is the best strategy to filter the questions and um we see that it's actually very important um to uh filter the questions.
+
+[~9:18](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=558s) This strategy is actually very interesting. So you just take a um cheaper smaller model like um GPT4.1 mini and then you answer each questions each question using this model and you just like look into the length of the answer. This is this uh already gives you a very good um statistic in for filtering your questions in math. For code it's a bit different because like coding questions can have uh answers of different lengths.
+
+[~9:45](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=585s) But if you just use um a cheaper model and u ask the model to um um rate the difficulty level of your questions, this already gives you a very good signal about how good how um you can filter um your questions for for these tasks. Um another very surprising finding is that we realize that the diversity of answers are very important and this means that basically you can have so note that all of these experiments are
+
+[~10:13](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=613s) compute controlled. So the overall size of the data set is fixed. This means that like if you have around like 31k questions and you um
+
+[10:23](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=623s) take only 2k unique questions but then you sample these 16 times you actually get a very good score. This is very very like it's very actually useful if you think about it because this means that um it's a very straightforward way for scaling your data set and um seeing like actually a boost in the downstream performance easily.
+
+[~10:44](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=644s) Um this showed us that um this strategy this strategy actually gives you a better performance than just like keeping your your questions that are very close to each other and just like answering them just once or like even uh four times. But also note that we never went AC like over 16 times. But it could be totally possible that even annotating um each question more than 16 time can also help.
+
+[11:11](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=671s) Um very interesting finding contrary to I think the common belief in the community um filtering based on the answers didn't really give us a good signal. If you think about it like first of all the average performance here from the the lowest strategy to the highest strategy is not very um very the gap here is not very large and um everything like basically a lot of these could be also within the noise.
+
+[~11:36](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=696s) Um, but it's interesting if if you just like randomly sample or if you if you ask an LLM to verify the final answer and then filter out the incorrect um uh the samples with incorrect answers. We saw that random sampling kind of also does very good and we we didn't see a like a strong signal that verification actually helps.
+
+[11:58](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=718s) Filtering for verification actually helps. So um this is also very surprising to us. We tried um annotating our u questions with multiple um different teacher models. And it's interesting to note that we we saw that um if a model actually does better in these benchmarks, it doesn't necessarily mean that the model is doing uh is a better teacher model.
+
+[~12:19](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=739s) Uh across these three models, Quinn is the I think the worst performing model like um itself on the benchmarks, but it can it is the best teacher model. Um it is again important to note that the base model that we are training here is like from the same family but um still we don't have um a like a very like scientific um like justification for why quen here and one thing to note is that we realize
+
+[~12:47](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=767s) that quen is the mo is the uh the ver is the most verbose model across these models but we don't have a quite like a very solid justification of why it's actually the best teacher model. We also tried I think clawed models um also performed very poor.
+
+[13:05](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=785s) Uh in these plots you can see how our data how like different stages of our pipeline kind of stack up and um it's this shows us that these advantages that we see kind of like maint are maintained across the scale. Um and so the data set that we this is the final Sanki diagram of our pipeline and the data set that we kind of like tested at um 30K um size was like we we were able
+
+[~13:33](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=813s) to kind of like um scale it up to 1 million data points. Um this data set was like training trending and number one data set on hugging face for days and we've seen like tens of thousands of downloads. We are very proud because like we've seen that um open source community building on top of this and um all of our model weights are also available on hugging face as well.
+
+[13:59](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=839s) You can find our paper all of our model weights our um evaluation framework is also open source. It's called evalchemy and uh we have this curator engine for um like basically scaling inference of your model which also this is also uh open source available. This QR code takes you to um the tweet where it where it there you can find all the links to all our paper and our hugging face and our website.
+
+[~14:36](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=876s) Um so yeah, I want to thank the open thoughts community. This was a huge effort. Um unfortunately Ryan wasn't here to present this today. Um but I also want to thank um Ludvig and Alex, our adviserss for their support. And um yeah, I'm happy to take any questions about
+
+[15:02](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=902s) Thanks. Uh that's a network. I just have a quick question. So I saw your slides the filtering part. You mentioned that uh the answer filtering does not help, right?
+
+[15:12](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=912s) » Um I just wonder if you've tried to do some correctness based filtering.
+
+[15:18](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=918s) » Um you mean correctness verification based? Yeah. Yeah. So we tried uh verification um for code we tried using um the unit tests for verifying samples. Uh for math we were we tried parsing the final answers and comparing those uh against the ground truth. uh we we didn't we did not see you you would see like basically I'm we're not showing all different filtering uh methods here in this slide but you will see there is like a line down there that's associated to
+
+[15:45](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=945s) » yeah because in other works like in open mass or open code reasoning they also mentioned that uh for SFT data um actually they find that the incorrect answer could also help uh do you have any intuition on that
+
+[15:58](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=958s) » so like think about it then you're filtering you're actually shifting the distribution like you could totally be filtering like questions that are more difficult um because a lot of the times these questions are not correctly answered. So there like I I I honestly don't know the the final answer but it's like to me it's a little bit like um helpful to think about okay yeah when I'm actually like filtering out questions that are not correctly answered.
+
+[~16:24](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=984s) This means that I'm change like shifting the distribution of my questions. So if your I mean you if your distilled model like the um teacher model is is stronger uh is stronger enough um then does that mean the correctness filtering may may help or yeah like for difficult uh problems if we have some high quality and correct response maybe that will help or
+
+[16:46](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1006s) » um yeah this can totally like honestly I don't I can't really make a statement because I don't know um but
+
+[16:53](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1013s) » surprisingly from all these models what I can tell you is that quen is the most verbose model and also note that I think more than 60% of the samples in our data set our training data set are not finished so they don't even have the final answer
+
+[17:08](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1028s) » uh what's your maximum
+
+[17:10](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1030s) » uh for training is 16k yeah
+
+[17:13](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1033s) » okay
+
+[17:18](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1038s) » thanks for the talk I have a question about one point you mentioned about the observation that seems uh the answers diversity is better than like question diversity uh in terms of helping the training. So I'm curious because it's kind of counterintuitive like humans are tend to get like more insights from seeing diverse problems instead of like practice the same problem again even though you can see different solutions.
+
+[~17:41](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1061s) So how do you measure this kind of two different types of diversity and how to compare them exactly? So um like the only thing okay I don't I don't want to really put it that way that it's basically the question diversity doesn't matter but we realize that at some point adding lower quality data sets is not helpful and at the same time we realize that if you if you take a smaller subset of questions but then
+
+[~18:07](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1087s) you sample these multiple times um you can it could be that you're basically reducing the like you're just representing the model with the same question that's been answered multiple times. there is like differences in each answer because the temp because of the temperature. But um it could be that basically you're just like reducing the noise at the end of the day. Um again these are all like things that we all I think open questions that need to be like looked into more but these are just just the um scale the scope of our observations.
+
+[18:40](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1120s) » Thank you.
+
+[18:44](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1124s) » Okay, maybe one more question.
+
+[18:57](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1137s) Super interesting. If you go back a couple of slides, you had one where you I couldn't tell whether Yeah. Um
+
+[19:02](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1142s) » Yes. \[clears throat\]
+
+[19:04](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1144s) » So question quality is helpful, but you had one for difficulty, right?
+
+[19:08](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1148s) » Or something you had.
+
+[19:10](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1150s) » Um so we have question filtering and answer filtering.
+
+[19:14](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1154s) » Okay. So when you're when you're finding that so difficulty based selection for example right
+
+[19:22](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1162s) » is that good difficulty good or difficulty bad and same for length selection is length good or length bad
+
+[19:29](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1169s) » yeah sorry I I needed to mention this yeah so here we keep questions with um high with basically answer samples that have um longer answers and samples that have higher difficulty that are rated as higher difficulty.
+
+[19:43](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1183s) » Yeah. Thank you. Perfect. Thank you so much for the talk. Thank you.
+
+[19:48](https://www.youtube.com/watch?v=MopcJ5l4QEM&t=1188s) » Thank you. \[applause\]

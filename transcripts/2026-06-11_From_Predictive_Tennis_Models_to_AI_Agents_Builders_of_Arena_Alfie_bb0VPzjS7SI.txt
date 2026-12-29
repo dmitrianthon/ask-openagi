@@ -1,0 +1,59 @@
+====================================================================================================
+VIDEO 56 of 212
+====================================================================================================
+Title:       From Predictive Tennis Models to AI Agents | Builders of Arena: Alfie
+URL:         https://www.youtube.com/watch?v=bb0VPzjS7SI
+Published:   2026-06-11
+Duration:    00:01:10
+Views:       134
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+From predictive tennis models to building agents in the Arena, here’s why Alfie decided to fly all
+the way from the UK to join fellow open-source AI builders in San Francisco.
+
+Here’s a clue: it wasn’t just about the competition.
+
+Arena is Sentient’s hackathon program that brings together the best AI builders to develop, evolve,
+and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:08]
+    My background is in sport. I would build predictive models for tennis. So I spent a few years um
+    working in that, working for myself and found a way to be profitable in that. I'd heard about
+    the arena on X. Um, and I saw there was a great community of problem solvers, like-minded people
+    to myself. So, yeah, I had to come through. It's a combination of a few things, not just the
+    tools or AI itself because you can kind of you can kind of use them from anywhere, but it's more
+    about meeting fellow aspirational builders, coders. I've got a a few friends in San Francisco,
+    so I know some people are part of the team. So, I think there's a great community here in San
+    Francisco and obviously especially at this event um over the next few weeks. So, I had to come
+    and see what it's about and take part.
+

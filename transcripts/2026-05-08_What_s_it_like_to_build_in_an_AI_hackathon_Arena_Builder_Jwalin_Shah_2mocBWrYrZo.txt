@@ -1,0 +1,67 @@
+====================================================================================================
+VIDEO 65 of 212
+====================================================================================================
+Title:       What's it like to build in an AI hackathon? | Arena Builder Jwalin Shah
+URL:         https://www.youtube.com/watch?v=2mocBWrYrZo
+Published:   2026-05-08
+Duration:    00:01:13
+Views:       35
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Want to know what it's like to build in the Arena?
+
+Hear it from Jwalin Shah, one of our top 10 builders from Cohort 0.
+
+Arena is Sentient’s hackathon residency program bringing together the best AI builders in SF to
+develop, evolve, and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:03]
+    I studied computer science and after I graduated I came back to the Bay. I was working in
+    robotics and then now I'm just exploring trying to figure out what I actually want to do next
+    and I've [music] just kind of been going to events and that's kind of how I actually found out
+    about sentient and just applied got in and [music] I think throughout the past couple weeks I
+    was actually like learning a lot more and kind of realizing that I'm interested in research or
+    like you know just like understanding how the LM works like how to fine-tune it or like how to
+    like train a classifier. You don't really understand that until you like do something. So, it's
+    kind of like you have to learn by doing. The biggest one would actually just be like connecting
+    people cuz I go to like [music] different events and stuff and I meet someone and then I go to
+    another event and I meet someone else and then it's like oh like these people are working on
+    something that's actually just [music] completely related to each other but they don't even know
+    that they exist. Open source has always like interested [music] me and seeing that you like
+    sentient is working on like open source AGI was very cool. [music] It shouldn't be in like a
+    private companies. It should be like for everyone and everyone can contribute to it and you're
+    actually probably going to get more out of it, right? because [music] there's so many people in
+    the world that just would never get a chance to contribute to that. But if you open it up, then
+    it's like then you're going to have those like unique ideas and then like people can do [music]
+    what they want with it rather than be limited to like what a bigger company wants.
+

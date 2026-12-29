@@ -1,0 +1,20 @@
+====================================================================================================
+VIDEO 41 of 212
+====================================================================================================
+Title:       What If Everyone Had a Life-Saving AI in Their Pocket?
+URL:         https://www.youtube.com/watch?v=PTGuxHpr4LY
+Published:   2026-08-06
+Duration:    00:00:15
+Views:       1,461
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Sentient Foundation is putting up $42M to build an on-device, locally adaptable emergency guide that
+works even when the network is dead.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:14]
+    Mhm.
+

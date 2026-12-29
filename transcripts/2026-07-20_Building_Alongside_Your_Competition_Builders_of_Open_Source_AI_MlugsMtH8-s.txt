@@ -1,0 +1,79 @@
+====================================================================================================
+VIDEO 45 of 212
+====================================================================================================
+Title:       Building Alongside Your Competition | Builders of Open Source AI
+URL:         https://www.youtube.com/watch?v=MlugsMtH8-s
+Published:   2026-07-20
+Duration:    00:01:12
+Views:       19
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+For Shubham Agrawal, Arena meant building alongside his competition, sharing a room with other teams
+and chasing better results together.
+
+That's what open-source AI hackathons make possible.
+
+Join the open source AI movement and apply for our $42M Open AGI Grant Program:
+https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    [music]
+
+[00:00:03] »
+    Hi, my name is Shubham.
+
+[00:00:05] »
+    [music]
+
+[00:00:05] »
+    I'm founder of Zeno Labs. Uh we are building
+
+[00:00:10] »
+    [music]
+
+[00:00:10] »
+    prediction models for quantitative trading. Arena is a different kind of hackathon where we are
+    not using just our cloud code to figure out the results, but we are actually [music] checking
+    the data set and figuring out where the cloud code make mistake or where any hardness is making
+    mistakes [music] and actually improving the agents and using techniques like ego skills [music]
+    and others to make it even better. So, I love that we all
+
+[00:00:43] »
+    [music]
+
+[00:00:44] »
+    came to this co-working and working out together on although we are in different teams, but we
+    were working together. We were using a minimax model like an open-source model. It was a
+    collaborative approach [music] where everyone is working together on Discord here in the co-
+    working to figure out what how we can get [music] better results. So, yeah.
+
+[00:01:09] »
+    [music]
+

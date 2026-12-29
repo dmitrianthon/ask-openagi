@@ -1,0 +1,24 @@
+====================================================================================================
+VIDEO 3 of 212
+====================================================================================================
+Title:       Making AI Open, Monetizable, and Loyal
+URL:         https://www.youtube.com/watch?v=zD2-9KlCcNo
+Published:   2026-10-30
+Duration:    00:00:30
+Views:       44
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Sentient researcher Pramod Viswanath breaks down OML, a cryptographic primitive that lets developers
+build on top of each other’s AI models without giving up ownership.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    You put the three things together and you have a OML. So open allows builders to develop and
+    further build on top of other others innovation and each others innovation. Monetizable ensures
+    the whole thing is compatible society wise. Perhaps one can live off of this this
+    entrepreneurship and uh yet it's a safe aligned and ethical. One can think of it as some kind of
+    a cryptographic primitive.
+

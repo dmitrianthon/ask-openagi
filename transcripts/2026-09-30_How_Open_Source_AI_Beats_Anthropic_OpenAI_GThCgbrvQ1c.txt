@@ -1,0 +1,24 @@
+====================================================================================================
+VIDEO 11 of 212
+====================================================================================================
+Title:       How Open Source AI Beats Anthropic & OpenAI
+URL:         https://www.youtube.com/watch?v=GThCgbrvQ1c
+Published:   2026-09-30
+Duration:    00:00:25
+Views:       428
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Open source AI needs a sharper direction in order to compete with the big AI labs.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    You need this sharp direction if you're going to compete with Open AI, [music] with Perplexity,
+    with Anthropic, because they have much more clarity and much sharper direction in what they're
+    building. [music] The mission of Sentient, in my view, is to provide this sharper direction for
+    open-source [music] AI. If you have this free-for-all approach where everyone builds whatever
+    they want, I think the timeline in this race towards AGI, the timeline is too small. [music] So,
+    we act as a coordination layer. Sentient is this direction for open-source.
+

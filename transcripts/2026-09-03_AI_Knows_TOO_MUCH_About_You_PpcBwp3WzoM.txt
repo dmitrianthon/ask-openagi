@@ -1,0 +1,26 @@
+====================================================================================================
+VIDEO 33 of 212
+====================================================================================================
+Title:       AI Knows TOO MUCH About You
+URL:         https://www.youtube.com/watch?v=PpcBwp3WzoM
+Published:   2026-09-03
+Duration:    00:00:23
+Views:       345
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+The AI dystopia isn't Skynet.
+
+It's two companies that know everything about you.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    AI will be super centralized across just two or three companies. I think if we continue down
+    this centralization path, we are going to live in this dystopia where everything about you is
+    known. Most people are now using AI for way more than just searching, and you're giving that
+    information to [music] to OpenAI, you're giving that information to perplexity, and that is
+    extremely critical information. These people will know way more about you than than you will
+    ever think.
+

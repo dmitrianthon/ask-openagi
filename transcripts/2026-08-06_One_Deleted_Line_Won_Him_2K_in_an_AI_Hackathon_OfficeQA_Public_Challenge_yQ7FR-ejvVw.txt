@@ -1,0 +1,68 @@
+====================================================================================================
+VIDEO 40 of 212
+====================================================================================================
+Title:       One Deleted Line Won Him $2K in an AI Hackathon | OfficeQA Public Challenge
+URL:         https://www.youtube.com/watch?v=yQ7FR-ejvVw
+Published:   2026-08-06
+Duration:    00:01:53
+Views:       33
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+One of the best decisions FroZi made during the OfficeQA Public Challenge was to delete a single
+line: "You are a financial analyst."
+
+In this demo he walks through his full setup: Goose as the harness, MiniMax M2.7 as the model, and
+seven domain skills.
+
+
+Work with builders like FroZi through our $42M Open AGI Grant Program:
+https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Hey, I'm Victor. You know me as a Frozy. And I took the second place in the Sentient Arena
+    Challenge. And now I will show you how my agent worked. The whole thing is deliberately simple.
+    The goose harness, a mini next model, one lean prompt of about 16 kilobytes, and seven domain
+    skills. No MCP server. It works bash first straight from the shell. Here's a real question from
+    the benchmark. Total US national defense expenditures for the calendar year 1940. 697 Treasury
+    bulletin files, no lookup table, it has to find and compute the answer itself.
+
+[00:00:47]
+    First, it finds the right bulletin. Then it reads the monthly column header. And this is where
+    the domain skill earns its keep. The OCR mislabels the years, and there's an extra December 1939
+    column sitting in front. The agent anchors on the month sequence, drops that stray column, and
+    keeps exactly the 12 calendar 1940 months. It pulls the national defense row, sums those 12
+    values with plain Python, no NumPy, no SciPy, and writes the answer. 2,602. That matches the
+    official figure exactly. Derived live, no answer table, no web lookup.
+
+[00:01:33]
+    What set it apart was the document structure skills, a contemporaneous default revision rule, a
+    strict runtime-only design, and a variance-aware submission strategy. That's what carried it to
+    second place. Thanks for a great competition, Sentient.
+

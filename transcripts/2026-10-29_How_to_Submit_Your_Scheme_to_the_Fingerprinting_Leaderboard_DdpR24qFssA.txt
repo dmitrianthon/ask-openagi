@@ -1,0 +1,58 @@
+====================================================================================================
+VIDEO 4 of 212
+====================================================================================================
+Title:       How to Submit Your Scheme to the Fingerprinting Leaderboard
+URL:         https://www.youtube.com/watch?v=DdpR24qFssA
+Published:   2026-10-29
+Duration:    00:01:59
+Views:       139
+Language:    zh
+Source:      YouTube captions (creator-uploaded)
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+The Fingerprinting Leaderboard is now open for submissions.
+
+Put your scheme to the test and see how well your fingerprint can survive distillation while
+retaining model performance.
+
+https://fingerprint.sentient.foundation/
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• Open AGI Reddit: https://www.reddit.com/r/openagi/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    本视频将演示如何向 Sentient 指纹排行榜提交文件，并确认文件已成功接收。 首先，打开排行榜网站。 进入网站后，点击“Add your submission”按钮。 系统会要求你通过
+    Google 或 GitHub 登录。 我已经登录过了，所以直接进入了下一个页面。 你也可以在这个页面查看自己的提交记录及其状态。 我还没有提交过，所以页面是空的。
+    开始提交之后，记录就会显示在这里。 要新建提交，请点击“Add a submission”。 首先确认你的主邮箱地址。 你也可以附上研究论文的链接。 本次演示中，我会使用从排行榜下载的
+    schema。 要下载 schema，请访问排行榜页面。 在这里点击三个点的按钮，然后选择“Download schema”。 schema 会以 .zip 压缩包的形式下载。
+    解压后会得到两个文件：一个是 Python 文件，另一个是 YAML 文件。 提交指纹方案时，这两个文件都需要。 回到提交表单，点击 config 文件旁边的上传按钮，上传 .yaml 文件。
+    然后再上传 Python 文件。 注意：这两个文件的大小上限都是 5 MB。
+
+[00:01:34]
+    这里还可以填写一些其他信息。 例如：第一作者、你的 GitHub 账号、你使用的邮箱， 以及其他补充说明。 一切就绪后，点击“Submit”，等待结果即可。
+    此时状态会显示为“进行中”，验证通过后，你的成绩就会出现在排行榜上。
+

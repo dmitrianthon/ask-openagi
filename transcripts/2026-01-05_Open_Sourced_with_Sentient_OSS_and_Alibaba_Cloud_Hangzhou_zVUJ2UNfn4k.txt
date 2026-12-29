@@ -1,0 +1,33 @@
+====================================================================================================
+VIDEO 95 of 212
+====================================================================================================
+Title:       Open Sourced with Sentient (OSS) and Alibaba Cloud | Hangzhou
+URL:         https://www.youtube.com/watch?v=zVUJ2UNfn4k
+Published:   2026-01-05
+Duration:    00:00:51
+Views:       36
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Sentient co-hosted a meetup in Hangzhou with Alibaba Cloud on January 4, 2026, where cloud
+developers and AI builders in Hangzhou came together to hang out and discuss open source AI
+developments in China.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:01]
+    [music]
+
+[00:00:09]
+    [music] Heat. Heat.
+
+[00:00:20] »
+    [music] [music]
+
+[00:00:30] »
+    Heat. Heat. [music]
+
+[00:00:45]
+    Oh my [music] god.
+

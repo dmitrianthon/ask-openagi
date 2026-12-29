@@ -1,0 +1,24 @@
+====================================================================================================
+VIDEO 22 of 212
+====================================================================================================
+Title:       AI is blockchain’s KILLER APP
+URL:         https://www.youtube.com/watch?v=kDJGCttKLhU
+Published:   2026-09-18
+Duration:    00:00:26
+Views:       154
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+AI is the backdoor blockchain has been looking for.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    AI has a very strong market pull as a technology right now. And blockchain has friction when it
+    comes to implementation with enterprises, [music] within the public sector, and I think you can
+    use AI as a backdoor to to penetrate [music] into these markets. Be it through digital identity
+    layer, be it through this coordination layer, be it through something around security and
+    privacy, there's definitely a sense [music] that we can scale blockchain even more. This is the
+    shift that AI brought to crypto.
+

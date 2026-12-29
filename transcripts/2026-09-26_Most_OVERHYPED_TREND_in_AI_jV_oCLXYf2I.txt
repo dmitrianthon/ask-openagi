@@ -1,0 +1,25 @@
+====================================================================================================
+VIDEO 15 of 212
+====================================================================================================
+Title:       Most OVERHYPED TREND in AI
+URL:         https://www.youtube.com/watch?v=jV_oCLXYf2I
+Published:   2026-09-26
+Duration:    00:00:19
+Views:       1,311
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+We’re not going to get to AGI with a behemoth of a model.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    What do you think is the most overhyped trend right now in AI?
+
+[00:00:02] »
+    This notion that we're going to have a behemoth of a model that can solve any [music] problem
+    and can do anything. If it comes ever, it will not come in the next few years. I believe that
+    it's much more likely that we're going to reach some AGI-like experience by composing hundreds
+    and thousands of agents, models, tools, etc.
+

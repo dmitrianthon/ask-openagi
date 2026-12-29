@@ -1,0 +1,94 @@
+====================================================================================================
+VIDEO 60 of 212
+====================================================================================================
+Title:       What’s it like to compete in the Arena? | Builders of Arena: Leon Liu
+URL:         https://www.youtube.com/watch?v=sTRQirdjq30
+Published:   2026-06-04
+Duration:    00:04:14
+Views:       119
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+From what it feels like to compete in the Arena, to his thoughts on the current state of AI
+reasoning, Arena runner-up Leon Liu walks us through his time in Challenge 0.
+
+Arena is Sentient’s hackathon residency program bringing together the best AI builders in SF to
+develop, evolve, and compete with frontier reasoning AI systems.
+
+Learn more about Sentient Arena: https://www.sentient.xyz/arena.
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:06]
+    Hey, how's it going? My name is Leon Louu. On Twitter, I go by the name of 0x Hermes_. And um
+    this is my first reasoning challenge. It's been like a very fun time. I come from a uh crypto
+    background. Pivoted into AI in like the last 18 months. So to see the progress that I was able
+    to make is incredible. this thing an amazing cohort and I'm currently number one on the
+    leaderboard right now with a 192 score. Something that I couldn't have dreamed of in my wildest
+    imagination and this has been a really really good experience overall. I think it brings the
+    inner competitor out of me. Um I always like to joke about my friend that like you know if I was
+    able to make it as an athlete I would have wouldn't want to do this tech stuff. I want to be in
+    a competitive environment at all time. And over like the past few weeks, that's kind of the
+    energy that was brought out every single day from the entire cohort. Um, I'm a competitor
+    myself. I love to compete and being able to see everyone bring their agame has been very
+    incredible. It's an incredible sight to see, I think. So I think the best way to look at it is
+    that AI has probably progressed to a point where it's like a teenager.
+
+[00:01:27]
+    Um it's been learning. It's been learning since Chad GBT came out 3 years ago or four years ago,
+    right? And um now we're at a point where you want to continue to teach it to be smarter
+    especially at specific domain. So for challenges like this, this is a really good case study how
+    we can train AI for this case the miniax model which only has a 10 billion parameter to be able
+    to become really smart at doing certain task right for this case it would be analyzing financial
+    bulletin documents and then in other case it might be going over legal documents. So with AI
+    kind of being in this teenage phase, now we're at a point where we can teach it to do more stuff
+    that previously wasn't capable of.
+
+[00:02:12]
+    I think the cohort um this is an amazing group of people and it's been like a pleasure getting
+    to know them for the past few weeks. Feels like we've been in the trenches for like a lifetime.
+    And that's something that is not easy to experience on let's say like a one or two day
+    hackathon. This is only something that you can experience as a cohort. And um it's also been
+    great to see everyone's score getting dramatically better from where we all started. So I think
+    overall everyone in this cohort has became better at building reasoning agents over the past few
+    weeks and that is a very very incredible um accomplishment for everyone. The future of AI will
+    be decentralized.
+
+[00:02:59]
+    um crypto was able to solve a lot of the you know centralization problem in finance and I feel
+    like what we saw in 2020 and 2021 during the height of DeFi summer it was about creating
+    decentralized infrastructure for finance right and now a couple years later we have stable coins
+    and we are able to successfully bank the many that were unbanked before and now with AI I feel
+    like we need to take the next step forward to do decentralized infrastructure defense
+    decentralized training and decentralized inference. I don't think the future of AI something
+    that is one of the most consequential creation of the of the entire history of humanity should
+    be in the hand of select few which is why open source AGI will be extremely important and I hope
+    that we can attract more talent more builders and a general believe that through decentralized
+    nature through the Ethereum crypto cyber cyberpunk ethos that we can build open-source decentral
+    centralized AGI with decentralized governance so that everyone have a say in how the future is
+    going.
+

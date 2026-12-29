@@ -1,0 +1,193 @@
+====================================================================================================
+VIDEO 69 of 212
+====================================================================================================
+Title:       Do AI Influencers Even Matter? | Arena Debates | Episode 1
+URL:         https://www.youtube.com/watch?v=81rWrDtsHmE
+Published:   2026-04-28
+Duration:    00:08:42
+Views:       351
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Are AI researchers more valuable than influencers? Should models be open or closed?
+
+All this and more in our inaugural episode of Arena Debates, where Cohort 0 builders Cat and Jessup
+tackle the biggest questions in AI today.
+
+00:47 - 01:53: Who has created more impact: AI Influencers or Researchers?
+01:56 - 04:59: Will big tech companies reduce their workforce by 50% by 2027?
+05:03 - 08:23: Open-Source vs. Close-Source AI
+
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    I agree. You agree? All right, well, there it is. I agree with everything.
+
+[00:00:03] »
+    Yeah, and that's your argument, yeah. A million points for you both. This is Arena Debates,
+    episode one. And we've handpicked you guys. Oh, incredible. Thank you.
+
+[00:00:14] »
+    I'm Kat Burnell. Hi, my name's Jessop. I run One Jump Inc. Uh we do all kinds of fun projects
+    like uh fighting wildfires with autonomous drone swarms. Um I've come up with three questions to
+    ask you guys, and the way it'll work is I'll give the question, and then um we'll see if maybe
+    either of you have like a opinion on if you want to be for or against the motion. Sure. And then
+    it'll be like 1 minute, and you guys will just debate back and forth.
+
+[00:00:39] »
+    Have you done debate in high school? No, no, I was
+
+[00:00:41] »
+    like you have.
+
+[00:00:41] »
+    very against arguments.
+
+[00:00:42] »
+    Oh, okay. I agree with everything.
+
+[00:00:44] »
+    Yeah, and that's your argument, yeah. So, the first question is who has created more impact, AI
+    influencers or AI researchers? So, I would say AI researchers. So, you have to defend AI
+    influencers. Oh, I do? Honestly though, I feel like I'm reflecting on what you bring to the
+    table, so it's very easy for me to understand. Exactly. That's true. I've only revealed too
+    much, right? Yeah. That's right. Very good. She gave a good point for AI researchers. Now, you
+    have to defend AI influencers. Sure. Sure. A lot of the technology already existed, right? So,
+    um when do you actually get recognized? When it's actually in the market. Um so, I don't know if
+    that's under the definition of influencer, but someone who actually builds it might have more
+    impact than the researcher. I would argue that researchers, whether they're carbon-based or
+    silicon-based, so I'm going to include the AI researchers that are researching themselves in
+    that class, have more impact because they are the foundation of everything that we're talking
+    about.
+
+[00:01:48] »
+    Yeah. Yeah, I agree. You agree? All right, well, there it is. That's a point for you, Kat. Okay,
+    question number two. Um do you think big tech companies will reduce the workforce by 50% before
+    2027? Absolutely.
+
+[00:02:04] »
+    Oh, okay, very good. Why don't we start with you, Justin?
+
+[00:02:07] »
+    I only disagree in what should be done. I don't know, I I can't predict the future, so I can't
+    predict what big tech will do or any single company. But what I've seen in the trends is that
+    once you can do more with less amount of resources, you just don't stop spending money. You
+    spend the same amount of money and get more work done. Um, so AI just accelerates what you're
+    already doing. Um, and so these layoffs, in my opinion, reflect a movement that has already been
+    in queue.
+
+[00:02:37] »
+    So you're saying it's a transformation rather than a reduction. Yes. Okay. So I think that the
+    incentive structure of capitalism is wildly broken and as a result, the opportunity to save
+    money while still growing in productivity is what fuels the capitalist-driven economic
+    infrastructure. I think that that reaches a point of collapse at some point. Right now, we're in
+    the moment where cost-savings, workforce reduction, it's very appealing to shareholders. What I
+    think is very short-sighted and where I do definitely agree with you is this is not what should
+    happen. Uh, and I think the cool thing that we're seeing is that once there's a lot of data
+    centers being built, right? Surprisingly, the physical uh, jobs tend to be all stable, right?
+    Because there's electricians, plumbers, everything that's needed to actually keep that
+    infrastructure. Now, in the future, will, you know, robots do that at some point? Maybe. Maybe.
+    But for now, you know, that job market has exploded. So it's just different um, places and
+    that's why I think education is important. I hate to say but I think that that's a slightly
+    privileged point of view that education is important because that assumes that you have the
+    livelihood and that you can hold in that stasis. I don't think that that's the condition we have
+    right now because there's such a consolidation of wealth at the top. It leaves the rest of us,
+    everyone I know, even the most privileged amongst us, who are not the 1% struggling to survive
+    day-to-day.
+
+[00:04:08]
+    That makes sense. So, I think that's why merit-based scholarships, right, and like opportunity-
+    based, you know, scholarships are important, right? So, having education at the tip of your
+    hands that doesn't cost as much as anything is important. And I would say, yes. Like,
+    realistically speaking, the same thing you can learn at Harvard, Stanford, all these are open
+    source. So, I would say it's actually easier than ever before to learn all these technologies.
+    So, I'm a college dropout. But, I do find that there is a layer of gatekeeping, and the smaller
+    the market of the available jobs, the more competitive those jobs are. Doesn't matter if you
+    understand, if you're intelligent, if you're educated, if you don't have the right credential
+    behind your name at this moment in history. The points you both made were very good. I don't
+    know how to pick a winner. I think that's a tie. I think both arguments were great.
+
+[00:04:59] »
+    Sounds good. Question number three, final question. This one will be easier. Open source first
+    close source. Open source. That's okay. Who wants to start? You want to start? Sure. I really
+    believe that when you build upon ideas, you take from the void or from the ether, you take a
+    concept, and then you you pass that on. And now someone else with a different background and a
+    different set of experiences can take that concept and add something from a wildly different
+    aspect, and that's how we achieve novelty. Pretty much, right. I think it does invite a lot of
+    like, you know, collaboration and goodwill because literally every piece of information that I
+    have, I've shared with everyone at the arena.
+
+[00:05:45]
+    That being said, I think there are importance of closed source in the sense that code is
+    property. It's property that a lot of R&D has developed and software software engineers have put
+    their, you know, sweat and tears sometimes into this code. Yeah, exactly. And so, how do you
+    protect against that, right? And so, people even if you do not open source the code, you are
+    seeing like a lot of accusations between foundational models and labs saying, "Oh, you stole our
+    code. You distilled our model." And that's not okay, right? I think that that hybrid approach
+    has evolved out of that sort of protectionist ideology, whereas protecting my intellectual
+    property is part of the old world order that I think we need to move away from because what
+    that's left us with is systems that are all competing, like capitalism versus communism, but
+    ending in the same place, which is authoritarianism, exclusivity, and a plutocracy that rules us
+    all. Yeah. And one thing I want to mention is that there are some systems where closed source
+    has to be legally required, right? So, if you're working with any kind of health data, HIPAA
+    compliant, or any of the sensitive information where you have client confidentiality, that has
+    to be closed source.
+
+[00:07:07] »
+    There's depersonalization and denaturalization of the data, so you can have an open source
+    implementation.
+
+[00:07:13] »
+    You can't open source the database, right?
+
+[00:07:15] »
+    Yeah, but there's a difference between open sourcing IP, and I think this is you and I
+    fundamentally agree.
+
+[00:07:21] »
+    Yeah. Yeah, that's right. So, when you generalize the schema of the database and like different
+    novel algorithms of how to manage a database, that deserves to be a research paper, right? But
+    if it if that's not the case and you're actually implementing industry standard database schema,
+    then that information I don't think should be on the open internet.
+
+[00:07:41] »
+    Let Let me pose the question further then. Let's say The faster arrival to AGI would it be fully
+    open sourcing everything or close closing source on everything? If both are living that life and
+    that way of life and I'm open sourcing everything I'm doing, I'm publishing as I'm working. I'm
+    not holding things close to my chest even though I'm in a competition frame. I'll push back.
+    Yeah. Okay. I like it. Just in the sense that um you know if there is no close source allowed
+    that's almost a totalitarian society that we live in. Everything you create has to be a open
+    source. That's I mean I don't think that's like a that's almost a non sequitur. That's not
+    really a something that should be done. All right. Well, that went much longer but it was very
+    interesting. A million points for you both. The first episode I think we cannot declare a
+    winner. This was amazing. I surrender. Oh, thank you.
+
+[00:08:33]
+    I appreciate it. I surrender as well. Thank you. Justin, thank you. Do you guys have any final
+    words? Yeah. Tune into the next episode. There will be even more.
+

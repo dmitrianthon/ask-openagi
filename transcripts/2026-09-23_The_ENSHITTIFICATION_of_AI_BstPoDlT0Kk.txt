@@ -1,0 +1,24 @@
+====================================================================================================
+VIDEO 18 of 212
+====================================================================================================
+Title:       The ENSHITTIFICATION of AI
+URL:         https://www.youtube.com/watch?v=BstPoDlT0Kk
+Published:   2026-09-23
+Duration:    00:00:26
+Views:       1,200
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Once AI is fully integrated into your daily life, the enshittification begins.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    Once you reach a certain point of dependency of a product, what will start happening is what in
+    the tech world is known as enshittification. Everything will become extremely extractive. Once
+    AI is integrated into every part of your life and you start depending on it, the
+    enshittification starts. You will see the ads. You will see that the answers are looking mad
+    funny and there's random things being sprinkled in in the middle of the answer. Like, "Have you
+    heard about the new Bose headphones?" [music]
+

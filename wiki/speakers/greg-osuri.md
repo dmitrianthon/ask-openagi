@@ -1,0 +1,9 @@
+# Greg Osuri
+
+Akash Network
+
+Companies are as listed at each event, so they may be out of date.
+
+| Talk | Event | Role |
+|---|---|---|
+| [Leveraging Incentives to Build with Your Community \| Open AGI Summit \| Brussels 2024](../talks/2024-10-01-leveraging-incentives-to-build-with-your-community-open-agi-summit-br-qd0dxnds3m4.md) | Open AGI Summit, Brussels 2024 | speaker |

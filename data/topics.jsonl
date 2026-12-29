@@ -1,0 +1,18 @@
+{"name":"Open vs closed AI","about":"Who should own the models: open weights and communities, or a few closed labs.","page":"wiki/topics/open-vs-closed-ai.md","moments":497,"talks":97}
+{"name":"AI agents","about":"What agents can do today, what holds them back and how they work together.","page":"wiki/topics/ai-agents.md","moments":493,"talks":95}
+{"name":"Agent payments","about":"Agents that hold wallets, pay for services and trade.","page":"wiki/topics/agent-payments.md","moments":198,"talks":59}
+{"name":"Agent security","about":"How agents get attacked, and the limits that contain the damage.","page":"wiki/topics/agent-security.md","moments":133,"talks":53}
+{"name":"Privacy and confidential computing","about":"Keeping data private while AI uses it, with TEEs, MPC and encryption.","page":"wiki/topics/privacy-and-confidential-computing.md","moments":298,"talks":56}
+{"name":"Verification and trust","about":"Proving which model ran, what it returned and whether content is real.","page":"wiki/topics/verification-and-trust.md","moments":393,"talks":73}
+{"name":"Fingerprinting and model ownership","about":"Marking a model so its owner can prove where it came from, and get paid.","page":"wiki/topics/fingerprinting-and-model-ownership.md","moments":104,"talks":26}
+{"name":"Loyal AI and alignment","about":"Whose values a model follows, and who gets to decide.","page":"wiki/topics/loyal-ai-and-alignment.md","moments":188,"talks":54}
+{"name":"Decentralized training and compute","about":"Training and running models across many machines and owners.","page":"wiki/topics/decentralized-training-and-compute.md","moments":256,"talks":65}
+{"name":"Data","about":"Who supplies training data, who owns it and what it is worth.","page":"wiki/topics/data.md","moments":196,"talks":68}
+{"name":"Benchmarks and reasoning","about":"How builders test whether a model reasons or an agent got better.","page":"wiki/topics/benchmarks-and-reasoning.md","moments":429,"talks":85}
+{"name":"Self-improving AI","about":"Systems that write their own skills, train on their own output or improve themselves.","page":"wiki/topics/self-improving-ai.md","moments":54,"talks":26}
+{"name":"AGI and the future of work","about":"When AGI might arrive, and what it does to jobs and people.","page":"wiki/topics/agi-and-the-future-of-work.md","moments":193,"talks":73}
+{"name":"Crypto x AI","about":"What each technology does for the other, and the case that most of it is hype.","page":"wiki/topics/crypto-x-ai.md","moments":93,"talks":44}
+{"name":"Investing","about":"What venture investors fund, avoid and got wrong.","page":"wiki/topics/investing.md","moments":138,"talks":50}
+{"name":"Startups and open source growth","about":"Building products, finding users and growing a community in public.","page":"wiki/topics/startups-and-open-source-growth.md","moments":316,"talks":94}
+{"name":"Robotics","about":"Humanoids, physical AI and the data they need.","page":"wiki/topics/robotics.md","moments":155,"talks":33}
+{"name":"Consumer AI","about":"Assistants, companions and interfaces people use every day.","page":"wiki/topics/consumer-ai.md","moments":107,"talks":49}

@@ -1,0 +1,24 @@
+====================================================================================================
+VIDEO 21 of 212
+====================================================================================================
+Title:       The REAL Open AI Isn't OpenAI
+URL:         https://www.youtube.com/watch?v=l99OqEkBDS0
+Published:   2026-09-19
+Duration:    00:00:26
+Views:       318
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+This is how open source AI can take the frontier back from Anthropic, Google, and OpenAI.
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:00]
+    What if you open-source everything right away, right at this moment? All it's going to do is
+    it's going to Google and Open AI and Anthropic and all the other companies to take control of
+    this data. Now they know everything about you, and if and if we're going to continue giving them
+    data, they will know everything about [music] you all the time. We're building a way for
+    decentralized AI and for open, actually open AI, to become the driving force of AI development
+    and AI [music] innovation, and actually become the frontier in comparison to closed source.
+

@@ -1,0 +1,61 @@
+====================================================================================================
+VIDEO 37 of 212
+====================================================================================================
+Title:       Can AI Actually Reason? | Builders of Open Source AI
+URL:         https://www.youtube.com/watch?v=FzFkB7lDDQw
+Published:   2026-08-21
+Duration:    00:01:13
+Views:       70
+Language:    en-orig
+Source:      YouTube auto-generated captions
+Speakers:    not identified (run with --diarize); '»' marks a speaker change where the captions indicate one
+
+--- Description ------------------------------------------------------------------------------------
+Alfie Dodridge came to the Sentient Arena from the UK for his first hackathon.
+
+So naturally we asked him whether he thinks AI can reason?
+
+His answer: not on a human level yet. But when models test themselves and challenge one another,
+they get closer.
+Join the open source AI movement and apply for our $42M Open AGI Grant Program:
+https://sentient.foundation/grants
+—
+Open AGI is the world's leading open-source AI movement bringing together researchers, developers,
+and builders united by the shared conviction that AGI must remain open and accessible to everyone.
+
+Open AGI is driven by the Sentient Foundation, an AI organization dedicated to advancing the open-
+source AI movement, and Sentient Labs, is the technical research and product labs of Sentient
+Foundation, responsible for accelerating the adoption of open-source AI through applied AI and
+research.
+
+Subscribe to Open AGI:
+• Open AGI X: https://x.com/openagisummit
+• Open AGI Website: https://openagi.xyz/
+• Open AGI Reddit: https://openagi.xyz/
+• RSVP for Open AGI Events: https://luma.com/openagievents
+
+Follow Sentient Foundation
+• Sentient Foundation X: https://x.com/sentient_found
+• Sentient Foundation Linkedin: https://www.linkedin.com/company/sentient-foundation
+
+Follow Sentient Labs’ socials:
+• Sentient X: https://x.com/SentientAGI
+• Sentient Ecosystem X: https://x.com/SentientEco
+• Sentient Labs Linkedin: https://www.linkedin.com/company/sentientagi
+• Sentient Discord: https://discord.com/invite/sentientfoundation
+
+--- Transcript -------------------------------------------------------------------------------------
+[00:00:03]
+    Hi, my name is Alfie Doddridge. I'm from the UK and this is my first arena. Yeah, it's it's all
+    quite new to me. Um, so being in a space where there's lots of like-minded people solving
+    similar problems has has been really helpful for me in building my products and services. Um, so
+    it's something I'd recommend to to everyone in this space and something I'm going to definitely
+    do again. In general, I think it's um, it's a tool that everyone can use uh, to integrate into
+    all forms of business and communication. I think it's it's something that everyone should look
+    look into learning and becoming familiar with.
+
+[00:00:51]
+    Not on a human original thought level, but I think it can definitely reason with itself given
+    the right prompts. The way to uh, to reason best is to have it test itself, test models against
+    models. Um, and and really go deep.
+
