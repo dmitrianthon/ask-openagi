@@ -143,6 +143,11 @@ def grams(text, n=4):
     return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
+def best_match(counts):
+    """The most common key and its count. Ties go to the first ID, so every build gives the same result."""
+    return min(counts.items(), key=lambda kv: (-kv[1], kv[0]), default=(None, 0))
+
+
 def link_copies(talks, by_talk):
     """Find speech that appears twice: talks inside full-day streams, and shorts cut from long videos."""
     index = collections.defaultdict(set)
@@ -157,8 +162,9 @@ def link_copies(talks, by_talk):
             for p in ps:
                 g = grams(p["x"])
                 c = collections.Counter(v for x in g for v in index.get(x, ()))
-                if c and c.most_common(1)[0][1] >= max(4, .25 * len(g)):
-                    p["copy"] = c.most_common(1)[0][0]
+                source, shared = best_match(c)
+                if shared >= max(4, .25 * len(g)):
+                    p["copy"] = source
             for a, b, c in zip(ps, ps[1:], ps[2:]):  # fill single gaps
                 if "copy" not in b and a.get("copy") and a.get("copy") == c.get("copy"):
                     b["copy"] = a["copy"]
@@ -166,8 +172,9 @@ def link_copies(talks, by_talk):
             g = set().union(*(grams(p["x"]) for p in ps))
             longer = {x["id"] for x in clips if x["seconds"] > 2 * t["seconds"] and x["seconds"] > SHORT}
             c = collections.Counter(v for x in g for v in index.get(x, ()) if v in longer)
-            if c and c.most_common(1)[0][1] >= .4 * len(g):
-                t["from"] = c.most_common(1)[0][0]
+            source, shared = best_match(c)
+            if source and shared >= .4 * len(g):
+                t["from"] = source
                 for p in ps:
                     p["copy"] = t["from"]
 
