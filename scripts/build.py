@@ -119,7 +119,7 @@ def read_transcript(path, fix):
     talk = {
         "id": re.search(r"v=([\w-]{11})", field("URL"))[1], "title": " ".join(field("Title").split()),
         "published": field("Published"), "seconds": h * 3600 + m * 60 + s,
-        "about": about, "captions": field("Source"), "file": path.name,
+        "about": about, "captions": field("Source"), "file": unicodedata.normalize("NFC", path.name),  # macOS and Linux store accents differently
     }
     blocks = [(int(a) * 3600 + int(b) * 60 + int(c), mark.strip(), " ".join(text.split()))
               for a, b, c, mark, text in re.findall(
@@ -198,7 +198,7 @@ def main():
     fix = fixer(load("fixes.json"))
     lineups = read_lineups((ROOT / "curated/lineups.txt").read_text(encoding="utf-8"))
     talks, by_talk = [], {}
-    for path in sorted((ROOT / "transcripts").glob("*.txt")):
+    for path in sorted((ROOT / "transcripts").glob("*.txt"), key=lambda p: unicodedata.normalize("NFC", p.name)):
         talk, passages = read_transcript(path, fix)
         talk.update(lineups.get(talk["id"], {"people": [], "others": ""}))
         talks.append(talk)
